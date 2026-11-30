@@ -7,11 +7,11 @@
  "note_zh": "自有 Shorts／長片。其餘為他人當紅 Short。",
  "note_en": "Owned Shorts and long videos. Other cells are other creators’ trending Shorts.",
  "short": {
-  "id": "sWhdiBFpoCg",
-  "video_id": "sWhdiBFpoCg",
-  "title": "GTA 6 DLC Could Come Way Sooner Than You Think (Reported)",
+  "id": "b3F_n-ygW00",
+  "video_id": "b3F_n-ygW00",
+  "title": "How to Trigger GTA 6's Sofa Hunt — Island Poacher FF-50 | GTA 6",
   "channel": "SessionScan",
-  "url": "https://www.youtube.com/shorts/sWhdiBFpoCg",
+  "url": "https://www.youtube.com/shorts/b3F_n-ygW00",
   "views": null,
   "date": null,
   "lang": "en",
@@ -20,6 +20,19 @@
   "owned": true
  },
  "library": [
+  {
+   "id": "b3F_n-ygW00",
+   "video_id": "b3F_n-ygW00",
+   "title": "How to Trigger GTA 6's Sofa Hunt — Island Poacher FF-50 | GTA 6",
+   "channel": "SessionScan",
+   "url": "https://www.youtube.com/shorts/b3F_n-ygW00",
+   "views": null,
+   "date": null,
+   "lang": "en",
+   "game": "GTA 6",
+   "kind": "short",
+   "owned": true
+  },
   {
    "id": "sWhdiBFpoCg",
    "video_id": "sWhdiBFpoCg",
@@ -624,19 +637,6 @@
    "title": "Is Kodak Black in GTA 6? Fans Spotted His Chain",
    "channel": "SessionScan",
    "url": "https://www.youtube.com/shorts/WYGWhR1c-Fg",
-   "views": null,
-   "date": null,
-   "lang": "en",
-   "game": "GTA 6",
-   "kind": "short",
-   "owned": true
-  },
-  {
-   "id": "X2o1nfFdWfk",
-   "video_id": "X2o1nfFdWfk",
-   "title": "4 Ways to Spot a Fake GTA 6 Leak",
-   "channel": "SessionScan",
-   "url": "https://www.youtube.com/shorts/X2o1nfFdWfk",
    "views": null,
    "date": null,
    "lang": "en",
