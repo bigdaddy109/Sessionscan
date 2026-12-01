@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:06:30Z",
+ "updated": "2026-12-01T02:03:38Z",
  "videos": [
   {
    "video_id": "-2WDkE81g6I",
@@ -910,7 +910,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-20",
-   "views": 520609,
+   "views": 521113,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-01"
@@ -978,7 +978,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "0ESdX4DfBlQ",
@@ -1378,7 +1378,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-30",
-   "views": 13750,
+   "views": 13956,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -2619,6 +2619,17 @@
    "kind": "",
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-19"
+  },
+  {
+   "video_id": "2CMA_jPfKcM",
+   "title": "🔴 MAJOR UPDATE in GTA 6! Rockstar Just Changed Everything...",
+   "url": "https://www.youtube.com/watch?v=2CMA_jPfKcM",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 778,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "2CijKb5Fgu8",
@@ -4268,7 +4279,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 908980,
+   "views": 910078,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-01"
@@ -4333,7 +4344,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-18",
-   "views": 173540,
+   "views": 173553,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -4634,7 +4645,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 2363205,
+   "views": 2383968,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-01"
@@ -4816,7 +4827,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-30",
-   "views": 33499,
+   "views": 34332,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -5128,7 +5139,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 8605,
+   "views": 8689,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -5206,10 +5217,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 596,
+   "views": 989,
    "kind": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "5O9bqaV5Tmc",
@@ -5292,11 +5303,13 @@
   {
    "video_id": "5Pt210uO5Mw",
    "title": "GTA 6's Latest Patch Gets Rid of First-Person Mode, Uncapped Frame Rates, More - IGN Daily Fix",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=5Pt210uO5Mw",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-30",
    "views": 4832,
+   "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
   },
@@ -5659,7 +5672,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-29",
-   "views": 12918,
+   "views": 12930,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-01"
@@ -6926,7 +6939,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 1843,
+   "views": 1964,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -7177,6 +7190,17 @@
    "kind": "",
    "first_seen": "2026-10-10",
    "last_seen": "2026-10-19"
+  },
+  {
+   "video_id": "7_nqYjtcdqc",
+   "title": "Going back to GTA 6's prologue location",
+   "url": "https://www.youtube.com/watch?v=7_nqYjtcdqc",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 785,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "7aQW8fl900A",
@@ -8683,7 +8707,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 813794,
+   "views": 814014,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-01"
@@ -8945,7 +8969,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 376355,
+   "views": 379667,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-01"
@@ -9527,6 +9551,17 @@
    "last_seen": "2026-11-30"
   },
   {
+   "video_id": "AK6HgsjcGGQ",
+   "title": "《GTA6》《俠盜獵車手6》第二章完美開局再升級！不用碰運氣刷車，23000美元與強力載具取得教學！",
+   "url": "https://www.youtube.com/watch?v=AK6HgsjcGGQ",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 36,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
    "video_id": "ALKcE9RDH_E",
    "title": "【GTA6實況】DAY10 終於開始準備銀行前置！",
    "channel": "",
@@ -9664,7 +9699,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 1669640,
+   "views": 1671188,
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-01"
@@ -10058,7 +10093,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 2687783,
+   "views": 2688946,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-01"
@@ -12414,11 +12449,13 @@
   {
    "video_id": "E11Ic5s14-0",
    "title": "GTA 6: How to Fish | Fishing Guide, Controls, and Cal’s Fishing Challenges",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=E11Ic5s14-0",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-30",
    "views": 15792,
+   "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
   },
@@ -13337,11 +13374,13 @@
   {
    "video_id": "F6s8a2t7it8",
    "title": "GTA 6 - Rockstar Releases the Biggest Patch Yet | Update 1.003",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=F6s8a2t7it8",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-30",
    "views": 187395,
+   "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
   },
@@ -14265,7 +14304,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 2021203,
+   "views": 2026026,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-01"
@@ -15136,10 +15175,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 4010946,
+   "views": 4085399,
    "kind": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "HcpZzaWo_1c",
@@ -16126,7 +16165,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-30",
-   "views": 4850,
+   "views": 13786,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -17016,6 +17055,17 @@
    "last_seen": "2026-10-24"
   },
   {
+   "video_id": "Jza3XbSmJIw",
+   "title": "GTA 6 – What Is the BEST WEAPON of Every Type & How to Get Them",
+   "url": "https://www.youtube.com/watch?v=Jza3XbSmJIw",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 461,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
    "video_id": "K17gZnXqi4c",
    "title": "The most broken and unfinished mission in GTAVI",
    "channel": "",
@@ -17855,7 +17905,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-11-30",
-   "views": 2997,
+   "views": 2994,
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-01"
@@ -20043,10 +20093,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 301671,
+   "views": 1158692,
    "kind": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "OMBvc4oyx4Y",
@@ -21215,7 +21265,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 631935,
+   "views": 632435,
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-01"
@@ -22608,7 +22658,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-23",
-   "views": 1661505,
+   "views": 1664986,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-01"
@@ -23045,11 +23095,13 @@
   {
    "video_id": "RyAYws8_3qw",
    "title": "GTA 6: Human Sacrifice Easter Egg – How to Find and Complete the Satanic Ritual",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=RyAYws8_3qw",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-30",
    "views": 638,
+   "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
   },
@@ -23256,7 +23308,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-30",
-   "views": 15540,
+   "views": 16212,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -23726,7 +23778,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 17340513,
+   "views": 17375742,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-01"
@@ -23817,7 +23869,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 19615031,
+   "views": 19618529,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-01"
@@ -24378,7 +24430,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 1585104,
+   "views": 1586784,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-01"
@@ -24417,10 +24469,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 512,
+   "views": 520,
    "kind": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "U8W-sd6LyQM",
@@ -24839,7 +24891,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-26",
-   "views": 375227,
+   "views": 375751,
    "kind": "",
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-01"
@@ -25359,7 +25411,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-11-30",
-   "views": 11737,
+   "views": 11788,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -26307,6 +26359,17 @@
    "last_seen": "2026-11-03"
   },
   {
+   "video_id": "WXmjFD_2xjg",
+   "title": "Did you know you can do this on GTA 6's trains?",
+   "url": "https://www.youtube.com/watch?v=WXmjFD_2xjg",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 816,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
    "video_id": "WYGWhR1c-Fg",
    "title": "Is Kodak Black in GTA 6? Fans Spotted His Chain",
    "channel": "SessionScan",
@@ -26833,11 +26896,13 @@
   {
    "video_id": "XFjI9o9jgV0",
    "title": "Mandy's Text to Jason Gets Creepy (GTA 6 Mandy Scene) #shorts",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=XFjI9o9jgV0",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-30",
    "views": 591,
+   "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
   },
@@ -27347,7 +27412,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 160888,
+   "views": 161007,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-01"
@@ -29062,6 +29127,17 @@
    "last_seen": "2026-11-27"
   },
   {
+   "video_id": "_WQbFh-5-Qc",
+   "title": "What's in GTA 6's biggest patch yet",
+   "url": "https://www.youtube.com/watch?v=_WQbFh-5-Qc",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 792,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
    "video_id": "_XLJ_eYHp8A",
    "title": "GTA 6來啦【😆生日等玩俠盜獵車手VI】今晚全世界都不用睡~Grand Theft Auto VI",
    "channel": "",
@@ -29446,7 +29522,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 21807201,
+   "views": 21814255,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-01"
@@ -29524,10 +29600,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 187618,
+   "views": 188250,
    "kind": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "a03v2v95U3E",
@@ -30085,7 +30161,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 524616,
+   "views": 524718,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-01"
@@ -31246,7 +31322,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 1589,
+   "views": 1625,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -31470,7 +31546,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "cN0WeDZIE48",
@@ -31610,10 +31686,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 174361,
+   "views": 174464,
    "kind": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "cZBHTuyXLRM",
@@ -32483,10 +32559,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 3317217,
+   "views": 3322880,
    "kind": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "dSDZfPuRGbY",
@@ -33081,7 +33157,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 399458,
+   "views": 399658,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-01"
@@ -33876,7 +33952,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-11-20",
-   "views": 218518,
+   "views": 218521,
    "kind": "",
    "first_seen": "2026-11-18",
    "last_seen": "2026-12-01"
@@ -34336,7 +34412,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "fsgtPgHBJwQ",
@@ -34385,10 +34461,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 6185,
+   "views": 7679,
    "kind": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "g-rSSntLJ7k",
@@ -34549,11 +34625,13 @@
   {
    "video_id": "gCmnaPvU070",
    "title": "GTA 6: ATM Robbery Guide – Everything You Need to Know",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=gCmnaPvU070",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-30",
    "views": 7488,
+   "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
   },
@@ -36104,7 +36182,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "i55CrlJfWds",
@@ -36770,6 +36848,17 @@
    "last_seen": "2026-10-25"
   },
   {
+   "video_id": "isuaGX7edCg",
+   "title": "THE IT CLOWN APPEARS IN GTA 6 🤡",
+   "channel": "SurpriseFact - Curiosities",
+   "url": "https://www.youtube.com/shorts/isuaGX7edCg",
+   "lang": "en",
+   "game": "GTA 6",
+   "kind": "short",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
    "video_id": "iu1QaoC6OSw",
    "title": "🏁 LS Car Meet Challenge - Top 5 Just 3 Day 🔥 Annis Hellion  🏆 | GTA V Online |",
    "channel": "",
@@ -37234,7 +37323,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-20",
-   "views": 230720,
+   "views": 230846,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-01"
@@ -37273,7 +37362,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-20",
-   "views": 471586,
+   "views": 471885,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-01"
@@ -38771,7 +38860,7 @@
    "views": 250,
    "kind": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "lhUpdzoOynI",
@@ -39886,7 +39975,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 14183,
+   "views": 14884,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -40007,6 +40096,17 @@
    "kind": "",
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-18"
+  },
+  {
+   "video_id": "nVkw6F1jPeg",
+   "title": "GTA 6: Saw Trap Easter Egg – How to Escape and Get a Secret Sniper Rifle",
+   "url": "https://www.youtube.com/watch?v=nVkw6F1jPeg",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 767,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "nWECt2HLLK4",
@@ -41818,7 +41918,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 727258,
+   "views": 727629,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-01"
@@ -42214,6 +42314,17 @@
    "kind": "",
    "first_seen": "2026-10-26",
    "last_seen": "2026-10-26"
+  },
+  {
+   "video_id": "qFKoErTknIA",
+   "title": "5 Things To Do BEFORE You Finish Chapter 4 in GTA 6 #gta6 #gta",
+   "url": "https://www.youtube.com/watch?v=qFKoErTknIA",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 2808,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "qHu2veelKZk",
@@ -43395,7 +43506,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-30",
-   "views": 67761,
+   "views": 76717,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -43878,10 +43989,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 7843305,
+   "views": 7843823,
    "kind": "",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "sXEdJv1oXQw",
@@ -43904,7 +44015,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-11-30",
-   "views": 4382,
+   "views": 4383,
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-01"
@@ -44129,6 +44240,17 @@
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-23"
+  },
+  {
+   "video_id": "slQSOlcSIBk",
+   "title": "The easiest way to max your health in GTA 6",
+   "url": "https://www.youtube.com/watch?v=slQSOlcSIBk",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 399,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "smSEMWpZ8UM",
@@ -46111,7 +46233,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 461313,
+   "views": 461910,
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-01"
@@ -46332,10 +46454,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 124230,
+   "views": 137034,
    "kind": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "vh4os_H7HlE",
@@ -46605,7 +46727,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 339536,
+   "views": 341340,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-01"
@@ -46803,7 +46925,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "wHXzktP5J44",
