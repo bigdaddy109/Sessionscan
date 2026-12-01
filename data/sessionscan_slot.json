@@ -7,11 +7,11 @@
  "note_zh": "自有 Shorts／長片。其餘為他人當紅 Short。",
  "note_en": "Owned Shorts and long videos. Other cells are other creators’ trending Shorts.",
  "short": {
-  "id": "ClW5-mcQc4U",
-  "video_id": "ClW5-mcQc4U",
-  "title": "How to Get GTA 6's Allegedly Strongest Pickup — Gunrunner Kamacho | GTA 6",
+  "id": "mXjc1xuF7d8",
+  "video_id": "mXjc1xuF7d8",
+  "title": "You Can Find Arthur Morgan's Cowboy Hat in GTA 6 | GTA 6",
   "channel": "SessionScan",
-  "url": "https://www.youtube.com/shorts/ClW5-mcQc4U",
+  "url": "https://www.youtube.com/shorts/mXjc1xuF7d8",
   "views": null,
   "date": null,
   "lang": "en",
@@ -20,6 +20,19 @@
   "owned": true
  },
  "library": [
+  {
+   "id": "mXjc1xuF7d8",
+   "video_id": "mXjc1xuF7d8",
+   "title": "You Can Find Arthur Morgan's Cowboy Hat in GTA 6 | GTA 6",
+   "channel": "SessionScan",
+   "url": "https://www.youtube.com/shorts/mXjc1xuF7d8",
+   "views": null,
+   "date": null,
+   "lang": "en",
+   "game": "GTA 6",
+   "kind": "short",
+   "owned": true
+  },
   {
    "id": "ClW5-mcQc4U",
    "video_id": "ClW5-mcQc4U",
@@ -628,19 +641,6 @@
    "date": null,
    "lang": "en",
    "game": "GTA 6",
-   "kind": "short",
-   "owned": true
-  },
-  {
-   "id": "AWp_OtwZ7tM",
-   "video_id": "AWp_OtwZ7tM",
-   "title": "Jason Can Text Lucia for a Date",
-   "channel": "SessionScan",
-   "url": "https://www.youtube.com/shorts/AWp_OtwZ7tM",
-   "views": null,
-   "date": null,
-   "lang": "en",
-   "game": "GTA Online",
    "kind": "short",
    "owned": true
   }
