@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:03:57Z",
+ "updated": "2026-12-01T20:03:30Z",
  "videos": [
   {
    "video_id": "-2WDkE81g6I",
@@ -936,7 +936,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-20",
-   "views": 523733,
+   "views": 524561,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-01"
@@ -1417,7 +1417,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-30",
-   "views": 14855,
+   "views": 15027,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -2667,7 +2667,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 18168,
+   "views": 18681,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -3273,11 +3273,13 @@
   {
    "video_id": "2sGU8WGwpq0",
    "title": "The BEST Places to Make Money FAST in GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=2sGU8WGwpq0",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 434,
+   "views": 2486,
+   "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
   },
@@ -4331,7 +4333,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 923943,
+   "views": 926593,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-01"
@@ -4697,7 +4699,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 2480180,
+   "views": 2526588,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-01"
@@ -5906,7 +5908,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-26",
-   "views": 585915,
+   "views": 595480,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-01"
@@ -9568,11 +9570,13 @@
   {
    "video_id": "ADphmVMTOxA",
    "title": "GTA 6 Car Customization: Every Vice Auto Customs Upgrade Price",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=ADphmVMTOxA",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-01",
    "views": 0,
+   "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
   },
@@ -9688,7 +9692,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 11305,
+   "views": 14619,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -9831,7 +9835,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 1688872,
+   "views": 1691836,
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-01"
@@ -10238,7 +10242,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 2696649,
+   "views": 2699935,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-01"
@@ -12226,6 +12230,17 @@
    "kind": "short",
    "first_seen": "2026-10-30",
    "last_seen": "2026-11-25"
+  },
+  {
+   "video_id": "DHCaddOK5Ns",
+   "title": "The Saddest Thing About Pets in GTA 6 #shorts",
+   "url": "https://www.youtube.com/watch?v=DHCaddOK5Ns",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 1237,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "DIBnlaFyG1w",
@@ -14236,11 +14251,13 @@
   {
    "video_id": "G-37mFukFII",
    "title": "GTA 6 Mission #41 - Tyrone & Here, Kitty Kitty (Chapter 3) [Full Walkthrough - PS5 4K]",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=G-37mFukFII",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-01",
    "views": 5410,
+   "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
   },
@@ -14538,7 +14555,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 2049632,
+   "views": 2057989,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-01"
@@ -14681,7 +14698,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 1182,
+   "views": 1670,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -15298,6 +15315,17 @@
    "last_seen": "2026-11-04"
   },
   {
+   "video_id": "HM0dN1YLL7U",
+   "title": "The Saddest Moment in GTA 6 Isn't a Mission",
+   "url": "https://www.youtube.com/watch?v=HM0dN1YLL7U",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 1,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
    "video_id": "HMw6ojoMs5c",
    "title": "What GTA 6 Online Will Actually Be Like",
    "channel": "Nino",
@@ -15461,7 +15489,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 4224141,
+   "views": 4253041,
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-01"
@@ -15831,6 +15859,17 @@
    "last_seen": "2026-11-22"
   },
   {
+   "video_id": "I55sZ_nA5fE",
+   "title": "Lucia's Gym Story Looks Bad in GTA 6 #shorts",
+   "url": "https://www.youtube.com/watch?v=I55sZ_nA5fE",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 288,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
    "video_id": "I5IzVaNLrHQ",
    "title": "【閲覧注意】絶対に行ってはいけない連続殺人犯の住宅街【GTA6】",
    "channel": "",
@@ -15996,7 +16035,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 14101,
+   "views": 17846,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -16490,7 +16529,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-30",
-   "views": 56826,
+   "views": 59866,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -17244,7 +17283,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 115599,
+   "views": 150157,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -18533,7 +18572,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 5246,
+   "views": 22149,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -18565,6 +18604,17 @@
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-21"
+  },
+  {
+   "video_id": "LMwm14JPyO4",
+   "title": "PS5 GTA6 俠盜獵車手6 外星人UFO支線任務觸發流程攻略",
+   "url": "https://www.youtube.com/watch?v=LMwm14JPyO4",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 47,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "LRIGuYHnuAY",
@@ -18998,11 +19048,13 @@
   {
    "video_id": "LzGmxHdAmsA",
    "title": "GTA 6: These Wheel Upgrades Can Ruin Your Handling",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=LzGmxHdAmsA",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-01",
    "views": 472,
+   "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
   },
@@ -20496,7 +20548,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 1158692,
+   "views": 2169295,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -21681,7 +21733,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 638465,
+   "views": 639776,
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-01"
@@ -22218,6 +22270,17 @@
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-22"
+  },
+  {
+   "video_id": "QUarf-xG6Qk",
+   "title": "Does Lucia Cheat on Jason? (GTA 6 Jason Cheating on Lucia)",
+   "url": "https://www.youtube.com/watch?v=QUarf-xG6Qk",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 317,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "QV9A1GYQ4Sc",
@@ -23074,7 +23137,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-23",
-   "views": 1706067,
+   "views": 1719183,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-01"
@@ -23724,7 +23787,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-30",
-   "views": 20607,
+   "views": 21007,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -24194,7 +24257,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 17602765,
+   "views": 17676432,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-01"
@@ -24298,7 +24361,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 19641796,
+   "views": 19650867,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-01"
@@ -24872,7 +24935,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 1610050,
+   "views": 1613775,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-01"
@@ -25671,7 +25734,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 9490,
+   "views": 11213,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -26730,7 +26793,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 110353,
+   "views": 180722,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -28016,6 +28079,17 @@
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29"
+  },
+  {
+   "video_id": "Y7ohXEBe0RU",
+   "title": "The Choice That Hurts Lucia in GTA 6 #shorts",
+   "url": "https://www.youtube.com/watch?v=Y7ohXEBe0RU",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 175,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "YANU9zNpCSA",
@@ -30059,7 +30133,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 21856613,
+   "views": 21873721,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-01"
@@ -30698,7 +30772,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 527143,
+   "views": 527831,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-01"
@@ -31129,7 +31203,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 35,
+   "views": 125,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -31666,6 +31740,17 @@
    "kind": "short",
    "first_seen": "2026-10-17",
    "last_seen": "2026-11-17"
+  },
+  {
+   "video_id": "blh5Brh4yTE",
+   "title": "Which Day Release Choice Breaks Lucia's Heart? (GTA 6 Day Release Mission)",
+   "url": "https://www.youtube.com/watch?v=blh5Brh4yTE",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 16,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
    "video_id": "bnAMrSf2jJc",
@@ -33544,6 +33629,17 @@
    "last_seen": "2026-10-13"
   },
   {
+   "video_id": "duUEkQrwjEI",
+   "title": "The Best Free Weapons in GTA 6",
+   "url": "https://www.youtube.com/watch?v=duUEkQrwjEI",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-01",
+   "views": 289,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
    "video_id": "dx6Jz51Rn0A",
    "title": "第二段GTA6现实VS游戏，效果依然吓人...",
    "channel": "",
@@ -33772,7 +33868,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 403540,
+   "views": 404728,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-01"
@@ -34671,7 +34767,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 462305,
+   "views": 464873,
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-01"
@@ -35284,7 +35380,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 214,
+   "views": 395,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -37886,7 +37982,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 2202214,
+   "views": 2206242,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -38044,7 +38140,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-20",
-   "views": 233112,
+   "views": 233829,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-01"
@@ -38083,7 +38179,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-20",
-   "views": 475398,
+   "views": 476501,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-01"
@@ -38135,7 +38231,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 342344,
+   "views": 346430,
    "kind": "",
    "first_seen": "2026-11-28",
    "last_seen": "2026-12-01"
@@ -38681,7 +38777,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 931,
+   "views": 1750,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -38876,7 +38972,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 1635,
+   "views": 1821,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -39370,7 +39466,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 1051204,
+   "views": 1052159,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-01"
@@ -39677,11 +39773,13 @@
   {
    "video_id": "ljreYYlm-qY",
    "title": "🔴【GTA 6 直播】今天我要變強，視訊線被紅茶咬斷了!! GTA VI",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=ljreYYlm-qY",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 1978,
+   "views": 9079,
+   "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
   },
@@ -39719,7 +39817,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-01",
-   "views": 32715,
+   "views": 41703,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -40096,7 +40194,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-01",
-   "views": 2386,
+   "views": 11493,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -41413,7 +41511,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-05",
-   "views": 4608931,
+   "views": 4609014,
    "kind": "",
    "first_seen": "2026-11-05",
    "last_seen": "2026-12-01"
@@ -42797,7 +42895,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 733798,
+   "views": 735102,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-01"
@@ -43306,7 +43404,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 9714,
+   "views": 12920,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -44439,7 +44537,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-30",
-   "views": 100959,
+   "views": 102952,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -44751,7 +44849,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-20",
-   "views": 340499,
+   "views": 341045,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-01"
@@ -46302,7 +46400,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 336508,
+   "views": 339381,
    "kind": "",
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-01"
@@ -46583,11 +46681,13 @@
   {
    "video_id": "uUrzdXp5K-U",
    "title": "10 SECRET Places That'll Make You Rich in GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=uUrzdXp5K-U",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-01",
    "views": 98,
+   "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
   },
@@ -47244,7 +47344,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 469715,
+   "views": 471018,
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-01"
@@ -48193,7 +48293,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 343703,
+   "views": 407799,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01"
@@ -48388,7 +48488,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 404092,
+   "views": 407726,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-01"
