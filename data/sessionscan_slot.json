@@ -7,11 +7,11 @@
  "note_zh": "自有 Shorts／長片。其餘為他人當紅 Short。",
  "note_en": "Owned Shorts and long videos. Other cells are other creators’ trending Shorts.",
  "short": {
-  "id": "mXjc1xuF7d8",
-  "video_id": "mXjc1xuF7d8",
-  "title": "You Can Find Arthur Morgan's Cowboy Hat in GTA 6 | GTA 6",
+  "id": "7zSAn35F_ww",
+  "video_id": "7zSAn35F_ww",
+  "title": "Get the Gun Nut SMS-01 Unique Sniper Early in GTA 6 | GTA 6",
   "channel": "SessionScan",
-  "url": "https://www.youtube.com/shorts/mXjc1xuF7d8",
+  "url": "https://www.youtube.com/shorts/7zSAn35F_ww",
   "views": null,
   "date": null,
   "lang": "en",
@@ -20,6 +20,19 @@
   "owned": true
  },
  "library": [
+  {
+   "id": "7zSAn35F_ww",
+   "video_id": "7zSAn35F_ww",
+   "title": "Get the Gun Nut SMS-01 Unique Sniper Early in GTA 6 | GTA 6",
+   "channel": "SessionScan",
+   "url": "https://www.youtube.com/shorts/7zSAn35F_ww",
+   "views": null,
+   "date": null,
+   "lang": "en",
+   "game": "GTA 6",
+   "kind": "short",
+   "owned": true
+  },
   {
    "id": "mXjc1xuF7d8",
    "video_id": "mXjc1xuF7d8",
@@ -624,19 +637,6 @@
    "title": "GTA 6 Parody Brands: Can You Guess the Real Ones?",
    "channel": "SessionScan",
    "url": "https://www.youtube.com/shorts/zzjDPPGuNXM",
-   "views": null,
-   "date": null,
-   "lang": "en",
-   "game": "GTA 6",
-   "kind": "short",
-   "owned": true
-  },
-  {
-   "id": "70VPAw4Lr20",
-   "video_id": "70VPAw4Lr20",
-   "title": "Real Car or GTA 6? Can You Guess All 6?",
-   "channel": "SessionScan",
-   "url": "https://www.youtube.com/shorts/70VPAw4Lr20",
    "views": null,
    "date": null,
    "lang": "en",
