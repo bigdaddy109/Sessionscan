@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:04:11Z",
+ "updated": "2026-12-03T14:03:59Z",
  "videos": [
   {
    "video_id": "-2WDkE81g6I",
@@ -36,6 +36,7 @@
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 25283,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -133,11 +134,13 @@
   {
    "video_id": "-D5cTwbnyn8",
    "title": "【阿航直播】8點巔峰極速拉力賽開飆! 先玩GTA6 來偷警車!? Day15",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=-D5cTwbnyn8",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 1872,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -985,7 +988,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-20",
-   "views": 529094,
+   "views": 529662,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-03"
@@ -1168,6 +1171,7 @@
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 20638,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -1439,7 +1443,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-23",
-   "views": 148356,
+   "views": 148725,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-03"
@@ -2274,7 +2278,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-25"
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "1gBp2MsZmc0",
@@ -2877,6 +2881,17 @@
    "last_seen": "2026-11-20"
   },
   {
+   "video_id": "2IZ92QnQXkA",
+   "title": "《GTA6》《俠盜獵車手6》8大進階操作技巧！過肩摔、完美閃避、自動駕駛完整教學！",
+   "url": "https://www.youtube.com/watch?v=2IZ92QnQXkA",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 91,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "video_id": "2IhGkF7Dl0s",
    "title": "How to Play GTA 6 One Day EARLY on Xbox! (Early Access Trick)",
    "channel": "",
@@ -2970,11 +2985,13 @@
   {
    "video_id": "2Pjat7lPwps",
    "title": "GTA 6: How To Make $70k Robbing Shipping Containers! Cargo Ships, Trains & Hidden Scoop Locations",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=2Pjat7lPwps",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 1378,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -4522,7 +4539,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 942386,
+   "views": 945129,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-03"
@@ -4759,7 +4776,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "4M2mHET0hmY",
@@ -4808,7 +4825,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-02",
-   "views": 162,
+   "views": 170,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-03"
@@ -5226,7 +5243,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-03",
-   "views": 2025,
+   "views": 5529,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -5585,11 +5602,13 @@
   {
    "video_id": "5Pj6mpnuvT4",
    "title": "Sneaking Into $10,000,000 GTA 6 Garage in Real Life!",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=5Pj6mpnuvT4",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 995,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -9526,7 +9545,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 263,
+   "views": 465,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -9539,7 +9558,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 456621,
+   "views": 461361,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-03"
@@ -10259,6 +10278,7 @@
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 5811,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -10309,7 +10329,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 1713301,
+   "views": 1716621,
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-03"
@@ -10613,6 +10633,7 @@
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 106567,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -10654,6 +10675,17 @@
    "kind": "",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-13"
+  },
+  {
+   "video_id": "ApftyqxmEHI",
+   "title": "GTA 6 - Ubermacht Apoc FULL Customization! (BMW M6 E63)",
+   "url": "https://www.youtube.com/watch?v=ApftyqxmEHI",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 388,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "AsVldRzWKZA",
@@ -10936,10 +10968,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 327414,
+   "views": 423466,
    "kind": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "B8upiUCie0I",
@@ -11245,11 +11277,13 @@
   {
    "video_id": "BTh1N523Lew",
    "title": "【阿航直播】GTA6 進入上流社會 Grand Theft Auto VI | PS5 Pro | Day13",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=BTh1N523Lew",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-30",
    "views": 65178,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -11382,6 +11416,17 @@
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29"
+  },
+  {
+   "video_id": "Bcx-xFVeUNE",
+   "title": "《GTA6》《俠盜獵車手6》更新後最新刷錢攻略！小熊貨車刷錢法失效，只需一個背包就能繼續刷錢！",
+   "url": "https://www.youtube.com/watch?v=Bcx-xFVeUNE",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 34,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "BdwrHRX4mgs",
@@ -11573,7 +11618,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-23",
-   "views": 435222,
+   "views": 437317,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-03"
@@ -13139,7 +13184,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-03",
-   "views": 8699,
+   "views": 31266,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -13531,7 +13576,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 103280,
+   "views": 104151,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-03"
@@ -14703,7 +14748,7 @@
    "lang": "ja",
    "game": "GTA 5",
    "date": "2026-12-03",
-   "views": 3069,
+   "views": 4451,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -14833,7 +14878,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 258,
+   "views": 602,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -14880,11 +14925,13 @@
   {
    "video_id": "FrGjDaM_Jpg",
    "title": "《GTA VI》#38 紫色跑車 | PS5 Pro 4K (阿俊+Eli一齊玩)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=FrGjDaM_Jpg",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 1200,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -16020,6 +16067,17 @@
    "last_seen": "2026-10-31"
   },
   {
+   "video_id": "HK8VdByI3_Q",
+   "title": "GTA 6 - Invetero Coquette FULL Customization! (Chevrolet Corvette C7)",
+   "url": "https://www.youtube.com/watch?v=HK8VdByI3_Q",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 160,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "video_id": "HKF7mjFuo6o",
    "title": "🎃【GTA5實況】第一手體驗👻萬聖節活動來囉 ➕ 打擊犯罪雙倍週！ #gta #gta5 #gtaonline",
    "channel": "",
@@ -16443,7 +16501,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 3163,
+   "views": 4388,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -17238,7 +17296,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 1609,
+   "views": 1909,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -17437,6 +17495,17 @@
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25"
+  },
+  {
+   "video_id": "J2WvqM0AdsM",
+   "title": "GTA 6 - Vapid Caracara 4x4 FULL Customization! (Ford F-150 Raptor)",
+   "url": "https://www.youtube.com/watch?v=J2WvqM0AdsM",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 7,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "J3vARbxgpWI",
@@ -21337,7 +21406,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 355,
+   "views": 459,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -22660,11 +22729,13 @@
   {
    "video_id": "PhdXK9Lzzbo",
    "title": "GTA6の更正不能のメリットデメリット#shorts",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=PhdXK9Lzzbo",
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-03",
    "views": 7766,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -22858,7 +22929,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 648114,
+   "views": 648957,
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-03"
@@ -23339,7 +23410,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-20",
-   "views": 72986790,
+   "views": 73079214,
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-03"
@@ -24290,7 +24361,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-23",
-   "views": 1781236,
+   "views": 1791136,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-03"
@@ -24420,7 +24491,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 45274893,
+   "views": 45316599,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-03"
@@ -25475,7 +25546,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 18122846,
+   "views": 18171000,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-03"
@@ -25483,11 +25554,13 @@
   {
    "video_id": "TBmKjYTIzqM",
    "title": "【GTA6】コンビニに\"虎\"を連れてきたらまさかの裏技がみつかったwww",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=TBmKjYTIzqM",
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 24,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -25590,7 +25663,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 19708249,
+   "views": 19710321,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-03"
@@ -28877,6 +28950,17 @@
    "last_seen": "2026-11-18"
   },
   {
+   "video_id": "XKuxeCy-saM",
+   "title": "俠盜獵車手6 劇情攻略 (35) 終極狂歡、支付亞伯的費用、拍/射、狩獵目標:響尾蛇犰狳殼",
+   "url": "https://www.youtube.com/watch?v=XKuxeCy-saM",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 58,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "video_id": "XLU4vSx3ptk",
    "title": "【容量判明】GTA6は210GB‼️事前準備は⁉️最新GTAオンラインアプデリーク情報まとめ",
    "channel": "",
@@ -29001,7 +29085,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 19955905,
+   "views": 19969609,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-03"
@@ -29382,7 +29466,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 166206,
+   "views": 166562,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-03"
@@ -29681,7 +29765,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 200,
+   "views": 418,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -30426,7 +30510,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 162,
+   "views": 664,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -30720,11 +30804,13 @@
   {
    "video_id": "ZnCYhGdql-s",
    "title": "【阿金】在GTA6只用啤酒搶珠寶店！《GTA6》",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=ZnCYhGdql-s",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 768,
+   "views": 1018,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -31609,7 +31695,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 148124,
+   "views": 148543,
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-03"
@@ -31674,7 +31760,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 424,
+   "views": 494,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -31687,7 +31773,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 22003545,
+   "views": 22007852,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-03"
@@ -31765,7 +31851,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 202791,
+   "views": 203274,
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-03"
@@ -32378,7 +32464,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 531666,
+   "views": 532341,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-03"
@@ -33461,7 +33547,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 23111777,
+   "views": 23132068,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-03"
@@ -35543,7 +35629,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 412066,
+   "views": 412797,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-03"
@@ -36494,7 +36580,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 478915,
+   "views": 480452,
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-03"
@@ -37146,7 +37232,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 4404,
+   "views": 10134,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -37549,7 +37635,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 2563,
+   "views": 2898,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -38459,7 +38545,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 712,
+   "views": 1124,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -39790,7 +39876,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "jJhM42_z6TU",
@@ -39997,7 +40083,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-03",
-   "views": 7767,
+   "views": 12037,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -40088,7 +40174,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-20",
-   "views": 237537,
+   "views": 237995,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-03"
@@ -40257,7 +40343,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-02",
-   "views": 5350,
+   "views": 7711,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -40278,11 +40364,13 @@
   {
    "video_id": "jtCRyJ3H6cg",
    "title": "HUGE UPDATE on GTA 6’s PC PORT! (Multiplayer & 60FPS)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=jtCRyJ3H6cg",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 34036,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -40441,6 +40529,17 @@
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19"
+  },
+  {
+   "video_id": "k37MbKLOqyI",
+   "title": "【GTA6遂に発売‼️】第3章バイスシティー‼️男は黙ってハンドガン縛り・世界で最も注目の予約で5300万本を突破中のGrandTheftAuto6",
+   "url": "https://www.youtube.com/watch?v=k37MbKLOqyI",
+   "lang": "ja",
+   "game": "GTA Online",
+   "date": "2026-12-03",
+   "views": 1036,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "k3KsbHCfmT8",
@@ -40658,7 +40757,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 132421,
+   "views": 132764,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-03"
@@ -41828,7 +41927,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-03",
-   "views": 12416,
+   "views": 14877,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -41927,11 +42026,13 @@
   {
    "video_id": "lxqvgwtvVGQ",
    "title": "GTA 6 - 15 SCARIEST Things You Probably Missed",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=lxqvgwtvVGQ",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 396,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -42666,6 +42767,17 @@
    "last_seen": "2026-11-30"
   },
   {
+   "video_id": "mulDMqgwCds",
+   "title": "I become a fake barricade and trolled Cops in GTA #gta #gtav #gtaonline",
+   "channel": "SpiceX Warrior",
+   "url": "https://www.youtube.com/shorts/mulDMqgwCds",
+   "lang": "en",
+   "game": "GTA Online",
+   "kind": "short",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "video_id": "muqBRRDpoFc",
    "title": "GTA5马克兔怎么出现在家里了？太奇怪了，办公室里头一次见#gta #rockstar #遊戲 #新手",
    "channel": "",
@@ -43037,10 +43149,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 6731815,
+   "views": 7005070,
    "kind": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "nPuVT3F2iQY",
@@ -43572,7 +43684,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-05",
-   "views": 4609602,
+   "views": 4609641,
    "kind": "",
    "first_seen": "2026-11-05",
    "last_seen": "2026-12-03"
@@ -44078,6 +44190,8 @@
    "url": "https://www.youtube.com/shorts/ojkaF0Fi6P8",
    "lang": "en",
    "game": "GTA Online",
+   "date": "",
+   "views": null,
    "kind": "short",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -44674,11 +44788,13 @@
   {
    "video_id": "pI11wr2KbYo",
    "title": "【GTA6】金策&レア車探し!! 進化した新作グラセフを遊びつくす！！【初見プレイ / 生配信】",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=pI11wr2KbYo",
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 0,
+   "views": 20,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -47127,7 +47243,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-03",
-   "views": 3470,
+   "views": 11412,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -49674,7 +49790,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 479535,
+   "views": 480963,
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-03"
@@ -50254,11 +50370,13 @@
   {
    "video_id": "w8CYkO5k0BI",
    "title": "【阿航直播】GTA6 開搶大間銀行 Grand Theft Auto VI | PS5 Pro | Day12",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=w8CYkO5k0BI",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-29",
    "views": 74726,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -52534,7 +52652,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 84951997,
+   "views": 85019916,
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-03"
@@ -53197,7 +53315,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 1168,
+   "views": 3321,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
