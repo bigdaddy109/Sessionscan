@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:03:44Z",
+ "updated": "2026-12-03T10:04:02Z",
  "videos": [
   {
    "video_id": "-2WDkE81g6I",
@@ -667,11 +667,13 @@
   {
    "video_id": "-nWCHAActPU",
    "title": "【PS5】俠盜獵車手 6 Grand Theft Auto VI #24",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=-nWCHAActPU",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 2,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -960,7 +962,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-20",
-   "views": 528896,
+   "views": 529094,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-03"
@@ -1397,15 +1399,15 @@
   {
    "video_id": "0p3XRKOLuqc",
    "title": "【GTA6】不用去健身房！四個隱藏任務永久提升生命值、體力、專注力上限，第二章就能全部做完",
-   "channel": "",
+   "channel": "太刀遊戲社",
    "url": "https://www.youtube.com/watch?v=0p3XRKOLuqc",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-23",
-   "views": 55003,
+   "views": 148356,
    "kind": "",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "0q4hFCLjXQc",
@@ -2556,11 +2558,13 @@
   {
    "video_id": "1zPmx7bfpdQ",
    "title": "Meet the Smartest Player in GTA 6!",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=1zPmx7bfpdQ",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-29",
    "views": 2614679,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -4472,7 +4476,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 941641,
+   "views": 942386,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-03"
@@ -4864,7 +4868,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 2712210,
+   "views": 2717414,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-03"
@@ -5167,6 +5171,18 @@
    "kind": "short",
    "first_seen": "2026-11-08",
    "last_seen": "2026-11-08"
+  },
+  {
+   "video_id": "4yCnG4K9L50",
+   "title": "【GTAオンライン】最新アップデートリアルタイム確認・今夜GTA6について公式発表あるのか？",
+   "channel": "パパテラ【PAPATERA】",
+   "url": "https://www.youtube.com/watch?v=4yCnG4K9L50",
+   "lang": "ja",
+   "game": "GTA Online",
+   "date": "2026-12-03",
+   "views": 2025,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "5-zpiZuc09g",
@@ -6232,7 +6248,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "68YnyjPe0t8",
@@ -8143,11 +8159,13 @@
   {
    "video_id": "87XhS3RnDB0",
    "title": "GTA 6 Platinum Grind! - 100% Completion, Trophy Hunting & Collectibles [GTA 6 Live]",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=87XhS3RnDB0",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 153,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -8481,11 +8499,13 @@
   {
    "video_id": "8Ucg99uAdYc",
    "title": "【GTA6】搶劫完被搶☹。 #筱喬 #GTA6 #俠盜獵車手6 #shorts",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=8Ucg99uAdYc",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 156,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -8579,6 +8599,17 @@
    "kind": "",
    "first_seen": "2026-10-07",
    "last_seen": "2026-11-01"
+  },
+  {
+   "video_id": "8iqf2A0OPPU",
+   "title": "ROCKSTAR REALLY Improved THIS CAR In GTA 6",
+   "url": "https://www.youtube.com/watch?v=8iqf2A0OPPU",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 717,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "8jgz4Yg6mXI",
@@ -9435,7 +9466,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 258,
+   "views": 263,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -9448,7 +9479,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 450247,
+   "views": 456621,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-03"
@@ -10206,7 +10237,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 1712262,
+   "views": 1713301,
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-03"
@@ -10613,7 +10644,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 2717782,
+   "views": 2719214,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-03"
@@ -11373,6 +11404,17 @@
    "kind": "",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-27"
+  },
+  {
+   "video_id": "BjttksoeQTY",
+   "title": "【GTA6】幽霊に憑りつかれる道があるらしい　#shorts",
+   "url": "https://www.youtube.com/watch?v=BjttksoeQTY",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 464,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "BmuAJqRtPnc",
@@ -12993,6 +13035,17 @@
    "last_seen": "2026-11-10"
   },
   {
+   "video_id": "DohrAGLF6dQ",
+   "title": "ルシアに振り回され続けたジェイソンの末路ｗ　【GTA6ストーリー実況】#3",
+   "url": "https://www.youtube.com/watch?v=DohrAGLF6dQ",
+   "lang": "ja",
+   "game": "GTA Online",
+   "date": "2026-12-03",
+   "views": 8699,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "video_id": "Dp4EAvxR_94",
    "title": "GTA5 DLC 載具 佩嘉西 荷魯斯 改裝 Pegassi Horus Customization (Pagani Zonda C12)",
    "channel": "",
@@ -13247,7 +13300,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 114420,
+   "views": 114447,
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-03"
@@ -13491,11 +13544,13 @@
   {
    "video_id": "EMYYXIUhINE",
    "title": "【PS5】俠盜獵車手 6 Grand Theft Auto VI #23",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=EMYYXIUhINE",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 2,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -14549,7 +14604,7 @@
    "lang": "ja",
    "game": "GTA 5",
    "date": "2026-12-03",
-   "views": 2356,
+   "views": 3069,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -14674,11 +14729,13 @@
   {
    "video_id": "FkCluT7T7KA",
    "title": "How To Clear Starlet Motel In GTA 6 - Find Crystal",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=FkCluT7T7KA",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 230,
+   "views": 258,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -15556,11 +15613,13 @@
   {
    "video_id": "GyN-D7bK29k",
    "title": "【俠盜獵車手6】16繼續第三章搶搶跑跑【GTA6】",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=GyN-D7bK29k",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 214,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -16092,7 +16151,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 4471975,
+   "views": 4493787,
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-03"
@@ -16274,7 +16333,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 2395,
+   "views": 3163,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -17069,7 +17128,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 575,
+   "views": 986,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -19902,11 +19961,13 @@
   {
    "video_id": "M2ZXbnINxsw",
    "title": "Doing The Airport Heist And Reading Comments- Grand Theft Auto VI Part 11",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=M2ZXbnINxsw",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 19716,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -20039,6 +20100,17 @@
    "kind": "",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26"
+  },
+  {
+   "video_id": "MF7rIpjostc",
+   "title": "【阿航】GTA6 不要亂幫NPC",
+   "url": "https://www.youtube.com/watch?v=MF7rIpjostc",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 997,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "MG-deYmHkGc",
@@ -21153,7 +21225,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 353,
+   "views": 355,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -21452,7 +21524,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 2409498,
+   "views": 2411537,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-03"
@@ -22663,7 +22735,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 647828,
+   "views": 648114,
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-03"
@@ -23074,11 +23146,13 @@
   {
    "video_id": "QOVmnJXDiIg",
    "title": "【PS5】俠盜獵車手 6 Grand Theft Auto VI #25",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=QOVmnJXDiIg",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 2,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -24093,7 +24167,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-23",
-   "views": 1777624,
+   "views": 1781236,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-03"
@@ -24801,6 +24875,17 @@
    "last_seen": "2026-10-24"
   },
   {
+   "video_id": "SIlKVtD0BoY",
+   "title": "🚨【GTA6 終極大劫案】幹一票大的來了！朝終章邁進，火力全開迎戰罪惡城市最高潮！",
+   "url": "https://www.youtube.com/watch?v=SIlKVtD0BoY",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 0,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "video_id": "SL26Y0dzs44",
    "title": "GTA 6 Jason & Lucia threaten their Lawyer Abe - Grand Theft Auto 6",
    "channel": "",
@@ -25265,7 +25350,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 18094999,
+   "views": 18122846,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-03"
@@ -25369,7 +25454,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 19701743,
+   "views": 19704681,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-03"
@@ -25659,6 +25744,17 @@
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-25"
+  },
+  {
+   "video_id": "Tfg0hbovSl4",
+   "title": "ノッてる姿をルシアに見られたジェイソンの反応が面白いと話題に　【GTA6】 #shorts",
+   "url": "https://www.youtube.com/watch?v=Tfg0hbovSl4",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 4074,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "Tg0qSH4lGZI",
@@ -26607,11 +26703,13 @@
   {
    "video_id": "UrVndRLTnYE",
    "title": "【俠盜獵車手6】17繼續第三章搶搶跑跑【GTA6】",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=UrVndRLTnYE",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
    "views": 139,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -26692,6 +26790,17 @@
    "kind": "",
    "first_seen": "2026-10-15",
    "last_seen": "2026-10-15"
+  },
+  {
+   "video_id": "Uw8RRw2RtQQ",
+   "title": "【GTA6最新教學】第一人稱BUG修復後又復活！全新車庫雙車觸發法公開，開車、射擊、探索都能用？R星真的太細了！",
+   "url": "https://www.youtube.com/watch?v=Uw8RRw2RtQQ",
+   "lang": "zh",
+   "game": "GTA Online",
+   "date": "2026-12-03",
+   "views": 4,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "Ux30L0OGV9A",
@@ -28093,6 +28202,17 @@
    "last_seen": "2026-11-26"
   },
   {
+   "video_id": "WbLiPseRQ-I",
+   "title": "【GTA6】開局就能拿！三把強力武器＋17000美元，位置與密碼全攻略",
+   "url": "https://www.youtube.com/watch?v=WbLiPseRQ-I",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-11-19",
+   "views": 111274,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "video_id": "Wd-vKw3XYP0",
    "title": "Grand Theft Auto 6 Gameplay and Impressions...",
    "channel": "jackfrags",
@@ -28845,7 +28965,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 5466,
+   "views": 5478,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -29120,7 +29240,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 166070,
+   "views": 166206,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-03"
@@ -29315,7 +29435,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-18",
-   "views": 13711456,
+   "views": 13718413,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-03"
@@ -29362,11 +29482,13 @@
   {
    "video_id": "YF_Wv7TRMhM",
    "title": "Meet the Richest Player in GTA 6!",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=YF_Wv7TRMhM",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-27",
    "views": 2500168,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -29412,11 +29534,13 @@
   {
    "video_id": "YJn6ny2WHGk",
    "title": "How To Clear Sunrise RV Park In GTA 6 - All Key Valuables",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=YJn6ny2WHGk",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 175,
+   "views": 200,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -30155,11 +30279,13 @@
   {
    "video_id": "ZO6p3yVuDHY",
    "title": "俠盜獵車手6 劇情攻略 (34) 最後一哩:傳承、阿鄧的搶劫情報、參加艾迪．阿科斯塔、清理貓砂、偷走風情D10、Snapmatic公鹿",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=ZO6p3yVuDHY",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 68,
+   "views": 162,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -31330,7 +31456,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 147833,
+   "views": 148124,
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-03"
@@ -31395,7 +31521,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 379,
+   "views": 424,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -31408,7 +31534,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 21990008,
+   "views": 21996730,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-03"
@@ -31486,7 +31612,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 201593,
+   "views": 202075,
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-03"
@@ -31879,7 +32005,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "aZpS_KYbzs4",
@@ -31893,6 +32019,17 @@
    "kind": "",
    "first_seen": "2026-11-15",
    "last_seen": "2026-11-15"
+  },
+  {
+   "video_id": "aalTzubkxIY",
+   "title": "GTA VI Mission 51: RIDE OR DIE Walkthrough (4K PS5 Pro)",
+   "url": "https://www.youtube.com/watch?v=aalTzubkxIY",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 3,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "abgDqxFD4TY",
@@ -35251,7 +35388,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 411480,
+   "views": 412066,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-03"
@@ -36104,6 +36241,17 @@
    "last_seen": "2026-11-19"
   },
   {
+   "video_id": "fIn_-sevlVY",
+   "title": "【GTA6】小人の村があるらしい　#shorts",
+   "url": "https://www.youtube.com/watch?v=fIn_-sevlVY",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 924,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "video_id": "fLnDS-tjbSs",
    "title": "《GTA6》《俠盜獵車手6》第三章銀行任務完美攻略！隊友全員存活、拿走1000萬美元，5大關鍵細節完整教學！",
    "channel": "",
@@ -36189,7 +36337,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 478346,
+   "views": 478915,
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-03"
@@ -36834,6 +36982,17 @@
    "last_seen": "2026-12-02"
   },
   {
+   "video_id": "gE5WK4fM95Y",
+   "title": "【阿金】5星通緝 想辦法在軍營生存24小時?《GTA6》",
+   "url": "https://www.youtube.com/watch?v=gE5WK4fM95Y",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 3104,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "video_id": "gEM-pMtQrIo",
    "title": "I’ve NEVER Seen a Tank Do THIS In GTA 6! 😮",
    "channel": "",
@@ -37231,7 +37390,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 1177,
+   "views": 1755,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -38141,7 +38300,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 509,
+   "views": 712,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -39679,7 +39838,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-03",
-   "views": 5464,
+   "views": 7767,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -39770,7 +39929,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-20",
-   "views": 237385,
+   "views": 237537,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-03"
@@ -40329,7 +40488,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 131340,
+   "views": 131753,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-03"
@@ -40953,7 +41112,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-20",
-   "views": 470789,
+   "views": 471054,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-03"
@@ -41499,7 +41658,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-03",
-   "views": 4845,
+   "views": 8775,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
@@ -43232,7 +43391,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-05",
-   "views": 4609581,
+   "views": 4609602,
    "kind": "",
    "first_seen": "2026-11-05",
    "last_seen": "2026-12-03"
@@ -44263,7 +44422,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-02",
-   "views": 208696,
+   "views": 221164,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-03"
@@ -46760,11 +46919,13 @@
   {
    "video_id": "sD_c8RiIl9w",
    "title": "【最新版】20個のGTA6オンラインの情報について",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=sD_c8RiIl9w",
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-03",
-   "views": 502,
+   "views": 3470,
+   "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
@@ -48223,7 +48384,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-19",
-   "views": 1289715,
+   "views": 1289919,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-03"
@@ -49041,6 +49202,17 @@
    "last_seen": "2026-11-30"
   },
   {
+   "video_id": "v2JM6TKSU20",
+   "title": "【GTA6】 豚小屋に行くとドニーの帽子がもらえます。　#shorts",
+   "url": "https://www.youtube.com/watch?v=v2JM6TKSU20",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 5416,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "video_id": "v3ysCNCb88E",
    "title": "GTA Online Smoke on the Water Weed Shop Product Guide 🌿 | Earn 100K Daily! (October 31st 2026)",
    "channel": "",
@@ -49297,7 +49469,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 478966,
+   "views": 479535,
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-03"
@@ -50028,7 +50200,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "wHXzktP5J44",
@@ -50926,6 +51098,17 @@
    "kind": "",
    "first_seen": "2026-10-23",
    "last_seen": "2026-10-24"
+  },
+  {
+   "video_id": "xYCtf_tlLtM",
+   "title": "🚨【GTA6 最終回】完美大結局還是悲慘命運局？老高帶你直擊 GTA6 終章通關！(PS5/雙平台)",
+   "url": "https://www.youtube.com/watch?v=xYCtf_tlLtM",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 0,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "xZIKs2ieLVI",
@@ -51860,7 +52043,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 3282266,
+   "views": 3282309,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-03"
@@ -52787,6 +52970,17 @@
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-01"
+  },
+  {
+   "video_id": "z_oRu9L9zow",
+   "title": "【GTA6】全遊戲最快的超跑免費開回家！十個記號位置、車庫密碼、怎麼進別墅一次講完",
+   "url": "https://www.youtube.com/watch?v=z_oRu9L9zow",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-03",
+   "views": 1168,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "video_id": "zb36joTeUe8",
