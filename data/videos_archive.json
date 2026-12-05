@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:03:42Z",
+ "updated": "2026-12-05T04:03:59Z",
  "videos": [
   {
    "video_id": "-2WDkE81g6I",
@@ -840,15 +840,15 @@
   {
    "video_id": "0-DbFgPfz6k",
    "title": "GTA 6 Review",
-   "channel": "",
+   "channel": "penguinz0",
    "url": "https://www.youtube.com/watch?v=0-DbFgPfz6k",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-02",
-   "views": 2294586,
+   "views": 2385941,
    "kind": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "video_id": "0-fGYW6XTjk",
@@ -1001,7 +1001,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-20",
-   "views": 533175,
+   "views": 533621,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-05"
@@ -1420,7 +1420,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-05"
   },
   {
    "video_id": "0nt66ygOnFw",
@@ -1456,10 +1456,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-23",
-   "views": 151953,
+   "views": 152698,
    "kind": "",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "video_id": "0q4hFCLjXQc",
@@ -2080,7 +2080,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 234277,
+   "views": 270953,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-05"
@@ -3507,11 +3507,13 @@
   {
    "video_id": "2seAZeQ5lDM",
    "title": "GTA 6 - 100% Walkthrough Part 17 | Merch Giveaways [No Commentary]",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=2seAZeQ5lDM",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 29024,
+   "views": 30616,
+   "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -3606,7 +3608,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "video_id": "3--JEQYRQDI",
@@ -4168,13 +4170,26 @@
    "last_seen": "2026-11-07"
   },
   {
+   "video_id": "3UkPDLA9fmc",
+   "title": "20 CREEPY GTA 6 Easter Eggs & Secrets That ONLY HAPPEN AT NIGHT!",
+   "url": "https://www.youtube.com/watch?v=3UkPDLA9fmc",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-05",
+   "views": 1351,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "video_id": "3UwkG0bn9mw",
    "title": "GTA 6 TROLLED Us 😂",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=3UwkG0bn9mw",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-04",
    "views": 9722,
+   "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -4298,11 +4313,13 @@
   {
    "video_id": "3cdupwyyhFw",
    "title": "GTA 6 - 100% Walkthrough Part 18 | Merch Giveaways [No Commentary]",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=3cdupwyyhFw",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-05",
    "views": 0,
+   "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -4665,7 +4682,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 963150,
+   "views": 964925,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-05"
@@ -5070,7 +5087,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 2833391,
+   "views": 2836130,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-05"
@@ -5395,7 +5412,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-03",
-   "views": 16169,
+   "views": 16195,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-05"
@@ -6435,7 +6452,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 121540,
+   "views": 132363,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-05"
@@ -8752,11 +8769,13 @@
   {
    "video_id": "8Q63iF1xtnI",
    "title": "GTA 6: Bravado Banshee Location - Randy's Wishlist",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=8Q63iF1xtnI",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 193,
+   "views": 311,
+   "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -9851,7 +9870,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 489583,
+   "views": 492485,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05"
@@ -10635,7 +10654,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 1742187,
+   "views": 1744986,
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-05"
@@ -11068,7 +11087,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 2743900,
+   "views": 2745807,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-05"
@@ -11302,7 +11321,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 445734,
+   "views": 447924,
    "kind": "",
    "first_seen": "2026-11-28",
    "last_seen": "2026-12-05"
@@ -11954,7 +11973,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-23",
-   "views": 444357,
+   "views": 444892,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-05"
@@ -13091,7 +13110,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-04",
-   "views": 46912,
+   "views": 47134,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-05"
@@ -14003,7 +14022,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 109937,
+   "views": 110042,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-05"
@@ -15188,7 +15207,7 @@
    "lang": "ja",
    "game": "GTA 5",
    "date": "2026-12-03",
-   "views": 7461,
+   "views": 7502,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-05"
@@ -16234,6 +16253,17 @@
    "last_seen": "2026-10-22"
   },
   {
+   "video_id": "GyFn9ozHcqA",
+   "title": "CAR DOOR VS TRAIN IN EVERY GTA GAMES!#gtaX#gta6 #gtasanandreas#gta5 #gtavi #gtav #gaming#shorts",
+   "channel": "ridampaudell",
+   "url": "https://www.youtube.com/shorts/GyFn9ozHcqA",
+   "lang": "en",
+   "game": "GTA 6",
+   "kind": "short",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "video_id": "GyN-D7bK29k",
    "title": "【俠盜獵車手6】16繼續第三章搶搶跑跑【GTA6】",
    "channel": "",
@@ -16663,6 +16693,17 @@
    "last_seen": "2026-12-02"
   },
   {
+   "video_id": "HSF6sV1uSvA",
+   "title": "GTA 6 Mission #49 - Crosstown Traffic (Chapter 3) [Full Walkthrough - PS5 4K]",
+   "url": "https://www.youtube.com/watch?v=HSF6sV1uSvA",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-05",
+   "views": 385,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "video_id": "HShznYu4DLQ",
    "title": "GTA Online Weekly Update | What to BUY & AVOID (NEW) #shorts #gtaonline #gtaupdate",
    "channel": "",
@@ -16800,7 +16841,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 4666663,
+   "views": 4671946,
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-05"
@@ -18015,6 +18056,17 @@
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25"
+  },
+  {
+   "video_id": "J1MwMWvMr0g",
+   "title": "Get a FREE Dually Truck, Legendary Mini UZI & $30,000 in GTA 6",
+   "url": "https://www.youtube.com/watch?v=J1MwMWvMr0g",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-05",
+   "views": 379,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
   },
   {
    "video_id": "J2WvqM0AdsM",
@@ -21463,7 +21515,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "video_id": "N4oD0qvvRZk",
@@ -22305,7 +22357,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 2446893,
+   "views": 2449794,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-05"
@@ -25000,7 +25052,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 12564,
+   "views": 13401,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-05"
@@ -25026,7 +25078,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-23",
-   "views": 1847179,
+   "views": 1853089,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-05"
@@ -26263,7 +26315,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 18667894,
+   "views": 18680670,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-05"
@@ -26380,7 +26432,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 19773463,
+   "views": 19775252,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-05"
@@ -29007,7 +29059,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 450329,
+   "views": 455992,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-05"
@@ -29251,11 +29303,13 @@
   {
    "video_id": "Wk13_ZXep84",
    "title": "俠盜獵車手6 劇情攻略 (38) 保母大冒險、清理貓砂．之二、搜索潛點．之三",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=Wk13_ZXep84",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 16,
+   "views": 130,
+   "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -30274,7 +30328,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 169466,
+   "views": 169488,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-05"
@@ -30672,11 +30726,13 @@
   {
    "video_id": "YOW59Uby3WM",
    "title": "GTA 6 Has An Unbelievable Level of Detail",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=YOW59Uby3WM",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 1615,
+   "views": 2858,
+   "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -31277,10 +31333,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 79913,
+   "views": 84864,
    "kind": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "video_id": "ZIPMQrdl1J0",
@@ -31439,6 +31495,17 @@
    "last_seen": "2026-10-19"
   },
   {
+   "video_id": "ZT6Usx0Qt68",
+   "title": "【俠盜獵車手6】海牛汽車旅館 什麼都沒拿到還被鱷魚咬【GTA6】",
+   "url": "https://www.youtube.com/watch?v=ZT6Usx0Qt68",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-05",
+   "views": 12,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "video_id": "ZTPuh-avYrg",
    "title": "GOOD BYE WE WILL MIS YOU AVENGERS BROTHERS PART 2 #gta5 #shorts #viral",
    "channel": "Games Zone 007",
@@ -31506,11 +31573,13 @@
   {
    "video_id": "ZYFzMPZm-tQ",
    "title": "GTA 6 Bank Robbery With ZERO Wanted Stars! Here’s How",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=ZYFzMPZm-tQ",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 335,
+   "views": 1026,
+   "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -32429,11 +32498,13 @@
   {
    "video_id": "_axFH0r-79Y",
    "title": "GTA 6 - Reynolds Kit Car FULL Customization! (Kellison J4)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=_axFH0r-79Y",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-04",
    "views": 4595,
+   "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -32614,7 +32685,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 151896,
+   "views": 151970,
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-05"
@@ -32692,7 +32763,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 22126146,
+   "views": 22130288,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-05"
@@ -33396,7 +33467,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 536064,
+   "views": 536232,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-05"
@@ -34908,7 +34979,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 14154,
+   "views": 15058,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-05"
@@ -35085,11 +35156,13 @@
   {
    "video_id": "cV3sTVFvuY4",
    "title": "NEW Christmas Weapons, GOOCH Event, FREE Outfits, GTA 6, Money, GTA 5 DLC 2026 (GTA Online Update)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=cV3sTVFvuY4",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-05",
    "views": 73,
+   "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -36606,11 +36679,13 @@
   {
    "video_id": "e86sMcK0R-A",
    "title": "《GTA6》《俠盜獵車手6》第三章必做4件事！3輛稀有載具、限定保時捷718、永久車庫完整取得攻略！",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=e86sMcK0R-A",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 38,
+   "views": 216,
+   "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -37599,7 +37674,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 491334,
+   "views": 492254,
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-05"
@@ -38303,7 +38378,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 8504,
+   "views": 8644,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-05"
@@ -39174,7 +39249,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-04",
-   "views": 11006,
+   "views": 11355,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-05"
@@ -39255,7 +39330,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-05"
   },
   {
    "video_id": "hL2vxUmOC2M",
@@ -39490,6 +39565,17 @@
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-11-24"
+  },
+  {
+   "video_id": "hdEpXwc005U",
+   "title": "GTA 6 Barn Find #2: Insane Offroad Banshee (Dodge Viper)",
+   "url": "https://www.youtube.com/watch?v=hdEpXwc005U",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-05",
+   "views": 24015,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
   },
   {
    "video_id": "hdyX0E0gZBE",
@@ -40562,11 +40648,13 @@
   {
    "video_id": "ihUDSyaR5PA",
    "title": "GTA 6 LIBERTY CITY DLC DISCOVERED? ROCKSTAR FOUNDER'S NEW GAME & MORE",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=ihUDSyaR5PA",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-04",
    "views": 123518,
+   "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -41347,7 +41435,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-20",
-   "views": 241972,
+   "views": 242003,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-05"
@@ -41711,7 +41799,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-03",
-   "views": 19621,
+   "views": 19655,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-05"
@@ -45526,10 +45614,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 99912,
+   "views": 100645,
    "kind": "",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "video_id": "ooFUpD8s0ig",
@@ -46939,7 +47027,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "video_id": "qNGYy4PVuU0",
@@ -48056,7 +48144,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 13815,
+   "views": 14303,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-05"
@@ -48576,7 +48664,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-03",
-   "views": 41337,
+   "views": 41780,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-05"
@@ -49202,7 +49290,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 95766,
+   "views": 96098,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05"
@@ -50768,7 +50856,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 19046,
+   "views": 19730,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-05"
@@ -51214,7 +51302,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 109552,
+   "views": 110204,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-05"
@@ -51227,7 +51315,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 491716,
+   "views": 492788,
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-05"
@@ -52093,11 +52181,13 @@
   {
    "video_id": "wLoZJfu0utA",
    "title": "GTA 6: How To Steal Pegassi Infernus For Randy",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=wLoZJfu0utA",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 96,
+   "views": 304,
+   "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -52126,6 +52216,17 @@
    "kind": "",
    "first_seen": "2026-11-04",
    "last_seen": "2026-11-04"
+  },
+  {
+   "video_id": "wNwckCf-FJ0",
+   "title": "ヘリが墜落して見えた景色【GTA6】 #gta6",
+   "url": "https://www.youtube.com/watch?v=wNwckCf-FJ0",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-05",
+   "views": 1453,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
   },
   {
    "video_id": "wOvEmjUkLZs",
@@ -52533,11 +52634,13 @@
   {
    "video_id": "wxYUpFaTg4o",
    "title": "店を襲い続ければ 100億円稼げるはず【GTA6】",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=wxYUpFaTg4o",
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-28",
    "views": 208363,
+   "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -53890,7 +53993,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 3283532,
+   "views": 3283557,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-05"
@@ -54358,7 +54461,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-04",
-   "views": 18908,
+   "views": 19086,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-05"
