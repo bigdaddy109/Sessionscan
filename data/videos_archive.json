@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:00:01Z",
+ "updated": "2026-12-07T06:03:53Z",
  "videos": [
   {
    "video_id": "-2WDkE81g6I",
@@ -1638,7 +1638,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-05",
-   "views": 17790,
+   "views": 17876,
    "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-07"
@@ -2197,7 +2197,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 485697,
+   "views": 485861,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-07"
@@ -5323,7 +5323,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 2898105,
+   "views": 2900355,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-07"
@@ -5760,11 +5760,13 @@
   {
    "video_id": "57khh_ukVtM",
    "title": "GTA 6: La Perle Lab - Find & Destroy In La Perle",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=57khh_ukVtM",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 184,
+   "views": 235,
+   "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
   },
@@ -6530,7 +6532,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-06",
-   "views": 16703,
+   "views": 16939,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-07"
@@ -6699,7 +6701,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-26",
-   "views": 710570,
+   "views": 710612,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-07"
@@ -11581,7 +11583,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 2781086,
+   "views": 2781914,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-07"
@@ -11841,7 +11843,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 484132,
+   "views": 484175,
    "kind": "",
    "first_seen": "2026-11-28",
    "last_seen": "2026-12-07"
@@ -12146,6 +12148,17 @@
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-11-10"
+  },
+  {
+   "video_id": "BTFS3RrqoG4",
+   "title": "Asambhav Sa Mission Kuttu Bhai Ke Saath! 🐕🔥 | GTA 6 - EP 19",
+   "url": "https://www.youtube.com/watch?v=BTFS3RrqoG4",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-07",
+   "views": 16,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
   },
   {
    "video_id": "BTH8CJneW1c",
@@ -12555,11 +12568,13 @@
   {
    "video_id": "BrSTmr8mfl8",
    "title": "I Found Every Monster in GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=BrSTmr8mfl8",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 1591,
+   "views": 1520,
+   "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
   },
@@ -12644,11 +12659,13 @@
   {
    "video_id": "By7QTUTV1MQ",
    "title": "GTA 6 Has 33,000 Unique NPCs - Rockstar News #gta6 #gtavi #gtaonline",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=By7QTUTV1MQ",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 1611,
+   "views": 1770,
+   "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
   },
@@ -15814,7 +15831,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-02",
-   "views": 1606980,
+   "views": 1617566,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-07"
@@ -16464,7 +16481,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 2152276,
+   "views": 2153243,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-07"
@@ -17621,7 +17638,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 4841334,
+   "views": 4848502,
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-07"
@@ -21711,7 +21728,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 6866,
+   "views": 6895,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-07"
@@ -22426,7 +22443,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 10300,
+   "views": 10330,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-07"
@@ -23375,7 +23392,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 2479646,
+   "views": 2480583,
    "kind": "",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-07"
@@ -26187,7 +26204,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-23",
-   "views": 1955057,
+   "views": 1955206,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-07"
@@ -26425,6 +26442,17 @@
    "kind": "",
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-15"
+  },
+  {
+   "video_id": "RjeK4hBEgXE",
+   "title": "《GTA 6》道森大壩驚現神秘水房！放乾整座水庫，竟牽出BIALKE與梅爾博士的克隆陰謀？控制台與實驗室高度相似，水利系統連接弗蘭普頓島！Project Remus背後究竟藏著什麼秘密？",
+   "url": "https://www.youtube.com/watch?v=RjeK4hBEgXE",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-07",
+   "views": 1,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
   },
   {
    "video_id": "Rk1mrWKAvtM",
@@ -27502,7 +27530,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 19325710,
+   "views": 19327760,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-07"
@@ -27632,7 +27660,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 19857263,
+   "views": 19857479,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-07"
@@ -27957,7 +27985,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 358402,
+   "views": 358491,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-07"
@@ -30402,7 +30430,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 554446,
+   "views": 554572,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-07"
@@ -32336,7 +32364,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 742453,
+   "views": 743021,
    "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-07"
@@ -34225,7 +34253,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 22267415,
+   "views": 22267683,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-07"
@@ -34942,7 +34970,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 540546,
+   "views": 540550,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-07"
@@ -35919,7 +35947,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 2593,
+   "views": 2726,
    "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
@@ -37327,7 +37355,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 187298,
+   "views": 187875,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-07"
@@ -38380,7 +38408,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 436119,
+   "views": 436622,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-07"
@@ -38822,7 +38850,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-06",
-   "views": 47769,
+   "views": 47784,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-07"
@@ -39383,7 +39411,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 505414,
+   "views": 505439,
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-07"
@@ -40412,7 +40440,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 2326,
+   "views": 2291,
    "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
@@ -41759,11 +41787,13 @@
   {
    "video_id": "hx9OHLv8VHY",
    "title": "《GTA6》《俠盜獵車手6》兩大靶場全金牌完整攻略！5倍計分技巧、武器選擇、射擊專家獎盃解鎖教學！",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=hx9OHLv8VHY",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 37,
+   "views": 42,
+   "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
   },
@@ -42999,7 +43029,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-02",
-   "views": 536759,
+   "views": 536999,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-07"
@@ -43339,7 +43369,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-20",
-   "views": 245668,
+   "views": 245672,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-07"
@@ -43430,7 +43460,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 397872,
+   "views": 397936,
    "kind": "",
    "first_seen": "2026-11-28",
    "last_seen": "2026-12-07"
@@ -45705,7 +45735,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 1487,
+   "views": 1565,
    "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
@@ -46542,7 +46572,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "video_id": "nUHJDZsTlF4",
@@ -46931,7 +46961,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 11037,
+   "views": 11058,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-07"
@@ -47563,11 +47593,13 @@
   {
    "video_id": "ok8UqAxy7-o",
    "title": "《GTA VI》#45 電訊炸騙 (完美條件) | PS5 Pro 4K (阿俊+Eli一齊玩)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=ok8UqAxy7-o",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-07",
    "views": 1023,
+   "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
   },
@@ -49306,7 +49338,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "video_id": "qf_jws6sZA4",
@@ -51439,7 +51471,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 690,
+   "views": 710,
    "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
@@ -53568,7 +53600,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 512410,
+   "views": 512428,
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-07"
@@ -54023,7 +54055,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 8235,
+   "views": 8090,
    "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
@@ -56482,10 +56514,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 2569904,
+   "views": 2641784,
    "kind": "",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "video_id": "ydLka_hm-Fg",
