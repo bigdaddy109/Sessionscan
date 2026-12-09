@@ -5,7 +5,7 @@
   "title": "Grand Theft Auto VI: Out Now",
   "channel": "Rockstar Games",
   "url": "https://www.youtube.com/watch?v=_yl5ELcmugI",
-  "views": 22352864,
+  "views": 22353360,
   "date": "2026-11-10",
   "lang": "en",
   "game": "GTA 6"
@@ -16,7 +16,7 @@
   "title": "Grand Theft Auto VI: Pre-Load Now",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=TIPlpDAsfWo",
-  "views": 19908822,
+  "views": 19909283,
   "date": "2026-11-10",
   "lang": "en",
   "game": "GTA 6"
@@ -27,7 +27,7 @@
   "title": "Grand Theft Auto VI Now Available",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=T95WGWkx7P0",
-  "views": 19758282,
+  "views": 19761922,
   "date": "2026-11-19",
   "lang": "en",
   "game": "GTA 6"
@@ -49,8 +49,19 @@
   "title": "Grand Theft Auto VI: The Festival",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=AvBcfBrBl60",
-  "views": 2804419,
+  "views": 2804655,
   "date": "2026-11-10",
+  "lang": "en",
+  "game": "GTA 6"
+ },
+ {
+  "id": "0-DbFgPfz6k",
+  "video_id": "0-DbFgPfz6k",
+  "title": "GTA 6 Review",
+  "channel": "",
+  "url": "https://www.youtube.com/watch?v=0-DbFgPfz6k",
+  "views": 2676065,
+  "date": "2026-12-02",
   "lang": "en",
   "game": "GTA 6"
  },
@@ -66,6 +77,28 @@
   "game": "GTA 6"
  },
  {
+  "id": "ENVC5G6A4mY",
+  "video_id": "ENVC5G6A4mY",
+  "title": "I Breached The Prison UNDETECTED in GTA 6...",
+  "channel": "",
+  "url": "https://www.youtube.com/watch?v=ENVC5G6A4mY",
+  "views": 2151472,
+  "date": "2026-12-07",
+  "lang": "en",
+  "game": "GTA 6"
+ },
+ {
+  "id": "JKOiX2OIFbQ",
+  "video_id": "JKOiX2OIFbQ",
+  "title": "GTA VI vs GTA V - Physics and Details Comparison",
+  "channel": "Betaz",
+  "url": "https://www.youtube.com/watch?v=JKOiX2OIFbQ",
+  "views": 2024484,
+  "date": "2026-11-19",
+  "lang": "en",
+  "game": "GTA 6"
+ },
+ {
   "id": "FX7_uHFsslM",
   "video_id": "FX7_uHFsslM",
   "title": "GTA 6: 30 Hidden Gameplay Mechanics I Wish I Knew Sooner",
@@ -73,39 +106,6 @@
   "url": "https://www.youtube.com/watch?v=FX7_uHFsslM",
   "views": 1832459,
   "date": "2026-12-02",
-  "lang": "en",
-  "game": "GTA 6"
- },
- {
-  "id": "h32xa5IZ6YI",
-  "video_id": "h32xa5IZ6YI",
-  "title": "Grand Theft Auto VI: Jetzt erhältlich",
-  "channel": "",
-  "url": "https://www.youtube.com/watch?v=h32xa5IZ6YI",
-  "views": 1372337,
-  "date": "2026-11-10",
-  "lang": "en",
-  "game": "GTA 6"
- },
- {
-  "id": "A-otAd_R6RM",
-  "video_id": "A-otAd_R6RM",
-  "title": "The Hunt for Every Legendary Animal in GTA 6",
-  "channel": "",
-  "url": "https://www.youtube.com/watch?v=A-otAd_R6RM",
-  "views": 1304712,
-  "date": "2026-11-28",
-  "lang": "en",
-  "game": "GTA 6"
- },
- {
-  "id": "BWUjs-FxGIU",
-  "video_id": "BWUjs-FxGIU",
-  "title": "DON'T Finish Chapter 3 in GTA 6 Until You Do THIS!",
-  "channel": "",
-  "url": "https://www.youtube.com/watch?v=BWUjs-FxGIU",
-  "views": 1126608,
-  "date": "2026-11-25",
   "lang": "en",
   "game": "GTA 6"
  }
