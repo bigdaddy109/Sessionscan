@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:04:25Z",
+ "updated": "2026-12-10T06:03:59Z",
  "videos": [
   {
    "video_id": "-2WDkE81g6I",
@@ -1885,10 +1885,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 41141405,
+   "views": 42382262,
    "kind": "",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "16dRFou5LT4",
@@ -2249,10 +2249,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 18619677,
+   "views": 19366038,
    "kind": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "1PQdLe7kfdI",
@@ -2353,7 +2353,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 551892,
+   "views": 553238,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-10"
@@ -3450,7 +3450,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "2TugFv6x858",
@@ -5074,10 +5074,10 @@
    "lang": "en",
    "game": "GTA 5",
    "date": "2026-11-17",
-   "views": 27495107,
+   "views": 28254505,
    "kind": "",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "3oaPq-SFJxs",
@@ -7522,7 +7522,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 326461,
+   "views": 343173,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-10"
@@ -8213,10 +8213,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-20",
-   "views": 21558792,
+   "views": 22242600,
    "kind": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "6yarGvueiF4",
@@ -9229,7 +9229,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 34856,
+   "views": 39927,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-10"
@@ -11055,7 +11055,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 557834,
+   "views": 558400,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-10"
@@ -12558,7 +12558,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-09",
-   "views": 14598,
+   "views": 14793,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-10"
@@ -12636,7 +12636,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 509553,
+   "views": 510191,
    "kind": "",
    "first_seen": "2026-11-28",
    "last_seen": "2026-12-10"
@@ -15413,10 +15413,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-23",
-   "views": 14928723,
+   "views": 15665529,
    "kind": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "DzgxG0XJvbo",
@@ -15701,7 +15701,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 119945,
+   "views": 120096,
    "kind": "",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-10"
@@ -17536,7 +17536,7 @@
    "lang": "ja",
    "game": "GTA 5",
    "date": "2026-12-10",
-   "views": 938,
+   "views": 1830,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
@@ -19390,6 +19390,17 @@
    "last_seen": "2026-11-02"
   },
   {
+   "video_id": "IGGnMVC_NOM",
+   "title": "GTA 6: Meteorite Under the Metal Tower — Dudz Island, North of Goose Key",
+   "url": "https://www.youtube.com/watch?v=IGGnMVC_NOM",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-10",
+   "views": 3,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
    "video_id": "IGYVD4DP_LE",
    "title": "【阿杰】《GTA 6》神細節實測！海邊發現「綠鬣蜥大本營」，裝滿皮卡竟觸發數量上限消失？！意外找到隱藏「動物園」，餵老虎會吃嗎？｜俠盜獵車手6",
    "channel": "",
@@ -19712,7 +19723,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "Ibjui8-Z2lw",
@@ -22589,6 +22600,7 @@
    "game": "GTA 6",
    "date": "2026-12-07",
    "views": 1720205,
+   "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
   },
@@ -22821,7 +22833,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-09",
-   "views": 4285,
+   "views": 4420,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-10"
@@ -23241,6 +23253,18 @@
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-07"
+  },
+  {
+   "video_id": "M62V9qsLOzo",
+   "title": "GTA 6 Online's Release Date Might've Leaked...",
+   "channel": "TGG",
+   "url": "https://www.youtube.com/watch?v=M62V9qsLOzo",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-10",
+   "views": 15775,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "M6TvNKCHS34",
@@ -24849,7 +24873,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 33400,
+   "views": 33761,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-10"
@@ -25980,7 +26004,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 22583,
+   "views": 23596,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
@@ -28012,7 +28036,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-23",
-   "views": 2036211,
+   "views": 2037786,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-10"
@@ -28744,6 +28768,17 @@
    "kind": "",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26"
+  },
+  {
+   "video_id": "SBc93zGBl1k",
+   "title": "GTA Online: Mansions Are HERE — The Complete Safehouse in the Hills Beginner Guide",
+   "url": "https://www.youtube.com/watch?v=SBc93zGBl1k",
+   "lang": "en",
+   "game": "GTA Online",
+   "date": "2026-12-10",
+   "views": 1,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "SC4O0JqURTs",
@@ -29535,7 +29570,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 20009282,
+   "views": 20022609,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-10"
@@ -29665,7 +29700,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 19939324,
+   "views": 19940919,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-10"
@@ -29964,7 +29999,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 222,
+   "views": 576,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
@@ -30172,10 +30207,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 13550827,
+   "views": 14969088,
    "kind": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "TmoHUgciS5Y",
@@ -32682,7 +32717,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 609357,
+   "views": 610529,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-10"
@@ -32816,6 +32851,17 @@
    "kind": "",
    "first_seen": "2026-11-03",
    "last_seen": "2026-11-03"
+  },
+  {
+   "video_id": "WVhHRWs2YyI",
+   "title": "俠盜獵車手6 劇情攻略 (49) 幽靈事件、狩獵目標:麝香腺體與鱷魚皮、Snapmatic沼澤短吻鱷、釣大魚．之三",
+   "url": "https://www.youtube.com/watch?v=WVhHRWs2YyI",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-10",
+   "views": 63,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "WXmjFD_2xjg",
@@ -34055,7 +34101,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 175613,
+   "views": 175616,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-10"
@@ -34241,6 +34287,17 @@
    "kind": "short",
    "first_seen": "2026-10-25",
    "last_seen": "2026-11-14"
+  },
+  {
+   "video_id": "YAd_k6ZG5wQ",
+   "title": "GTA 6: Meteorite Inside the Beached Whale — Port Gellhorn, South of Wild Hog Point",
+   "url": "https://www.youtube.com/watch?v=YAd_k6ZG5wQ",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-10",
+   "views": 15,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "YBzgMpanR1s",
@@ -34510,7 +34567,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-10",
-   "views": 1920,
+   "views": 5567,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
@@ -34798,7 +34855,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 854750,
+   "views": 856678,
    "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-10"
@@ -35032,7 +35089,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 2273,
+   "views": 2401,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-10"
@@ -35229,7 +35286,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 95036,
+   "views": 95448,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-10"
@@ -36765,7 +36822,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-24",
-   "views": 159059,
+   "views": 159216,
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-10"
@@ -36869,7 +36926,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-10",
-   "views": 22406305,
+   "views": 22409599,
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-10"
@@ -37625,7 +37682,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 545589,
+   "views": 545755,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-10"
@@ -38029,6 +38086,8 @@
    "url": "https://www.youtube.com/shorts/b8FPLPILMPg",
    "lang": "en",
    "game": "GTA 5",
+   "date": "",
+   "views": null,
    "kind": "short",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
@@ -38149,6 +38208,17 @@
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
+  },
+  {
+   "video_id": "bGEzcB5iRyk",
+   "title": "GTA 6: Meteorite on a Fallen Log — East Lummox County Tiny Island",
+   "url": "https://www.youtube.com/watch?v=bGEzcB5iRyk",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-10",
+   "views": 59,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "bGXH0sl77PA",
@@ -38561,7 +38631,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-09",
-   "views": 6918,
+   "views": 11281,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
@@ -41295,7 +41365,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 195467,
+   "views": 210480,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-10"
@@ -41615,11 +41685,13 @@
   {
    "video_id": "eLBiJVffegY",
    "title": "【阿杰】GTA6挖土機的真正功用?! #gta6 #shorts",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=eLBiJVffegY",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 0,
+   "views": 152,
+   "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
   },
@@ -42439,7 +42511,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 517866,
+   "views": 518093,
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-10"
@@ -44342,7 +44414,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "hL2vxUmOC2M",
@@ -44547,7 +44619,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 16561,
+   "views": 17532,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-10"
@@ -46382,7 +46454,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-02",
-   "views": 638912,
+   "views": 641412,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-10"
@@ -46735,7 +46807,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-20",
-   "views": 249542,
+   "views": 249604,
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-10"
@@ -46791,6 +46863,17 @@
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-03"
+  },
+  {
+   "video_id": "jiVJHoylJ6s",
+   "title": "These Motorcycles Are Faster Than Supercars in GTA 6",
+   "url": "https://www.youtube.com/watch?v=jiVJHoylJ6s",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-10",
+   "views": 979,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "jiarFRC7_Fk",
@@ -47506,6 +47589,17 @@
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-07"
+  },
+  {
+   "video_id": "kWdXKgq0OmE",
+   "title": "DOKEV New Gameplay Teaser Trailer (Open World Game Like GTA 6 By Crimson Desert Devs Coming 2027)",
+   "url": "https://www.youtube.com/watch?v=kWdXKgq0OmE",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-10",
+   "views": 80,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "kXngscc9_nQ",
@@ -48412,7 +48506,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-02",
-   "views": 75979,
+   "views": 76121,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-10"
@@ -48568,7 +48662,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 2195,
+   "views": 2395,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-10"
@@ -49935,7 +50029,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 91136,
+   "views": 91250,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-10"
@@ -49948,7 +50042,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 241,
+   "views": 452,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
@@ -50225,6 +50319,17 @@
    "kind": "",
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16"
+  },
+  {
+   "video_id": "nY7PietY5Xo",
+   "title": "And the police didn’t even respond to this #gtavi #gta #gta6clips #gta6shorts #gta6funny",
+   "url": "https://www.youtube.com/watch?v=nY7PietY5Xo",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-10",
+   "views": 188,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "nYQR_ambePk",
@@ -51525,7 +51630,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-09",
-   "views": 27555,
+   "views": 28003,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-10"
@@ -53221,7 +53326,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 951,
+   "views": 1780,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
@@ -54029,7 +54134,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 423745,
+   "views": 429565,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-10"
@@ -54128,11 +54233,13 @@
   {
    "video_id": "rfUyQOrMTpQ",
    "title": "PS5[俠盜獵車手6:Grand Theft Auto VI]推最後主線｜來跑各種挑戰｜雷歐奈達州的救贖 #18#GTA6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=rfUyQOrMTpQ",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-10",
    "views": 197,
+   "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
   },
@@ -57913,10 +58020,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 11270772,
+   "views": 12806194,
    "kind": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-10"
   },
   {
    "video_id": "vnk3x7bavJE",
@@ -58212,7 +58319,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 405396,
+   "views": 405670,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-10"
@@ -58992,7 +59099,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-02",
-   "views": 145034,
+   "views": 145637,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-10"
@@ -59863,7 +59970,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-09",
-   "views": 59592,
+   "views": 59712,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-10"
