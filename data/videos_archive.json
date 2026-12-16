@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:10:33Z",
+ "updated": "2026-12-16T22:05:11Z",
  "videos": [
   {
    "video_id": "-2WDkE81g6I",
@@ -958,7 +958,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 1483007,
+   "views": 1483107,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-16"
@@ -5821,6 +5821,17 @@
    "last_seen": "2026-11-25"
   },
   {
+   "video_id": "45LQ24Mtsk8",
+   "title": "How To Get $2,000,000 in the Fastest Way Possible in GTA 6",
+   "url": "https://www.youtube.com/watch?v=45LQ24Mtsk8",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-16",
+   "views": 314,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
    "video_id": "45Y9ogNxOmY",
    "title": "🔴 GTA 5 ONLINE LIVE STREAM 4K PS5 Pro JP&US.Ver GTAオンライン グラセフ 拡張版 Chill Money Grinding 255.26.10.25",
    "channel": "Wasted_8D Gaming",
@@ -6492,6 +6503,8 @@
    "url": "https://www.youtube.com/shorts/4qiMJ-b4h84",
    "lang": "en",
    "game": "GTA Online",
+   "date": "",
+   "views": null,
    "kind": "short",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -6911,6 +6924,17 @@
    "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
+  },
+  {
+   "video_id": "5COOXZfHxso",
+   "title": "The NPC Who Dug a Hole Through The Earth | GTA 6",
+   "url": "https://www.youtube.com/watch?v=5COOXZfHxso",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-16",
+   "views": 59,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
   },
   {
    "video_id": "5CgDpeQcYJg",
@@ -7609,7 +7633,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-16",
-   "views": 56374,
+   "views": 58889,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -10267,10 +10291,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 1294337,
+   "views": 1346696,
    "kind": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16"
   },
   {
    "video_id": "7uySy2NWCDw",
@@ -12654,7 +12678,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 1480035,
+   "views": 1481980,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-16"
@@ -17792,7 +17816,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 1111,
+   "views": 2637,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -18104,7 +18128,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 31606,
+   "views": 34002,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -18130,7 +18154,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-16",
-   "views": 12254,
+   "views": 12389,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -18912,7 +18936,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-02",
-   "views": 2105108,
+   "views": 2108060,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-16"
@@ -19527,6 +19551,17 @@
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14"
+  },
+  {
+   "video_id": "GErMstYx_a4",
+   "title": "[MYSTÈRE] GTA 6 - L'HOMME QUI PLANE (GLIDING MAN) - NOUVEL ÉVÉNEMENT OVNIS/ALIENS",
+   "url": "https://www.youtube.com/watch?v=GErMstYx_a4",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-16",
+   "views": 3165,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
   },
   {
    "video_id": "GFV-r9g1zKI",
@@ -20966,7 +21001,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 6232,
+   "views": 6397,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -21096,7 +21131,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 2222,
+   "views": 2624,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -22827,7 +22862,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-15",
-   "views": 26007,
+   "views": 26141,
    "kind": "",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-16"
@@ -22892,10 +22927,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 1046140,
+   "views": 1085623,
    "kind": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16"
   },
   {
    "video_id": "JHgxUguGxzw",
@@ -23438,7 +23473,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 3360,
+   "views": 3613,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -25836,7 +25871,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 92660,
+   "views": 93372,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-16"
@@ -29021,7 +29056,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-15",
-   "views": 258693,
+   "views": 259630,
    "kind": "",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-16"
@@ -33200,7 +33235,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 21496777,
+   "views": 21514217,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-16"
@@ -34060,7 +34095,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 1266,
+   "views": 1327,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -34281,7 +34316,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 233022,
+   "views": 233177,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-16"
@@ -34918,13 +34953,13 @@
   },
   {
    "video_id": "UeCY1JoJdu8",
-   "title": "《俠盜獵車手6》真的有媒體說得那麼神？",
+   "title": "《俠盜獵車手6》真的有媒體說得這麼好玩？",
    "channel": "遊戲生菜",
    "url": "https://www.youtube.com/watch?v=UeCY1JoJdu8",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 104221,
+   "views": 104440,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-16"
@@ -36109,7 +36144,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 1815,
+   "views": 1888,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -37168,10 +37203,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 1928243,
+   "views": 1940424,
    "kind": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16"
   },
   {
    "video_id": "WowUniHeTQ4",
@@ -39048,7 +39083,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 943487,
+   "views": 943631,
    "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-16"
@@ -39269,7 +39304,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 76324,
+   "views": 81087,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -39544,7 +39579,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 144074,
+   "views": 144390,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-16"
@@ -41322,11 +41357,13 @@
   {
    "video_id": "_tFn6RqjYD8",
    "title": "【阿金直播】GTA6連續直播第30天！9點巔峰極速聯動爆改Supra A80！",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=_tFn6RqjYD8",
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-16",
    "views": 0,
+   "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
   },
@@ -41728,7 +41765,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 149849,
+   "views": 199541,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -44204,7 +44241,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 1052152,
+   "views": 1052396,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-16"
@@ -45259,7 +45296,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-16",
-   "views": 7036,
+   "views": 7429,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -45311,7 +45348,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 27566,
+   "views": 28404,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -45909,10 +45946,10 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-11-29",
-   "views": 2210575,
+   "views": 2253870,
    "kind": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16"
   },
   {
    "video_id": "dckQ56Ro5_0",
@@ -46455,7 +46492,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-25",
-   "views": 890449,
+   "views": 891285,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16"
@@ -48017,7 +48054,7 @@
    "lang": "en",
    "game": "GTA Online",
    "date": "2026-12-09",
-   "views": 911235,
+   "views": 912822,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-16"
@@ -48201,7 +48238,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-16",
-   "views": 38483,
+   "views": 38662,
    "kind": "",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-16"
@@ -48751,6 +48788,17 @@
    "kind": "",
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-17"
+  },
+  {
+   "video_id": "gN17-55hAJM",
+   "title": "Les OVNIS & Aliens continuent les enlèvements dans #GTA6 #GTAVI !",
+   "url": "https://www.youtube.com/watch?v=gN17-55hAJM",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-16",
+   "views": 562,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
   },
   {
    "video_id": "gNMTCbS8Ytg",
@@ -49481,6 +49529,17 @@
    "last_seen": "2026-11-28"
   },
   {
+   "video_id": "h0IWrkOHRr8",
+   "title": "【GTA6】善良な市民 ヒカキンのグラセフ6実況生配信【Day7】〜大晦日に向けて〜",
+   "url": "https://www.youtube.com/watch?v=h0IWrkOHRr8",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-15",
+   "views": 882342,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
    "video_id": "h0PqkzJxn-g",
    "title": "The GTA 6 Map is Getting Ridiculous",
    "channel": "",
@@ -50008,7 +50067,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 212570,
+   "views": 218145,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -50242,7 +50301,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-05",
-   "views": 1530748,
+   "views": 1531054,
    "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-16"
@@ -50933,7 +50992,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-15",
-   "views": 155339,
+   "views": 156080,
    "kind": "",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-16"
@@ -51466,7 +51525,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 1196218,
+   "views": 1227373,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -51921,7 +51980,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-13",
-   "views": 123736,
+   "views": 124184,
    "kind": "",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-16"
@@ -52038,7 +52097,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 21217,
+   "views": 22442,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -53782,7 +53841,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 4638,
+   "views": 4749,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -54562,7 +54621,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-02",
-   "views": 83723,
+   "views": 84372,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-16"
@@ -56345,7 +56404,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 98028,
+   "views": 98046,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-16"
@@ -57517,10 +57576,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 1120738,
+   "views": 1131075,
    "kind": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16"
   },
   {
    "video_id": "oOaYbPNAhdg",
@@ -58691,7 +58750,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 1171776,
+   "views": 1175985,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-16"
@@ -59475,7 +59534,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-15",
-   "views": 12830,
+   "views": 12832,
    "kind": "",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-16"
@@ -63810,7 +63869,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 9529,
+   "views": 9839,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -64057,7 +64116,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 5925,
+   "views": 6973,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -66301,10 +66360,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 2031940,
+   "views": 2080220,
    "kind": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16"
   },
   {
    "video_id": "wggpQwkolV0",
@@ -66548,7 +66607,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-02",
-   "views": 186858,
+   "views": 187256,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-16"
@@ -67380,7 +67439,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-16",
-   "views": 5553,
+   "views": 5696,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
@@ -68240,10 +68299,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 1814676,
+   "views": 1828385,
    "kind": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16"
   },
   {
    "video_id": "yQCLLN0azZs",
