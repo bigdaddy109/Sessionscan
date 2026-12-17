@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:34:19Z",
+ "updated": "2026-12-17T06:04:41Z",
  "videos": [
   {
    "video_id": "-0UHcGyvzuY",
@@ -9,7 +9,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 8197,
+   "views": 8364,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -815,7 +815,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 561,
+   "views": 900,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -2042,6 +2042,7 @@
    "game": "GTA Online",
    "date": "2026-12-17",
    "views": 1,
+   "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -5892,7 +5893,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 11726,
+   "views": 15404,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-17"
@@ -7597,10 +7598,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-15",
-   "views": 42087,
+   "views": 42529,
    "kind": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "5hjBBWMm8pM",
@@ -10855,10 +10856,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 1779342,
+   "views": 1890968,
    "kind": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "8HfHUUB8To8",
@@ -16155,6 +16156,17 @@
    "last_seen": "2026-10-19"
   },
   {
+   "video_id": "ClR0pdcd5DU",
+   "title": "《GTA VI》#62 渡渡鳥起義! 任務完結 | PS5 Pro 4K (阿俊+Eli一齊玩)",
+   "url": "https://www.youtube.com/watch?v=ClR0pdcd5DU",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-15",
+   "views": 14265,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
    "video_id": "ClW5-mcQc4U",
    "title": "How to Get GTA 6's Allegedly Strongest Pickup — Gunrunner Kamacho | GTA 6",
    "channel": "SessionScan",
@@ -18235,7 +18247,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 38760,
+   "views": 42836,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-17"
@@ -19311,11 +19323,13 @@
   {
    "video_id": "FocA0LQWR2o",
    "title": "20 Creepy Unknown Facts In GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=FocA0LQWR2o",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-16",
    "views": 190,
+   "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -19431,7 +19445,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 1821,
+   "views": 2137,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -23125,10 +23139,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 20568,
+   "views": 506527,
    "kind": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "JKOiX2OIFbQ",
@@ -23320,10 +23334,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-15",
-   "views": 10709,
+   "views": 14916,
    "kind": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "JU4HBXNasCw",
@@ -23632,7 +23646,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 4104,
+   "views": 4384,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-17"
@@ -24496,6 +24510,17 @@
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19"
+  },
+  {
+   "video_id": "KQiBREVps4w",
+   "title": "GRAND THEFT AUTO VI: ORIGINAL SCORE BY JUSTICE",
+   "url": "https://www.youtube.com/watch?v=KQiBREVps4w",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-16",
+   "views": 26412,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "KQj-a5XX7uk",
@@ -25783,10 +25808,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-12",
-   "views": 50610,
+   "views": 51485,
    "kind": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "LXq3rhCifSA",
@@ -27752,6 +27777,17 @@
    "last_seen": "2026-12-09"
   },
   {
+   "video_id": "NiIxFYpNY4g",
+   "title": "COMMENT DÉBLOQUER LES PRIVILÈGES DES DRAGONS CÉLESTES SUR GTA 6 #shorts",
+   "url": "https://www.youtube.com/watch?v=NiIxFYpNY4g",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-15",
+   "views": 173139,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
    "video_id": "NixKoHGHxko",
    "title": "GTA 6 - Part 18 - Jason's Impossible Test",
    "channel": "",
@@ -28116,6 +28152,17 @@
    "last_seen": "2026-11-28"
   },
   {
+   "video_id": "O25xueo0Lf4",
+   "title": "Comment se faire 2 250 000 $ avec un pick-up GRATUIT sur GTA 6 💰 #shorts",
+   "url": "https://www.youtube.com/watch?v=O25xueo0Lf4",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-05",
+   "views": 342721,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
    "video_id": "O3PBFQwfgRU",
    "title": "DF Direct Q+A: Has RTX 5090 Actually Been Discontinued? GTA 6 PS5/Pro Differences?",
    "channel": "",
@@ -28309,6 +28356,17 @@
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-07"
+  },
+  {
+   "video_id": "OJLnmTRMNF0",
+   "title": "Justice - The Night's Coming (feat. Djo) [From GTAVI: Original Score]",
+   "url": "https://www.youtube.com/watch?v=OJLnmTRMNF0",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-10",
+   "views": 535659,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "OLOCGZ71g2U",
@@ -29280,10 +29338,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-15",
-   "views": 35964,
+   "views": 283248,
    "kind": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "PH5cHAtBb2A",
@@ -30053,6 +30111,17 @@
    "kind": "",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15"
+  },
+  {
+   "video_id": "Q7srF1ttp44",
+   "title": "《GTA VI》#54 海洋姊妹 拯救殺人鯨 | PS5 Pro 4K (阿俊+Eli一齊玩)",
+   "url": "https://www.youtube.com/watch?v=Q7srF1ttp44",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-11",
+   "views": 19818,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "Q8ZIdGbirbM",
@@ -31848,7 +31917,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "R_tjzS5yASw",
@@ -32508,7 +32577,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 932,
+   "views": 1616,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -33420,7 +33489,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 21552029,
+   "views": 21560407,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-17"
@@ -34566,10 +34635,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-14",
-   "views": 38260,
+   "views": 46135,
    "kind": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "UD-MPQqcuwE",
@@ -35573,7 +35642,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 13218,
+   "views": 13635,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-17"
@@ -39255,10 +39324,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-15",
-   "views": 27098,
+   "views": 39492,
    "kind": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "YfpsxJmV7r0",
@@ -40565,11 +40634,13 @@
   {
    "video_id": "Zy9CXxiLAis",
    "title": "俠盜獵車手6 劇情攻略 (59) 獻祭、絕命毒師-彩蛋、吉米．費葛、都更推手、M7綁架案、社區管委會命案、女鬼再現、田裏的小孩聲音、地球空心論者．之二",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=Zy9CXxiLAis",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-17",
    "views": 40,
+   "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -40721,11 +40792,13 @@
   {
    "video_id": "_6ne2t7B1kI",
    "title": "3 of the Rarest Items in GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=_6ne2t7B1kI",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 94,
+   "views": 903,
+   "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -42403,10 +42476,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-14",
-   "views": 39116,
+   "views": 39693,
    "kind": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "afhGRiKu9PE",
@@ -44422,10 +44495,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 26184,
+   "views": 303393,
    "kind": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "cEGsmHbZdYA",
@@ -44578,10 +44651,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-13",
-   "views": 45539,
+   "views": 46038,
    "kind": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "cN0WeDZIE48",
@@ -45054,12 +45127,12 @@
   {
    "video_id": "cj1IG19UjP4",
    "title": "Don't Rob Banks in GTA 6 Until You Watch This Video",
-   "channel": "",
+   "channel": "Hazard",
    "url": "https://www.youtube.com/watch?v=cj1IG19UjP4",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 18494,
+   "views": 21588,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -45529,7 +45602,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-16",
-   "views": 8346,
+   "views": 9259,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-17"
@@ -45581,7 +45654,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 30085,
+   "views": 31666,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-17"
@@ -46170,6 +46243,17 @@
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-12"
+  },
+  {
+   "video_id": "da4XEpdJ1f0",
+   "title": "La façon la plus rapide de te faire 100 000 $ sur GTA 6 !",
+   "url": "https://www.youtube.com/watch?v=da4XEpdJ1f0",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-05",
+   "views": 233224,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "daX78sOXNwE",
@@ -48471,7 +48555,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-16",
-   "views": 38889,
+   "views": 39184,
    "kind": "",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-17"
@@ -50663,11 +50747,13 @@
   {
    "video_id": "hhCzJBktweM",
    "title": "GTA 5  How to Survive SAM Turrets",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=hhCzJBktweM",
    "lang": "en",
    "game": "GTA 5",
    "date": "2026-12-17",
    "views": 42,
+   "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -51495,11 +51581,13 @@
   {
    "video_id": "iGQDszk784Q",
    "title": "2026/12/16 槍械廂型車、毒販、塗鴉、佩里克島寶箱、遇難船、吞雲吐霧大麻位置 (GTA 5 線上模式)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=iGQDszk784Q",
    "lang": "zh",
    "game": "GTA 5",
    "date": "2026-12-16",
    "views": 29,
+   "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -52252,7 +52340,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-13",
-   "views": 125496,
+   "views": 126172,
    "kind": "",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-17"
@@ -53490,6 +53578,7 @@
    "game": "GTA 5",
    "date": "2026-12-17",
    "views": 7,
+   "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -64413,7 +64502,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 8589,
+   "views": 9596,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-17"
@@ -64915,6 +65004,17 @@
    "kind": "",
    "first_seen": "2026-10-16",
    "last_seen": "2026-10-19"
+  },
+  {
+   "video_id": "v-wuVtJ1UHA",
+   "title": "Comment se faire 178 000 $ toutes les 30 secondes sur GTA 6 #shorts",
+   "url": "https://www.youtube.com/watch?v=v-wuVtJ1UHA",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-06",
+   "views": 218946,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "v19JCHAT44A",
