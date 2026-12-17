@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:05:19Z",
+ "updated": "2026-12-17T22:04:30Z",
  "videos": [
   {
    "video_id": "-0UHcGyvzuY",
@@ -238,11 +238,13 @@
   {
    "video_id": "-FmN_wrXiRA",
    "title": "Diffusion en direct de GTA 6 GAMEPLAY",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=-FmN_wrXiRA",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-17",
    "views": 236,
+   "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -826,7 +828,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 2007,
+   "views": 2154,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -2689,7 +2691,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 622174,
+   "views": 622333,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-17"
@@ -2754,7 +2756,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 16867,
+   "views": 17967,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -2836,6 +2838,17 @@
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-14"
+  },
+  {
+   "video_id": "1a2-ub6vRbw",
+   "title": "I Found The Girl From The GTA 6 Trailer",
+   "url": "https://www.youtube.com/watch?v=1a2-ub6vRbw",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-17",
+   "views": 57,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "1b2yT564gxM",
@@ -3156,6 +3169,8 @@
    "url": "https://www.youtube.com/shorts/1ot1qir9YpE",
    "lang": "en",
    "game": "GTA 6",
+   "date": "",
+   "views": null,
    "kind": "short",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -8519,7 +8534,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 620900,
+   "views": 621392,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-17"
@@ -9827,6 +9842,17 @@
    "kind": "short",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-10"
+  },
+  {
+   "video_id": "7RLePLnkvZo",
+   "title": "Collecting Decillionaire Supercars in GTA 6!",
+   "url": "https://www.youtube.com/watch?v=7RLePLnkvZo",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-17",
+   "views": 8984,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "7THAvCYXqbg",
@@ -12533,7 +12559,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 595522,
+   "views": 595623,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-17"
@@ -12834,7 +12860,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 1489522,
+   "views": 1491433,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-17"
@@ -13857,7 +13883,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "AnADC85vhjM",
@@ -13971,7 +13997,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 18826,
+   "views": 19169,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -18466,7 +18492,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-16",
-   "views": 13534,
+   "views": 13591,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-17"
@@ -18947,7 +18973,7 @@
    "lang": "ja",
    "game": "GTA 5",
    "date": "2026-12-17",
-   "views": 5734,
+   "views": 5917,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -19287,7 +19313,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-02",
-   "views": 2125153,
+   "views": 2130085,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-17"
@@ -19664,7 +19690,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 4603,
+   "views": 5315,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -22526,7 +22552,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-13",
-   "views": 219888,
+   "views": 221263,
    "kind": "",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-17"
@@ -23020,7 +23046,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 35500,
+   "views": 36583,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -24003,11 +24029,13 @@
   {
    "video_id": "JmnxkAMM8uA",
    "title": "🔴LIVE ➡️ GTA 6 CONTINUA A SURPREENDER ➡️ !loja ➡️ REACTS DAS BOAS",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=JmnxkAMM8uA",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-17",
    "views": 64635,
+   "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -24489,7 +24517,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 368,
+   "views": 453,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -25191,7 +25219,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 176472,
+   "views": 176681,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-17"
@@ -29563,7 +29591,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-15",
-   "views": 275588,
+   "views": 276153,
    "kind": "",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-17"
@@ -29710,6 +29738,17 @@
    "kind": "",
    "first_seen": "2026-10-29",
    "last_seen": "2026-10-29"
+  },
+  {
+   "video_id": "PPhP1tZUYJU",
+   "title": "What's Inside The Earth In GTA 6? #gta6 #shorts",
+   "url": "https://www.youtube.com/watch?v=PPhP1tZUYJU",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-17",
+   "views": 1092,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "PRhp7QvpKeg",
@@ -30390,6 +30429,17 @@
    "last_seen": "2026-12-15"
   },
   {
+   "video_id": "Q7P69YusChw",
+   "title": "GTA 6 - Best Motorcycles in the Game (On & Off-Road)",
+   "url": "https://www.youtube.com/watch?v=Q7P69YusChw",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-17",
+   "views": 12528,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
    "video_id": "Q7srF1ttp44",
    "title": "《GTA VI》#54 海洋姊妹 拯救殺人鯨 | PS5 Pro 4K (阿俊+Eli一齊玩)",
    "channel": "",
@@ -30839,7 +30889,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-20",
-   "views": 86980967,
+   "views": 87132910,
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-17"
@@ -32219,7 +32269,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 54556820,
+   "views": 54670343,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-17"
@@ -33768,7 +33818,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 21673020,
+   "views": 21690410,
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-17"
@@ -34849,7 +34899,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 235657,
+   "views": 235760,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-17"
@@ -35492,7 +35542,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 107030,
+   "views": 107119,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-17"
@@ -36551,6 +36601,17 @@
    "last_seen": "2026-12-10"
   },
   {
+   "video_id": "Vb8FGkBOuNk",
+   "title": "【阿金直播】GTA6連續直播第31天！今天一樣朝100%前進吧？",
+   "url": "https://www.youtube.com/watch?v=Vb8FGkBOuNk",
+   "lang": "zh",
+   "game": "GTA Online",
+   "date": "2026-12-17",
+   "views": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
    "video_id": "VbjNDsuLeao",
    "title": "【GTA5】節約派でもないカーライフ「サルタンレトロ」の巻【第24話】",
    "channel": "",
@@ -37318,7 +37379,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 668538,
+   "views": 668688,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-17"
@@ -38401,7 +38462,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-21",
-   "views": 22539047,
+   "views": 22594027,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-17"
@@ -39211,7 +39272,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 67174876,
+   "views": 67433977,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-17"
@@ -39655,7 +39716,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 950898,
+   "views": 951099,
    "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-17"
@@ -39785,7 +39846,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-17",
-   "views": 1615,
+   "views": 1626,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-17"
@@ -39876,7 +39937,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 143273,
+   "views": 144109,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-17"
@@ -40151,7 +40212,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 148163,
+   "views": 148378,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-17"
@@ -40944,7 +41005,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 1683,
+   "views": 1722,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -41102,7 +41163,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 4538,
+   "views": 4844,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -41167,10 +41228,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 90205,
+   "views": 91233,
    "kind": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "_BEv3uk5uSo",
@@ -44397,7 +44458,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 28389519,
+   "views": 28531547,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-17"
@@ -44774,7 +44835,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 3471,
+   "views": 6990,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -48314,7 +48375,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 768,
+   "views": 1688,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -50001,11 +50062,13 @@
   {
    "video_id": "glyEIh2R_Ug",
    "title": "JASON IN BEAST MODE! 🔥 Silenced Shotgun Rampage in GTA 6 💥#shorts  #gta6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=glyEIh2R_Ug",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-17",
    "views": 10,
+   "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -50758,7 +50821,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 319392,
+   "views": 320750,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-17"
@@ -52944,7 +53007,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-02",
-   "views": 775163,
+   "views": 775552,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-17"
@@ -53370,11 +53433,13 @@
   {
    "video_id": "jcOUPqST8O4",
    "title": "Funny Dialogue you missed in GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=jcOUPqST8O4",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-17",
    "views": 1927,
+   "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -53646,7 +53711,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 506061,
+   "views": 506300,
    "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-17"
@@ -55206,7 +55271,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 840,
+   "views": 949,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -55895,7 +55960,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-17",
-   "views": 2015,
+   "views": 2018,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-17"
@@ -57223,7 +57288,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 98675,
+   "views": 98708,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-17"
@@ -57431,7 +57496,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 9258477,
+   "views": 9309279,
    "kind": "",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-17"
@@ -57548,7 +57613,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 745886,
+   "views": 746810,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-17"
@@ -58325,11 +58390,13 @@
   {
    "video_id": "oGzY5wIbEvA",
    "title": "I STARTED ROBBING THE CITY | GTA 6 GAMEPLAY #9",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=oGzY5wIbEvA",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-04",
    "views": 12843843,
+   "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -59097,7 +59164,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-17",
-   "views": 12521,
+   "views": 12667,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -59738,7 +59805,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 95763,
+   "views": 95942,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-17"
@@ -59764,7 +59831,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-14",
-   "views": 489645,
+   "views": 490369,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-17"
@@ -61887,7 +61954,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-17",
-   "views": 2497,
+   "views": 2606,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -61900,7 +61967,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 652279,
+   "views": 652714,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-17"
@@ -62894,6 +62961,17 @@
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-30"
+  },
+  {
+   "video_id": "s_30E6ghwvk",
+   "title": "RANKING EVERY Robbery From WORST To BEST in GTA 6",
+   "url": "https://www.youtube.com/watch?v=s_30E6ghwvk",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-17",
+   "views": 581,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
   },
   {
    "video_id": "s_PrwZqutkk",
@@ -66111,7 +66189,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-17",
-   "views": 20030,
+   "views": 20535,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -67567,7 +67645,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-02",
-   "views": 191876,
+   "views": 192177,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-17"
@@ -68412,7 +68490,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-16",
-   "views": 7698,
+   "views": 7746,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-17"
@@ -69714,7 +69792,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-17",
-   "views": 30253,
+   "views": 32120,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
@@ -69896,7 +69974,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-19",
-   "views": 94981886,
+   "views": 95135366,
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-17"
@@ -70413,11 +70491,13 @@
   {
    "video_id": "zGfrqXN6TOk",
    "title": "GTA 6 第二章你漏了什麼？7 樣錯過就沒有＋5 樣還能拿回",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=zGfrqXN6TOk",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-17",
    "views": 50,
+   "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
