@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:18:17Z",
+ "updated": "2026-12-21T06:05:17Z",
  "videos": [
   {
    "video_id": "-0UHcGyvzuY",
@@ -477,7 +477,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 936281,
+   "views": 937301,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-21"
@@ -1010,7 +1010,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 1486678,
+   "views": 1486747,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-21"
@@ -1911,7 +1911,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-20",
-   "views": 46097,
+   "views": 95220,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21"
@@ -2821,7 +2821,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 636301,
+   "views": 636722,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-21"
@@ -3323,11 +3323,13 @@
   {
    "video_id": "1pTCf84MvCk",
    "title": "GTA 6 Billy's Story is actually depressing..",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=1pTCf84MvCk",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-19",
    "views": 132953,
+   "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21"
   },
@@ -7001,7 +7003,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "4s5SdurTLww",
@@ -7518,10 +7520,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-19",
-   "views": 35594,
+   "views": 35856,
    "kind": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "5GFpQmIu71Y",
@@ -12019,6 +12021,17 @@
    "last_seen": "2026-11-12"
   },
   {
+   "video_id": "8l3ZrK0z3hI",
+   "title": "The ONLY Investments Worth Making in GTA 6! #gta6 #gta",
+   "url": "https://www.youtube.com/watch?v=8l3ZrK0z3hI",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-13",
+   "views": 933269,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21"
+  },
+  {
    "video_id": "8mWlQPf_w0k",
    "title": "GTA 6 - Chapter 5 Full Playthrough",
    "channel": "",
@@ -13001,10 +13014,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-14",
-   "views": 233806,
+   "views": 315969,
    "kind": "",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "9e-FLTtv8Ws",
@@ -13486,7 +13499,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 1518501,
+   "views": 1519255,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-21"
@@ -14662,10 +14675,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 20420,
+   "views": 27207,
    "kind": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "Aqn_reojSnE",
@@ -15447,7 +15460,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "BSgxZXK5UFc",
@@ -15548,7 +15561,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-18",
-   "views": 942979,
+   "views": 951333,
    "kind": "",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-21"
@@ -17660,10 +17673,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-19",
-   "views": 15451,
+   "views": 23076,
    "kind": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "DCAF-tERzUk",
@@ -17868,7 +17881,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-19",
-   "views": 137257,
+   "views": 139678,
    "kind": "",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-21"
@@ -18245,10 +18258,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 133209,
+   "views": 184310,
    "kind": "",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "DnVwxCQXNlI",
@@ -20199,10 +20212,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-17",
-   "views": 18403,
+   "views": 22158,
    "kind": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "FTvNP6btxhw",
@@ -23802,10 +23815,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-18",
-   "views": 25945,
+   "views": 38775,
    "kind": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "IZdKP8ObgCU",
@@ -26395,6 +26408,17 @@
    "kind": "",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13"
+  },
+  {
+   "video_id": "KjN0OEiS0k4",
+   "title": "I Tested VIRAL GTA 6 TikTok Glitches & They Actually WORKED...",
+   "url": "https://www.youtube.com/watch?v=KjN0OEiS0k4",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-21",
+   "views": 8930,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "KjRGoSnsfUc",
@@ -29749,10 +29773,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-15",
-   "views": 11438,
+   "views": 15594,
    "kind": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "NygbUcwILO8",
@@ -29778,7 +29802,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "NzYqVyJg1ic",
@@ -29957,7 +29981,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-18",
-   "views": 1358487,
+   "views": 1372156,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21"
@@ -31857,7 +31881,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-14",
-   "views": 1514208,
+   "views": 1518905,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-21"
@@ -32299,7 +32323,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-20",
-   "views": 63636,
+   "views": 83749,
    "kind": "",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-21"
@@ -32728,10 +32752,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-19",
-   "views": 21423,
+   "views": 39498,
    "kind": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "QeNztVAeQlo",
@@ -33588,7 +33612,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-20",
-   "views": 11734,
+   "views": 15050,
    "kind": "",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-21"
@@ -38265,10 +38289,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-18",
-   "views": 33991,
+   "views": 34540,
    "kind": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "VbjNDsuLeao",
@@ -38351,11 +38375,13 @@
   {
    "video_id": "VhUjdkpJmqg",
    "title": "GTA 6 Mission #95 - Honest Abe (Chapter 5) [Full Walkthrough - PS5 4K]",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=VhUjdkpJmqg",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-20",
    "views": 10815,
+   "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21"
   },
@@ -38735,7 +38761,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 124,
+   "views": 4342,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21"
@@ -39101,7 +39127,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-01",
-   "views": 683892,
+   "views": 684373,
    "kind": "",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-21"
@@ -40558,6 +40584,17 @@
    "last_seen": "2026-11-21"
   },
   {
+   "video_id": "XqdjJMimmWU",
+   "title": "The Best SCOOP Containers in GTA 6",
+   "url": "https://www.youtube.com/watch?v=XqdjJMimmWU",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-21",
+   "views": 1453,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21"
+  },
+  {
    "video_id": "XrJvT_hrALs",
    "title": "GTA 6's House Isn't Just a Spawn Point — Fridge, Stash, and a Working TV",
    "channel": "SessionScan",
@@ -41531,10 +41568,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-19",
-   "views": 961,
+   "views": 1676,
    "kind": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "YfpsxJmV7r0",
@@ -41791,10 +41828,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 159229,
+   "views": 193642,
    "kind": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "YvWbGyrZF18",
@@ -43732,7 +43769,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-20",
-   "views": 425730,
+   "views": 438451,
    "kind": "",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-21"
@@ -48056,10 +48093,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-16",
-   "views": 9259,
+   "views": 17485,
    "kind": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "d57QopfvKn8",
@@ -49252,7 +49289,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 505259,
+   "views": 506212,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-21"
@@ -50266,7 +50303,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-20",
-   "views": 36468,
+   "views": 36674,
    "kind": "",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-21"
@@ -50463,10 +50500,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-20",
-   "views": 9637,
+   "views": 46064,
    "kind": "",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "fHnW3AX6FpQ",
@@ -50562,11 +50599,13 @@
   {
    "video_id": "fK6a8VYy2Tg",
    "title": "GTA 6 Mission #91 - Taking Liberties (Chapter 5) [Full Walkthrough - PS5 4K]",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=fK6a8VYy2Tg",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-19",
    "views": 38989,
+   "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21"
   },
@@ -50942,7 +50981,7 @@
    "lang": "en",
    "game": "GTA Online",
    "date": "2026-12-09",
-   "views": 929500,
+   "views": 929710,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-21"
@@ -51126,10 +51165,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-16",
-   "views": 39184,
+   "views": 40336,
    "kind": "",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "fomnH7cI1iQ",
@@ -54573,7 +54612,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 1555488,
+   "views": 1571228,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-21"
@@ -56382,10 +56421,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 20126,
+   "views": 31298,
    "kind": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "k9h9w64NXyU",
@@ -59764,7 +59803,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-20",
-   "views": 34329,
+   "views": 36573,
    "kind": "",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-21"
@@ -59972,7 +60011,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-20",
-   "views": 94755,
+   "views": 109832,
    "kind": "",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-21"
@@ -60336,10 +60375,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 189371,
+   "views": 225163,
    "kind": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "nl9R3MMEQnQ",
@@ -60927,6 +60966,17 @@
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
+  },
+  {
+   "video_id": "oHtKe18pit8",
+   "title": "【GTA6】新たなグリッチか⁉マネーグリッチで稼いでも使い道が。。リスナー参加型グリッチ検証/ EASY UNLIMITED MONEY GLITCHES",
+   "url": "https://www.youtube.com/watch?v=oHtKe18pit8",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-20",
+   "views": 0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "oIDltxLF1ws",
@@ -62214,7 +62264,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 1219190,
+   "views": 1221205,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-21"
@@ -62619,10 +62669,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 9464,
+   "views": 30221,
    "kind": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "pkUvAiVYciQ",
@@ -64638,10 +64688,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-17",
-   "views": 5702,
+   "views": 11358,
    "kind": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "raOf3k4zDG0",
@@ -65031,7 +65081,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "rv_u4ooT7F8",
@@ -66410,7 +66460,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 1297,
+   "views": 3405,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21"
@@ -67905,10 +67955,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-18",
-   "views": 6038,
+   "views": 12696,
    "kind": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "uSacg_o-JII",
@@ -69694,10 +69744,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-15",
-   "views": 4743,
+   "views": 5009,
    "kind": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "w733Gz84ICM",
@@ -73942,6 +73992,17 @@
    "last_seen": "2026-12-03"
   },
   {
+   "video_id": "zaLS36ioPhE",
+   "title": "This PSYCHO Serial Killer Buried Me ALIVE in GTA 6! 😱",
+   "url": "https://www.youtube.com/watch?v=zaLS36ioPhE",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-21",
+   "views": 6,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21"
+  },
+  {
    "video_id": "zb36joTeUe8",
    "title": "This NEW GTA 6 Map Shows Us How Much We've Seen Of Leonida & What Areas Rockstar Have Hidden!",
    "channel": "MrBossFTW",
@@ -74021,16 +74082,16 @@
   },
   {
    "video_id": "zh6bciSUzBM",
-   "title": "【GTA6】またとんでもないマネーグリッチ出た⁉リスナー参加型グリッチ検証/ EASY UNLIMITED MONEY GLITCH",
+   "title": "【GTA6】今話題の壊れたマネーグリッチ/入れない巨大銀行に無理矢理入ってみたグリッチなど リスナー参加型グリッチ検証/ EASY UNLIMITED MONEY GLITCHES",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=zh6bciSUzBM",
    "lang": "ja",
    "game": "GTA 6",
-   "date": "2026-12-15",
-   "views": 0,
+   "date": "2026-12-20",
+   "views": 3673,
    "kind": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   {
    "video_id": "zhel-fzpN94",
