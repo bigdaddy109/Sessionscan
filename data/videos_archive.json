@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:50:00Z",
+ "updated": "2026-12-22T16:05:46Z",
  "videos": [
   {
    "video_id": "-0UHcGyvzuY",
@@ -1417,7 +1417,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 18992,
+   "views": 19552,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22"
@@ -2717,7 +2717,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 491294,
+   "views": 512012,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22"
@@ -2886,7 +2886,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 641283,
+   "views": 641582,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-22"
@@ -4799,7 +4799,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 9125,
+   "views": 10147,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -4848,11 +4848,13 @@
   {
    "video_id": "2wZUfoFN8FQ",
    "title": "GTA 6: BRAVADO GRESLEY XT | Customization & Review",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=2wZUfoFN8FQ",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
    "views": 914,
+   "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
   },
@@ -6206,7 +6208,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "video_id": "3weIdG6TThI",
@@ -7028,6 +7030,17 @@
    "kind": "",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26"
+  },
+  {
+   "video_id": "4gah--VGXgw",
+   "title": "I Robbed EVERY GANG as John Wick in GTA 6 (No Cops, 100% Stealth)",
+   "url": "https://www.youtube.com/watch?v=4gah--VGXgw",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-15",
+   "views": 1184296,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
   },
   {
    "video_id": "4k8uPyvlhb0",
@@ -9080,7 +9093,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 666669,
+   "views": 667496,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-22"
@@ -9758,7 +9771,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 132027,
+   "views": 132215,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-22"
@@ -11190,7 +11203,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 1467368,
+   "views": 1477094,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-22"
@@ -13581,6 +13594,17 @@
    "last_seen": "2026-11-22"
   },
   {
+   "video_id": "9t9RUM_QhVk",
+   "title": "50 Advanced Tips GTA 6 NEVER Tells You",
+   "url": "https://www.youtube.com/watch?v=9t9RUM_QhVk",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-22",
+   "views": 2,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  {
    "video_id": "9tCiGjqNMus",
    "title": "GTA 6 Disc Is Just a Code — Preload Nov 12",
    "channel": "SessionScan",
@@ -13733,7 +13757,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 1526365,
+   "views": 1526632,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-22"
@@ -17907,7 +17931,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-21",
-   "views": 19551,
+   "views": 19876,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22"
@@ -18232,7 +18256,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-19",
-   "views": 166820,
+   "views": 167713,
    "kind": "",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-22"
@@ -19867,11 +19891,13 @@
   {
    "video_id": "EnLZXEHNaoE",
    "title": "GTA VI | THE CARTEL HEIST (Gone Bad) Walkthrough (4K PS5 Pro)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=EnLZXEHNaoE",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
    "views": 17,
+   "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
   },
@@ -21133,7 +21159,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 5514,
+   "views": 6312,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -23668,7 +23694,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-21",
-   "views": 11164,
+   "views": 11165,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22"
@@ -24489,7 +24515,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-21",
-   "views": 40583,
+   "views": 46931,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22"
@@ -24996,7 +25022,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 1138420,
+   "views": 1142573,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-22"
@@ -26961,7 +26987,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 272,
+   "views": 608,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -28148,7 +28174,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 75622,
+   "views": 92192,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -29123,7 +29149,8 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-22",
-   "views": 6,
+   "views": 7,
+   "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
   },
@@ -30578,7 +30605,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-18",
-   "views": 1463474,
+   "views": 1515415,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22"
@@ -31540,7 +31567,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 1171,
+   "views": 1184,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -34014,7 +34041,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 16303,
+   "views": 19726,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -35002,7 +35029,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-11-23",
-   "views": 47550,
+   "views": 47594,
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-22"
@@ -35574,7 +35601,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 3954,
+   "views": 4101,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -37281,7 +37308,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 244669,
+   "views": 244811,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-22"
@@ -37937,7 +37964,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 113163,
+   "views": 113164,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-22"
@@ -41344,7 +41371,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 2806108,
+   "views": 2807314,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-22"
@@ -41905,7 +41932,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 71393038,
+   "views": 71428542,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-22"
@@ -42414,7 +42441,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 984045,
+   "views": 984819,
    "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-22"
@@ -42856,7 +42883,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 33972,
+   "views": 35752,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -42949,7 +42976,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 169805,
+   "views": 170080,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-22"
@@ -43820,7 +43847,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 1258446,
+   "views": 1259287,
    "kind": "",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-22"
@@ -44368,7 +44395,7 @@
    "lang": "en",
    "game": "GTA 5",
    "date": "2026-12-22",
-   "views": 2376,
+   "views": 2529,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -46008,7 +46035,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 115486,
+   "views": 147287,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -46255,7 +46282,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-22",
-   "views": 955,
+   "views": 1362,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -47401,7 +47428,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-22",
-   "views": 32185,
+   "views": 42270,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -47468,7 +47495,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-22",
-   "views": 30345743,
+   "views": 30372607,
    "kind": "",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-22"
@@ -49842,6 +49869,17 @@
    "last_seen": "2026-10-28"
   },
   {
+   "video_id": "dhtYBuyzSBI",
+   "title": "【GTA6】大晦日に全クリするヒカキンのグラセフ6実況生配信【Day8】警察には絶対捕まりません",
+   "url": "https://www.youtube.com/watch?v=dhtYBuyzSBI",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-22",
+   "views": 376348,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  {
    "video_id": "diGu8pu8u0M",
    "title": "Do these things BEFORE November 19th in GTA Online!",
    "channel": "Evizcerate",
@@ -51064,6 +51102,17 @@
    "last_seen": "2026-11-07"
   },
   {
+   "video_id": "epiVwENTOkk",
+   "title": "I Tested 6 Ways to Get RICH in GTA 6 (Ranked)",
+   "url": "https://www.youtube.com/watch?v=epiVwENTOkk",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-22",
+   "views": 3,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  {
    "video_id": "erP5m7uQ0Uo",
    "title": "I Did Every GTA V Heist the Way Rockstar Intended",
    "channel": "",
@@ -51749,7 +51798,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 124,
+   "views": 376,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -51991,11 +52040,13 @@
   {
    "video_id": "fbqw4yTwiGg",
    "title": "【阿杰】《GTA 6》跟露西亞第一次搶銀行！超強「雷屬性」差點當場翻車被逮？全程緊張到像在玩 RP，最後有驚無險抱錢逃脫！｜俠盜獵車手6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=fbqw4yTwiGg",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-22",
    "views": 3433,
+   "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
   },
@@ -53530,7 +53581,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-15",
-   "views": 1043310,
+   "views": 1052675,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-22"
@@ -55664,7 +55715,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 1670266,
+   "views": 1672057,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-22"
@@ -60946,7 +60997,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-20",
-   "views": 50175,
+   "views": 50644,
    "kind": "",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-22"
@@ -61271,7 +61322,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 868337,
+   "views": 870086,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-22"
@@ -62196,7 +62247,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 1150028,
+   "views": 1152216,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-22"
@@ -62796,7 +62847,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-21",
-   "views": 33408,
+   "views": 33619,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22"
@@ -63435,7 +63486,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 1228184,
+   "views": 1228433,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-22"
@@ -65911,7 +65962,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 689595,
+   "views": 690199,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-22"
@@ -70382,7 +70433,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-21",
-   "views": 4804,
+   "views": 22210,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22"
@@ -70525,7 +70576,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-22",
-   "views": 997,
+   "views": 2508,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
@@ -70960,6 +71011,17 @@
    "last_seen": "2026-12-11"
   },
   {
+   "video_id": "w3yYw7eItAM",
+   "title": "GTA 6 VS GTA 5 - BIKE PHYSICS AND BIKE LOGIC (ULTIMATE COMPARISON)",
+   "url": "https://www.youtube.com/watch?v=w3yYw7eItAM",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-22",
+   "views": 1999,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  {
    "video_id": "w444qIiMfVg",
    "title": "【GTA5】ゴーストエクスポーズ2026年版 ～全出現場所と報酬～ 昨年との違いが全部で5つあります",
    "channel": "",
@@ -71136,7 +71198,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 48661,
+   "views": 51011,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-22"
@@ -71903,7 +71965,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-22",
-   "views": 2078,
+   "views": 2079,
    "kind": "",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-22"
@@ -71942,7 +72004,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-02",
-   "views": 220390,
+   "views": 220710,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-22"
@@ -73549,6 +73611,17 @@
    "last_seen": "2026-11-15"
   },
   {
+   "video_id": "yA_VEp1crRc",
+   "title": "Night Run Car Escape  with Yago- Grand Theft Auto 6",
+   "url": "https://www.youtube.com/watch?v=yA_VEp1crRc",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-22",
+   "views": 4,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  {
    "video_id": "yCF5zhtHEss",
    "title": "GTA SA hits different when these girls enter the streets. #gta #gtasanandreas #gtaonline #gaming",
    "channel": "Revived8k",
@@ -73777,7 +73850,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 1857288,
+   "views": 1860426,
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-22"
@@ -75287,7 +75360,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 33490,
+   "views": 55448,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
