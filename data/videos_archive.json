@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:05:03Z",
+ "updated": "2026-12-23T02:11:08Z",
  "videos": [
   {
    "video_id": "-0UHcGyvzuY",
@@ -1049,7 +1049,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 1487762,
+   "views": 1487846,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-23"
@@ -1417,7 +1417,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 20638,
+   "views": 20822,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-23"
@@ -2717,7 +2717,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 548346,
+   "views": 553451,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-23"
@@ -2886,7 +2886,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 642408,
+   "views": 642427,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-23"
@@ -4513,7 +4513,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-22",
-   "views": 1468,
+   "views": 1469,
    "kind": "",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-23"
@@ -6270,7 +6270,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 77874,
+   "views": 77910,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-23"
@@ -8823,7 +8823,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "66qX3VkqfNc",
@@ -9121,7 +9121,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 669824,
+   "views": 670248,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-23"
@@ -9358,7 +9358,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "6YUuyIXQSC0",
@@ -9799,7 +9799,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 133205,
+   "views": 133332,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-23"
@@ -11244,7 +11244,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 49947,
+   "views": 66109,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-23"
@@ -12288,10 +12288,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-13",
-   "views": 963134,
+   "views": 966914,
    "kind": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "8mWlQPf_w0k",
@@ -12951,10 +12951,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 6319,
+   "views": 20690,
    "kind": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "9PQ7TNIlH9Y",
@@ -13813,7 +13813,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 1528581,
+   "views": 1528993,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-23"
@@ -15177,6 +15177,17 @@
    "last_seen": "2026-11-29"
   },
   {
+   "video_id": "AxFAZDdOfkg",
+   "title": "《GTA6》《俠盜獵車手6》血寨幫與帕洛公寓6大據點完美潛行攻略！最高約12萬美元、3輛稀有載具、4把金色武器、保險箱密碼！",
+   "url": "https://www.youtube.com/watch?v=AxFAZDdOfkg",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-23",
+   "views": 16,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
    "video_id": "AyDaetPGifA",
    "title": "ヘッドショット、難しくない？【GTA6】 #gta6",
    "channel": "",
@@ -15727,11 +15738,13 @@
   {
    "video_id": "BNgPm094P-o",
    "title": "GTA 6 Just Had a MASSIVE New Leak",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=BNgPm094P-o",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
    "views": 10865,
+   "kind": "",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23"
   },
@@ -15964,7 +15977,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-18",
-   "views": 1187037,
+   "views": 1197026,
    "kind": "",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-23"
@@ -18349,7 +18362,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-19",
-   "views": 170743,
+   "views": 170963,
    "kind": "",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-23"
@@ -21161,7 +21174,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 487442,
+   "views": 487859,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-23"
@@ -22526,10 +22539,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 242,
+   "views": 4062,
    "kind": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "H6Wa8TP3-pY",
@@ -27093,7 +27106,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 1755,
+   "views": 1862,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-23"
@@ -28280,7 +28293,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 121794,
+   "views": 127031,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-23"
@@ -29268,7 +29281,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 83940,
+   "views": 83979,
    "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-23"
@@ -32650,7 +32663,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-14",
-   "views": 1578028,
+   "views": 1581192,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-23"
@@ -34147,7 +34160,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 27275,
+   "views": 28119,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-23"
@@ -34736,6 +34749,17 @@
    "kind": "",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13"
+  },
+  {
+   "video_id": "RhcjP7820SA",
+   "title": "GTA 6 真・潛行｜替摩西竊取「西部暗夜之刃」｜雙主角徒手潛入終章幫艾朗建材行｜無影無蹤・非致命｜Xbox Series X 4K HDR｜無解說｜俠盜獵車手6｜GTA VI",
+   "url": "https://www.youtube.com/watch?v=RhcjP7820SA",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-22",
+   "views": 92,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "RheJ3MjUAj4",
@@ -35733,7 +35757,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 71075,
+   "views": 71094,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-23"
@@ -37427,10 +37451,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 244991,
+   "views": 245107,
    "kind": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "U8W-sd6LyQM",
@@ -38083,7 +38107,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 113428,
+   "views": 113451,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-23"
@@ -40104,10 +40128,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 849,
+   "views": 4772,
    "kind": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "WN7PDP9uBME",
@@ -41503,7 +41527,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-27",
-   "views": 2814036,
+   "views": 2815562,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-23"
@@ -42064,7 +42088,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 71648420,
+   "views": 71684683,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-23"
@@ -42573,7 +42597,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 986368,
+   "views": 986615,
    "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-23"
@@ -43108,7 +43132,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 171456,
+   "views": 171585,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-23"
@@ -43229,6 +43253,17 @@
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
+  },
+  {
+   "video_id": "ZL-hQWYXSu4",
+   "title": "HOW LONG Can you Survive 6 STARS! GTA 6",
+   "url": "https://www.youtube.com/watch?v=ZL-hQWYXSu4",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-23",
+   "views": 115,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "ZMGjaQabvkY",
@@ -43979,7 +44014,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-29",
-   "views": 1263534,
+   "views": 1264560,
    "kind": "",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-23"
@@ -46414,7 +46449,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-22",
-   "views": 2057,
+   "views": 2640,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-23"
@@ -47560,10 +47595,10 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-22",
-   "views": 60690,
+   "views": 67233,
    "kind": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "bnAMrSf2jJc",
@@ -50437,7 +50472,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 517251,
+   "views": 517534,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-23"
@@ -51934,7 +51969,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 1958,
+   "views": 2142,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-23"
@@ -52878,6 +52913,17 @@
    "last_seen": "2026-12-05"
   },
   {
+   "video_id": "gINzA_j-784",
+   "title": "Grand Theft Auto VI 俠盜獵車手6 part28 繼續打獵😀👍",
+   "url": "https://www.youtube.com/watch?v=gINzA_j-784",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-23",
+   "views": 2609,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
    "video_id": "gIUNuJ8KxeI",
    "title": "【GTA6】ジェイソンとルシアの投げ技・格闘技の出し方｜飛びつき三角絞め・ジャーマンスープレックスの出し方など",
    "channel": "",
@@ -53392,10 +53438,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 5657,
+   "views": 29461,
    "kind": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "geXADuRnMrM",
@@ -55103,6 +55149,17 @@
    "last_seen": "2026-10-14"
   },
   {
+   "video_id": "hyXCya7iNlY",
+   "title": "GTA 6 - All 24 Liberty City Penetrators Card Locations (Collectibles Guide)",
+   "url": "https://www.youtube.com/watch?v=hyXCya7iNlY",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-23",
+   "views": 411,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
    "video_id": "hytb70vQDJE",
    "title": "The BEST Motorcycles in GTA 6 You NEED To Use! (Locations + Upgrades)",
    "channel": "",
@@ -55877,7 +55934,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 1691153,
+   "views": 1697446,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-23"
@@ -57348,7 +57405,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 530267,
+   "views": 530379,
    "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-23"
@@ -58134,6 +58191,17 @@
    "last_seen": "2026-12-10"
   },
   {
+   "video_id": "kWi5IBfaChQ",
+   "title": "GTA 6 如何雙主角徒手潛入艾朗建材行？不開槍、不殺人、不驚動任何敵人｜終章幫據點｜無影無蹤・非致命｜完整攻略｜Xbox Series X 4K HDR｜俠盜獵車手6｜GTA VI",
+   "url": "https://www.youtube.com/watch?v=kWi5IBfaChQ",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-22",
+   "views": 162,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
    "video_id": "kXngscc9_nQ",
    "title": "I became a fake cement bag and trolled cops in gta #gta #gta6 #gtaonline",
    "channel": "BISON Gaming",
@@ -58882,7 +58950,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-22",
-   "views": 1630,
+   "views": 1629,
    "kind": "",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-23"
@@ -59259,7 +59327,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-02",
-   "views": 87744,
+   "views": 87770,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-23"
@@ -61497,7 +61565,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 875844,
+   "views": 877370,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-23"
@@ -63661,7 +63729,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 1230109,
+   "views": 1230619,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-23"
@@ -63832,7 +63900,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-14",
-   "views": 570304,
+   "views": 570649,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-23"
@@ -63888,6 +63956,17 @@
    "kind": "",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-27"
+  },
+  {
+   "video_id": "pY8UOMPpHCs",
+   "title": "GTA 6: Sea Sparrow Helicopter Location (3 Locations)",
+   "url": "https://www.youtube.com/watch?v=pY8UOMPpHCs",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-23",
+   "views": 138,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "pYHeZVyLb1A",
@@ -66137,7 +66216,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 691627,
+   "views": 691920,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-23"
@@ -66517,7 +66596,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "rv_u4ooT7F8",
@@ -67365,6 +67444,17 @@
    "kind": "",
    "first_seen": "2026-11-10",
    "last_seen": "2026-11-10"
+  },
+  {
+   "video_id": "shDZ2-PzlAk",
+   "title": "Most Rare Police Truck in GTA 6",
+   "url": "https://www.youtube.com/watch?v=shDZ2-PzlAk",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-23",
+   "views": 1027,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "shrUR2sRSEY",
@@ -70608,7 +70698,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-22",
-   "views": 41915,
+   "views": 42124,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-23"
@@ -70764,7 +70854,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-22",
-   "views": 8247,
+   "views": 8450,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-23"
@@ -70781,6 +70871,18 @@
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-15"
+  },
+  {
+   "video_id": "vlBTV4xhv-A",
+   "title": "CAN POLICE STOP THE YATI GTA V Online SNOWFALL IS BACK Hindi Gaming",
+   "channel": "Evil Jarvis  YT",
+   "url": "https://www.youtube.com/watch?v=vlBTV4xhv-A",
+   "lang": "en",
+   "game": "GTA 5",
+   "date": "2026-12-23",
+   "views": 13001,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "vlq7aUr4Zf0",
@@ -72194,7 +72296,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-02",
-   "views": 222682,
+   "views": 222887,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-23"
@@ -75162,10 +75264,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 4201,
+   "views": 9495,
    "kind": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "video_id": "zE4qZYGMC2E",
@@ -75565,7 +75667,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 109216,
+   "views": 117570,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-23"
