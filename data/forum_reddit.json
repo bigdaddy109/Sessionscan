@@ -24,15 +24,15 @@
   "blurb": "Outbound to Reddit. Title and date only."
  },
  {
-  "id": "45507eb0cedb38d62d9ad26bddb29d4d",
+  "id": "aacb08a70b239372c165d45a8eaebb72",
   "rank": 3,
-  "title": "Weekly Bonuses and Discounts - 9/15 to 9/22 - Reddit",
+  "title": "Weekly Bonuses, FAQ, and Important GTA News - Reddit",
   "author": "r/gtaonline",
   "time": "2026-12-23",
   "replies": null,
   "source": "Reddit",
   "game": "GTA Online",
-  "url": "https://www.reddit.com/r/gtaonline/comments/xesdbj/weekly_bonuses_and_discounts_915_to_922/",
+  "url": "https://www.reddit.com/r/gtaonline/comments/1djmhg6/weekly_bonuses_faq_and_important_gta_news_please/",
   "blurb": "Outbound to Reddit. Title and date only."
  },
  {
@@ -48,32 +48,20 @@
   "blurb": "Outbound to Reddit. Title and date only."
  },
  {
-  "id": "aacb08a70b239372c165d45a8eaebb72",
+  "id": "45507eb0cedb38d62d9ad26bddb29d4d",
   "rank": 5,
-  "title": "Weekly Bonuses, FAQ, and Important GTA News - Reddit",
+  "title": "Weekly Bonuses and Discounts - 9/15 to 9/22 - Reddit",
   "author": "r/gtaonline",
   "time": "2026-12-23",
   "replies": null,
   "source": "Reddit",
   "game": "GTA Online",
-  "url": "https://www.reddit.com/r/gtaonline/comments/1djmhg6/weekly_bonuses_faq_and_important_gta_news_please/",
-  "blurb": "Outbound to Reddit. Title and date only."
- },
- {
-  "id": "4d6184d2b78369d47b8085a29f686a76",
-  "rank": 6,
-  "title": "Weekly Bonuses and Discounts - 1/6 to 1/12 : r/gtaonline - Reddit",
-  "author": "r/gtaonline",
-  "time": "2026-12-23",
-  "replies": null,
-  "source": "Reddit",
-  "game": "GTA Online",
-  "url": "https://www.reddit.com/r/gtaonline/comments/rxbuto/weekly_bonuses_and_discounts_16_to_112/",
+  "url": "https://www.reddit.com/r/gtaonline/comments/xesdbj/weekly_bonuses_and_discounts_915_to_922/",
   "blurb": "Outbound to Reddit. Title and date only."
  },
  {
   "id": "3b75d30305894cd702a8ecc4c5c97251",
-  "rank": 7,
+  "rank": 6,
   "title": "Weekly Discounts and Bonuses - August 31st to ... - Reddit",
   "author": "r/gtaonline",
   "time": "2026-12-23",
@@ -81,6 +69,18 @@
   "source": "Reddit",
   "game": "GTA Online",
   "url": "https://www.reddit.com/r/gtaonline/comments/165o6fs/weekly_discounts_and_bonuses_august_31st_to/",
+  "blurb": "Outbound to Reddit. Title and date only."
+ },
+ {
+  "id": "4d6184d2b78369d47b8085a29f686a76",
+  "rank": 7,
+  "title": "Weekly Bonuses and Discounts - 1/6 to 1/12 : r/gtaonline - Reddit",
+  "author": "r/gtaonline",
+  "time": "2026-12-23",
+  "replies": null,
+  "source": "Reddit",
+  "game": "GTA Online",
+  "url": "https://www.reddit.com/r/gtaonline/comments/rxbuto/weekly_bonuses_and_discounts_16_to_112/",
   "blurb": "Outbound to Reddit. Title and date only."
  }
 ]

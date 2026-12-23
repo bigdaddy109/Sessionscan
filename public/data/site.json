@@ -50,23 +50,8 @@
  ],
  "jobs_wiki": [
   {
-   "id": "f493a280a6fa1eb5a36c59e998073da6",
-   "rank": 1,
-   "title": "GTA Online: The Diamond Casino Heist",
-   "title_en": "",
-   "source": "GTA Wiki",
-   "game": "GTA Online",
-   "author": "GTA Wiki",
-   "updated": "2026-12-09",
-   "tags": [
-    "GTA Online"
-   ],
-   "url": "https://gta.wiki/w/GTA_Online:_The_Diamond_Casino_Heist",
-   "blurb": "外連公開頁。本站只列標題與日期，不轉載全文。"
-  },
-  {
    "id": "c02a153a0aacf88eee34b118f6cea844",
-   "rank": 2,
+   "rank": 1,
    "title": "GTA Online: The Cayo Perico Heist",
    "title_en": "",
    "source": "GTA Wiki",
@@ -81,7 +66,7 @@
   },
   {
    "id": "88fc10c8ac6e586cb3cb72f87c454670",
-   "rank": 3,
+   "rank": 2,
    "title": "GTA Online: The Diamond Casino Heist/Event",
    "title_en": "",
    "source": "GTA Wiki",
@@ -97,45 +82,12 @@
  ],
  "videos_hot_zh": [
   {
-   "id": "wggpQwkolV0",
-   "video_id": "wggpQwkolV0",
-   "title": "GTA6里逃走的变异螃蟹其实还有后续 找到后可以获得2万美元 #gta #gta6 #gtavi",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=wggpQwkolV0",
-   "views": 778687,
-   "date": "2026-11-30",
-   "lang": "zh",
-   "game": "GTA 6"
-  },
-  {
-   "id": "TcjInnJAhA0",
-   "video_id": "TcjInnJAhA0",
-   "title": "在gta6里发现极其诡异的一座岛屿  #gta #gta6 #gtavi",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=TcjInnJAhA0",
-   "views": 418592,
-   "date": "2026-12-01",
-   "lang": "zh",
-   "game": "GTA 6"
-  },
-  {
-   "id": "jaFdzOVA5_U",
-   "video_id": "jaFdzOVA5_U",
-   "title": "GTA6中隐藏在水下的彩蛋真的非常多 #gta #gta6 #gtavi",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=jaFdzOVA5_U",
-   "views": 327521,
-   "date": "2026-11-29",
-   "lang": "zh",
-   "game": "GTA 6"
-  },
-  {
    "id": "U6nsG5wxK-g",
    "video_id": "U6nsG5wxK-g",
    "title": "【電玩瘋#835】GOTY GTA6🤘🎉TGA 22 款必看遊戲《巫師 4》女神卡卡出演《快打旋風 6》蒂法參戰！《FFVII 啟示》KADAJ 居然出現了！《惡靈古堡：維若妮卡》 2027 秋季推出",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=U6nsG5wxK-g",
-   "views": 245326,
+   "views": 245413,
    "date": "2026-12-11",
    "lang": "zh",
    "game": "GTA 6"
@@ -146,32 +98,10 @@
    "title": "GTA6搶劫終極攻略！小賣部/金店/銀行怎麽搶？從新手到專家，輕松簡單賺大錢！",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=wsmXLlV8baw",
-   "views": 225274,
+   "views": 225490,
    "date": "2026-12-02",
    "lang": "zh",
    "game": "GTA Online"
-  },
-  {
-   "id": "UNJoZB1g2mY",
-   "video_id": "UNJoZB1g2mY",
-   "title": "GTA6最戏剧性的随机事件，短短三天婚姻彻底破裂  #gta #gta6 #gtavi",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=UNJoZB1g2mY",
-   "views": 222025,
-   "date": "2026-12-12",
-   "lang": "zh",
-   "game": "GTA 6"
-  },
-  {
-   "id": "ZHLIEs2l0ok",
-   "video_id": "ZHLIEs2l0ok",
-   "title": "GTA6的海底到底藏了多少彩蛋？#gta #gta6 #gtavi",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=ZHLIEs2l0ok",
-   "views": 196548,
-   "date": "2026-12-05",
-   "lang": "zh",
-   "game": "GTA 6"
   },
   {
    "id": "DOSZ45NovH8",
@@ -179,7 +109,7 @@
    "title": "【阿金】挑戰潛入雷歐奈達男子監獄！偷偷解決獄警後，能在裡面生存多久？！《GTA6》",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=DOSZ45NovH8",
-   "views": 174306,
+   "views": 174458,
    "date": "2026-12-19",
    "lang": "zh",
    "game": "GTA 6"
@@ -190,19 +120,74 @@
    "title": "《GTA6》TOP10 無追蹤器隱藏神車！自帶絕版塗裝或氮氣，全都能直接登記入庫，賣掉也可以哦！",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=ZBRD35rghxE",
-   "views": 172913,
+   "views": 173068,
    "date": "2026-12-06",
    "lang": "zh",
    "game": "GTA 6"
   },
   {
-   "id": "0E0LgLkFEyk",
-   "video_id": "0E0LgLkFEyk",
-   "title": "在gta6中非常值得探索的侧翻货轮，有武器有收藏品 #gta #gta6 #gtavi",
+   "id": "6qRB-iRda_Y",
+   "video_id": "6qRB-iRda_Y",
+   "title": "轉發給朋友別白忙 😱 完美結局真條件！ #gta6 #gtavi",
    "channel": "",
-   "url": "https://www.youtube.com/watch?v=0E0LgLkFEyk",
-   "views": 146861,
-   "date": "2026-12-06",
+   "url": "https://www.youtube.com/watch?v=6qRB-iRda_Y",
+   "views": 134341,
+   "date": "2026-12-04",
+   "lang": "zh",
+   "game": "GTA 6"
+  },
+  {
+   "id": "UeCY1JoJdu8",
+   "video_id": "UeCY1JoJdu8",
+   "title": "《俠盜獵車手6》真的有媒體說得這麼好玩？",
+   "channel": "遊戲生菜",
+   "url": "https://www.youtube.com/watch?v=UeCY1JoJdu8",
+   "views": 114213,
+   "date": "2026-12-10",
+   "lang": "zh",
+   "game": "GTA 6"
+  },
+  {
+   "id": "MlgGyF-BG-w",
+   "video_id": "MlgGyF-BG-w",
+   "title": "內個男人終於康復了！？這才是GTA6最浪漫的約會！《俠盜獵車手6》#8 [4K 60FPS]",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=MlgGyF-BG-w",
+   "views": 84262,
+   "date": "2026-12-05",
+   "lang": "zh",
+   "game": "GTA 6"
+  },
+  {
+   "id": "3xtfACKDQ5A",
+   "video_id": "3xtfACKDQ5A",
+   "title": "從低開始翻身！！恐怖紅森林臭猿的結局？《俠盜獵車手6》#9 [4K 60FPS]",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=3xtfACKDQ5A",
+   "views": 78276,
+   "date": "2026-12-08",
+   "lang": "zh",
+   "game": "GTA 6"
+  },
+  {
+   "id": "SdnNDgEKJQk",
+   "video_id": "SdnNDgEKJQk",
+   "title": "再次回到Vice City！從新熟悉新環境！《俠盜獵車手6》#10 [4K 60FPS]",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=SdnNDgEKJQk",
+   "views": 71652,
+   "date": "2026-12-12",
+   "lang": "zh",
+   "game": "GTA 6"
+  },
+  {
+   "id": "wBDMupEV7Ew",
+   "video_id": "wBDMupEV7Ew",
+   "title": "【阿金】不用武器也能搶銀行？！挑戰全程無警星，直接零元購大銀行！《GTA6》",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=wBDMupEV7Ew",
+   "views": 70236,
+   "date": "2026-12-21",
    "lang": "zh",
    "game": "GTA 6"
   }
@@ -214,8 +199,30 @@
    "title": "GTA 6 Without Breaking Any Laws!",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=YJ6MBae2ODE",
-   "views": 71894103,
+   "views": 71907950,
    "date": "2026-12-05",
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "XojHJRk0Dog",
+   "video_id": "XojHJRk0Dog",
+   "title": "30 Celebrities TROLLED In GTA 6!",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=XojHJRk0Dog",
+   "views": 2821244,
+   "date": "2026-11-27",
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "BU9A751qzEs",
+   "video_id": "BU9A751qzEs",
+   "title": "You've Been Robbing Banks WRONG in GTA 6",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=BU9A751qzEs",
+   "views": 2051428,
+   "date": "2026-11-29",
    "lang": "en",
    "game": "GTA 6"
   },
@@ -225,7 +232,7 @@
    "title": "You're Stopping in the WRONG Chapter in GTA 6 #gta6 #gta",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=iaE0EJRQRnw",
-   "views": 1719295,
+   "views": 1720316,
    "date": "2026-12-11",
    "lang": "en",
    "game": "GTA 6"
@@ -236,19 +243,8 @@
    "title": "Building the Best Car in GTA 6 (Max Level On & Off Road Setup)",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=Q28R-2Kac8o",
-   "views": 1594191,
+   "views": 1594580,
    "date": "2026-12-14",
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "OEa2fjKWMPc",
-   "video_id": "OEa2fjKWMPc",
-   "title": "GTA 6 VS GTA 5 - PLANE PHYSICS AND PLANE LOGIC",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=OEa2fjKWMPc",
-   "views": 1569975,
-   "date": "2026-12-18",
    "lang": "en",
    "game": "GTA 6"
   },
@@ -258,7 +254,7 @@
    "title": "The Hunt for Every Legendary Animal in GTA 6",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=A-otAd_R6RM",
-   "views": 1531034,
+   "views": 1531089,
    "date": "2026-11-28",
    "lang": "en",
    "game": "GTA 6"
@@ -275,12 +271,23 @@
    "game": "GTA 6"
   },
   {
+   "id": "ZytlLMu6kEg",
+   "video_id": "ZytlLMu6kEg",
+   "title": "40 INSANE Details In GTA 6! #2",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=ZytlLMu6kEg",
+   "views": 1270162,
+   "date": "2026-11-29",
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
    "id": "BUZC2O6Oyiw",
    "video_id": "BUZC2O6Oyiw",
    "title": "21 GTA 6 Map Changes You Probably Never Noticed...",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=BUZC2O6Oyiw",
-   "views": 1239256,
+   "views": 1241952,
    "date": "2026-12-18",
    "lang": "en",
    "game": "GTA 6"
@@ -291,30 +298,8 @@
    "title": "The ONLY Vehicles You Actually NEED in GTA 6 #gta6 #gta",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=pME9TRzaIeM",
-   "views": 1232516,
+   "views": 1232609,
    "date": "2026-12-03",
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "mG2HJJaPIbU",
-   "video_id": "mG2HJJaPIbU",
-   "title": "GTA 6 VS GTA 5 - HELICOPTER PHYSICS AND HELICOPTER LOGIC",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=mG2HJJaPIbU",
-   "views": 1122578,
-   "date": "2026-12-20",
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "8l3ZrK0z3hI",
-   "video_id": "8l3ZrK0z3hI",
-   "title": "The ONLY Investments Worth Making in GTA 6! #gta6 #gta",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=8l3ZrK0z3hI",
-   "views": 971770,
-   "date": "2026-12-13",
    "lang": "en",
    "game": "GTA 6"
   }
@@ -326,7 +311,7 @@
    "title": "(更生不能RTA) 色んな乗り物で、大量にNPCがいるバイスビーチに突っ込んでみた結果ｗ　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=YgU0g2Qeev4",
-   "views": 990354,
+   "views": 990734,
    "date": "2026-12-05",
    "lang": "ja",
    "game": "GTA 6"
@@ -337,7 +322,7 @@
    "title": "武器を一切使わず手配度０で強盗を成功させる方法がヤバい　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=nVd4s0bYDvs",
-   "views": 887221,
+   "views": 887984,
    "date": "2026-12-12",
    "lang": "ja",
    "game": "GTA 6"
@@ -348,7 +333,7 @@
    "title": "絶対に動かない大道芸人を24時間監視してみた結果　 【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=raOf3k4zDG0",
-   "views": 695276,
+   "views": 695553,
    "date": "2026-12-08",
    "lang": "ja",
    "game": "GTA 6"
@@ -359,7 +344,7 @@
    "title": "更生不能が強盗しまくったら、バイスシティ全域で指名手配になった件　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=6NqQbFPvt40",
-   "views": 674346,
+   "views": 674638,
    "date": "2026-12-09",
    "lang": "ja",
    "game": "GTA 6"
@@ -370,7 +355,7 @@
    "title": "筋トレ＆暴食して大巨漢になって素手でギャングのアジトを制圧してみた【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=1T9ca5LShOI",
-   "views": 644216,
+   "views": 644311,
    "date": "2026-12-04",
    "lang": "ja",
    "game": "GTA 6"
@@ -381,7 +366,7 @@
    "title": "絶対警察に見つからない、クソ高い電波塔から狙撃して大量キルしてみた　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=1M0K0hJG1ds",
-   "views": 598051,
+   "views": 601408,
    "date": "2026-12-21",
    "lang": "ja",
    "game": "GTA 6"
@@ -392,7 +377,7 @@
    "title": "全身肥料まみれで強盗した結果、とんでもない事になったw　　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=pUy_FgUwzFY",
-   "views": 574466,
+   "views": 574768,
    "date": "2026-12-14",
    "lang": "ja",
    "game": "GTA 6"
@@ -403,7 +388,7 @@
    "title": "手配度0で軍事基地に自由に出入りし、大暴れする更生不能　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=jsVQyiXDCmQ",
-   "views": 532670,
+   "views": 532882,
    "date": "2026-12-07",
    "lang": "ja",
    "game": "GTA 6"
@@ -414,7 +399,7 @@
    "title": "大量の囚人を刑務所から無理矢理脱獄させたった【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=e67eq5mnqVs",
-   "views": 520495,
+   "views": 520746,
    "date": "2026-12-09",
    "lang": "ja",
    "game": "GTA 6"
@@ -425,7 +410,7 @@
    "title": "消滅間近の更生不能カップルによるギャング狩りデート　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=FpFLu1pQqhY",
-   "views": 491793,
+   "views": 492147,
    "date": "2026-12-11",
    "lang": "ja",
    "game": "GTA 6"
@@ -433,12 +418,23 @@
  ],
  "videos_new_zh": [
   {
+   "id": "NzHklZVQBtE",
+   "video_id": "NzHklZVQBtE",
+   "title": "【GTA6實況】DAY-N 收集要素！",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=NzHklZVQBtE",
+   "views": 72,
+   "date": "2026-12-23",
+   "lang": "zh",
+   "game": "GTA Online"
+  },
+  {
    "id": "tt1IHRivzeI",
    "video_id": "tt1IHRivzeI",
    "title": "【阿金直播】GTA6連續直播第36天！正式獵殺傳奇動物！？",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=tt1IHRivzeI",
-   "views": 4565,
+   "views": 7934,
    "date": "2026-12-23",
    "lang": "zh",
    "game": "GTA Online"
@@ -449,7 +445,7 @@
    "title": "GTA6如何拿到超好用的單眼相機？",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=gjeqUIeXzPI",
-   "views": 1112,
+   "views": 1283,
    "date": "2026-12-23",
    "lang": "zh",
    "game": "GTA Online"
@@ -460,7 +456,7 @@
    "title": "【阿金】學會穿牆神技！強行穿進1000萬大銀行跟男子監獄，裡面竟然還有錢？！《GTA6》",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=X_KFT4HtwGc",
-   "views": 19393,
+   "views": 21283,
    "date": "2026-12-23",
    "lang": "zh",
    "game": "GTA 6"
@@ -471,7 +467,7 @@
    "title": "《GTA6》《俠盜獵車手6》瓜迪亞兄弟幫軍刀貨運場完美潛行攻略！只需6槍賺破1萬美元、稀有手槍、保險箱密碼完整教學！",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=e9VI7aIO2Xc",
-   "views": 41,
+   "views": 86,
    "date": "2026-12-23",
    "lang": "zh",
    "game": "GTA 6"
@@ -482,7 +478,7 @@
    "title": "《GTA6》《俠盜獵車手6》血寨幫與帕洛公寓6大據點完美潛行攻略！最高約12萬美元、3輛稀有載具、4把金色武器、保險箱密碼！",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=AxFAZDdOfkg",
-   "views": 1856,
+   "views": 1940,
    "date": "2026-12-23",
    "lang": "zh",
    "game": "GTA 6"
@@ -504,7 +500,7 @@
    "title": "【GTA6實況】DAY31 果然銀行就是錢多！",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=2jGiebGNpO4",
-   "views": 1483,
+   "views": 1486,
    "date": "2026-12-22",
    "lang": "zh",
    "game": "GTA Online"
@@ -515,32 +511,21 @@
    "title": "【GTA6實況】DAY30 超勇老爹勇到不給你看！",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=lFqA5DZwwxE",
-   "views": 1641,
+   "views": 1640,
    "date": "2026-12-22",
    "lang": "zh",
    "game": "GTA Online"
   },
   {
-   "id": "vbL-HjbUb-g",
-   "video_id": "vbL-HjbUb-g",
-   "title": "【阿金直播】GTA6連續直播第35天！正式獵殺傳奇動物！？",
+   "id": "TZK27KxQAxU",
+   "video_id": "TZK27KxQAxU",
+   "title": "【GTA6】如何進入沒法進入的門？皮卡卡門最簡單的教學！ #GTA6 #俠盜獵車手6",
    "channel": "",
-   "url": "https://www.youtube.com/watch?v=vbL-HjbUb-g",
-   "views": 43323,
+   "url": "https://www.youtube.com/watch?v=TZK27KxQAxU",
+   "views": 81,
    "date": "2026-12-22",
    "lang": "zh",
-   "game": "GTA Online"
-  },
-  {
-   "id": "b29yotMECyc",
-   "video_id": "b29yotMECyc",
-   "title": "GTA6不拿槍，無警星搶大銀行！",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=b29yotMECyc",
-   "views": 5269,
-   "date": "2026-12-22",
-   "lang": "zh",
-   "game": "GTA Online"
+   "game": "GTA 6"
   }
  ],
  "videos_new_en": [
@@ -550,7 +535,18 @@
    "title": "GTA 6: Rockstar Officially Explains Why There's No Epilogue",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=MXlJbYCWv6I",
-   "views": 305663,
+   "views": 341439,
+   "date": "2026-12-23",
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "SJ19j4FalzU",
+   "video_id": "SJ19j4FalzU",
+   "title": "Is GTA 6 Actually Better Than GTA 5?",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=SJ19j4FalzU",
+   "views": 4,
    "date": "2026-12-23",
    "lang": "en",
    "game": "GTA 6"
@@ -561,7 +557,7 @@
    "title": "This Vehicle is So Much Better in GTA 6",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=xzu-Xkv3BJ8",
-   "views": 2141,
+   "views": 2232,
    "date": "2026-12-23",
    "lang": "en",
    "game": "GTA 6"
@@ -572,7 +568,7 @@
    "title": "The Most Underrated Vehicle in GTA 6",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=YkIY35tQOmA",
-   "views": 6640,
+   "views": 6931,
    "date": "2026-12-23",
    "lang": "en",
    "game": "GTA 6"
@@ -583,7 +579,7 @@
    "title": "Most Rare Police Truck in GTA 6",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=shDZ2-PzlAk",
-   "views": 6960,
+   "views": 7344,
    "date": "2026-12-23",
    "lang": "en",
    "game": "GTA 6"
@@ -594,7 +590,7 @@
    "title": "HOW LONG Can you Survive 6 STARS! GTA 6",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=ZL-hQWYXSu4",
-   "views": 1460,
+   "views": 1524,
    "date": "2026-12-23",
    "lang": "en",
    "game": "GTA 6"
@@ -605,7 +601,7 @@
    "title": "GTA 6 BIG PRIZE ENERGY STREAM!!!",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=8oiCMDFup-M",
-   "views": 2931,
+   "views": 2894,
    "date": "2026-12-23",
    "lang": "en",
    "game": "GTA 6"
@@ -616,7 +612,7 @@
    "title": "GTA 6 - All 30 Vice City Club De Fútbol Card Locations (Collectibles Guide)",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=MDjpPDCs0pA",
-   "views": 2491,
+   "views": 2998,
    "date": "2026-12-23",
    "lang": "en",
    "game": "GTA 6"
@@ -627,29 +623,18 @@
    "title": "GTA 6 - All 24 Liberty City Penetrators Card Locations (Collectibles Guide)",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=hyXCya7iNlY",
-   "views": 7583,
+   "views": 7758,
    "date": "2026-12-23",
    "lang": "en",
    "game": "GTA 6"
   },
   {
-   "id": "LYDNy-o9cw8",
-   "video_id": "LYDNy-o9cw8",
-   "title": "Why the Cops Keep Finding You in GTA 6",
+   "id": "qYyWFIh21TI",
+   "video_id": "qYyWFIh21TI",
+   "title": "HIDDEN Clothing Accessories You Didn't Know Existed in GTA 6!",
    "channel": "",
-   "url": "https://www.youtube.com/watch?v=LYDNy-o9cw8",
-   "views": 1150,
-   "date": "2026-12-23",
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "wKrWcNLuFvM",
-   "video_id": "wKrWcNLuFvM",
-   "title": "GTA 6: Complete The Wheelie Challenge",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=wKrWcNLuFvM",
-   "views": 172,
+   "url": "https://www.youtube.com/watch?v=qYyWFIh21TI",
+   "views": 17,
    "date": "2026-12-23",
    "lang": "en",
    "game": "GTA 6"
@@ -662,21 +647,10 @@
    "title": "【GTA6実況】こなたが遂にGTA6の世界へ！待望のストーリーが始まる！【第1章1話】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=_h1dF_fkU10",
-   "views": 617,
+   "views": 741,
    "date": "2026-12-23",
    "lang": "ja",
    "game": "GTA Online"
-  },
-  {
-   "id": "UgosT1mhTKE",
-   "video_id": "UgosT1mhTKE",
-   "title": "【GTA6】通常だと見逃す隠しアイテム8選!!『便利すぎてGTA6の常識が変わる!!』【グラセフ:グランドセフトオート6:実況者ジャンヌ】",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=UgosT1mhTKE",
-   "views": 10587,
-   "date": "2026-12-23",
-   "lang": "ja",
-   "game": "GTA 6"
   },
   {
    "id": "pCMvngOvTXM",
@@ -684,7 +658,7 @@
    "title": "【GTA6遂に発売‼️】今夜遂にカルテル強盗チャレンジ‼️世界で最も注目の5300万本を突破中のGrandTheftAuto6",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=pCMvngOvTXM",
-   "views": 867,
+   "views": 1228,
    "date": "2026-12-23",
    "lang": "ja",
    "game": "GTA Online"
@@ -695,8 +669,30 @@
    "title": "【防弾仕様】GTA6で隠された3台の防弾タイヤ・防弾ガラス・防爆車両を初心者でも個人車両化する方法",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=p6HSm3I_NMY",
-   "views": 18662,
+   "views": 20478,
    "date": "2026-12-23",
+   "lang": "ja",
+   "game": "GTA Online"
+  },
+  {
+   "id": "UgosT1mhTKE",
+   "video_id": "UgosT1mhTKE",
+   "title": "【GTA6】通常だと見逃す隠しアイテム8選!!『便利すぎてGTA6の常識が変わる!!』【グラセフ:グランドセフトオート6:実況者ジャンヌ】",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=UgosT1mhTKE",
+   "views": 14223,
+   "date": "2026-12-23",
+   "lang": "ja",
+   "game": "GTA 6"
+  },
+  {
+   "id": "vktps2Pmpa0",
+   "video_id": "vktps2Pmpa0",
+   "title": "【GTA6遂に発売‼️】３章バイスシティー‼️世界で最も注目の5300万本を突破中のGrandTheftAuto6",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=vktps2Pmpa0",
+   "views": 9207,
+   "date": "2026-12-22",
    "lang": "ja",
    "game": "GTA Online"
   },
@@ -706,7 +702,7 @@
    "title": "どこまでも着いてくるナンパ師を引き連れて、銀行強盗してみた結果ｗ　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=LlOaW2W3w8M",
-   "views": 156097,
+   "views": 157906,
    "date": "2026-12-22",
    "lang": "ja",
    "game": "GTA 6"
@@ -717,7 +713,7 @@
    "title": "遂にチートを解放したので非人道的な行為を色々やってみた【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=zZQDHhUw4jU",
-   "views": 163043,
+   "views": 166181,
    "date": "2026-12-22",
    "lang": "ja",
    "game": "GTA 6"
@@ -728,43 +724,32 @@
    "title": "【雲の上まで吹っ飛びバグ】GTA6小ネタ",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=bn2l2XLvtiM",
-   "views": 83755,
+   "views": 84603,
    "date": "2026-12-22",
    "lang": "ja",
    "game": "GTA Online"
   },
   {
-   "id": "vktps2Pmpa0",
-   "video_id": "vktps2Pmpa0",
+   "id": "I5944yULXv0",
+   "video_id": "I5944yULXv0",
    "title": "【GTA6遂に発売‼️】３章バイスシティー‼️世界で最も注目の5300万本を突破中のGrandTheftAuto6",
    "channel": "",
-   "url": "https://www.youtube.com/watch?v=vktps2Pmpa0",
-   "views": 9189,
-   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=I5944yULXv0",
+   "views": 11407,
+   "date": "2026-12-21",
    "lang": "ja",
    "game": "GTA Online"
   },
   {
-   "id": "1M0K0hJG1ds",
-   "video_id": "1M0K0hJG1ds",
-   "title": "絶対警察に見つからない、クソ高い電波塔から狙撃して大量キルしてみた　【GTA6】",
+   "id": "D4sXa-xxXi0",
+   "video_id": "D4sXa-xxXi0",
+   "title": "【特別仕様車】GTA6の隠されたドレクァンのダブスタ入手と非売品手袋を保存する最新の方法",
    "channel": "",
-   "url": "https://www.youtube.com/watch?v=1M0K0hJG1ds",
-   "views": 598051,
+   "url": "https://www.youtube.com/watch?v=D4sXa-xxXi0",
+   "views": 22947,
    "date": "2026-12-21",
    "lang": "ja",
-   "game": "GTA 6"
-  },
-  {
-   "id": "0B1Yx7J6kmo",
-   "video_id": "0B1Yx7J6kmo",
-   "title": "【GTA6】絶対入れない3章大銀行に無理やり入る・無限にコレクションカードが湧く銀行!・好感度が一瞬でMAXになる裏技3選を紹介!【グラセフ:グランドセフトオート6:実況者ジャンヌ】",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=0B1Yx7J6kmo",
-   "views": 22237,
-   "date": "2026-12-21",
-   "lang": "ja",
-   "game": "GTA 6"
+   "game": "GTA Online"
   }
  ],
  "videos_shorts": [
@@ -793,6 +778,18 @@
    "kind": "short"
   },
   {
+   "id": "yDLczSwCFc0",
+   "video_id": "yDLczSwCFc0",
+   "title": "POV:Coolest Ending In GTA 6💝✨🥀 gta #shorts #gta5 #gta6",
+   "channel": "RMaxxEdits",
+   "url": "https://www.youtube.com/shorts/yDLczSwCFc0",
+   "views": null,
+   "date": null,
+   "lang": "en",
+   "game": "GTA 6",
+   "kind": "short"
+  },
+  {
    "id": "KcpcEN735S4",
    "video_id": "KcpcEN735S4",
    "title": "Coolest ending in gta 6!❤️‍🩹😭|#shorts #gta5 #gta #gta6",
@@ -805,11 +802,11 @@
    "kind": "short"
   },
   {
-   "id": "yDLczSwCFc0",
-   "video_id": "yDLczSwCFc0",
-   "title": "POV:Coolest Ending In GTA 6💝✨🥀 gta #shorts #gta5 #gta6",
+   "id": "3wQGFJYjjNs",
+   "video_id": "3wQGFJYjjNs",
+   "title": "Emotional Scene Of Every Gta 5 Characters❤️‍🩹🥀|#shorts #gta5 #gta #gta6",
    "channel": "RMaxxEdits",
-   "url": "https://www.youtube.com/shorts/yDLczSwCFc0",
+   "url": "https://www.youtube.com/shorts/3wQGFJYjjNs",
    "views": null,
    "date": null,
    "lang": "en",
@@ -829,11 +826,11 @@
    "kind": "short"
   },
   {
-   "id": "3wQGFJYjjNs",
-   "video_id": "3wQGFJYjjNs",
-   "title": "Emotional Scene Of Every Gta 5 Characters❤️‍🩹🥀|#shorts #gta5 #gta #gta6",
-   "channel": "RMaxxEdits",
-   "url": "https://www.youtube.com/shorts/3wQGFJYjjNs",
+   "id": "sNy-tmvTXcs",
+   "video_id": "sNy-tmvTXcs",
+   "title": "GTA 6: Wrong Car 💀",
+   "channel": "frynek",
+   "url": "https://www.youtube.com/shorts/sNy-tmvTXcs",
    "views": null,
    "date": null,
    "lang": "en",
@@ -850,18 +847,6 @@
    "date": null,
    "lang": "en",
    "game": "GTA 5",
-   "kind": "short"
-  },
-  {
-   "id": "sNy-tmvTXcs",
-   "video_id": "sNy-tmvTXcs",
-   "title": "GTA 6: Wrong Car 💀",
-   "channel": "frynek",
-   "url": "https://www.youtube.com/shorts/sNy-tmvTXcs",
-   "views": null,
-   "date": null,
-   "lang": "en",
-   "game": "GTA 6",
    "kind": "short"
   }
  ],
@@ -1013,15 +998,15 @@
    "blurb": "Outbound to Reddit. Title and date only."
   },
   {
-   "id": "45507eb0cedb38d62d9ad26bddb29d4d",
+   "id": "aacb08a70b239372c165d45a8eaebb72",
    "rank": 3,
-   "title": "Weekly Bonuses and Discounts - 9/15 to 9/22 - Reddit",
+   "title": "Weekly Bonuses, FAQ, and Important GTA News - Reddit",
    "author": "r/gtaonline",
    "time": "2026-12-23",
    "replies": null,
    "source": "Reddit",
    "game": "GTA Online",
-   "url": "https://www.reddit.com/r/gtaonline/comments/xesdbj/weekly_bonuses_and_discounts_915_to_922/",
+   "url": "https://www.reddit.com/r/gtaonline/comments/1djmhg6/weekly_bonuses_faq_and_important_gta_news_please/",
    "blurb": "Outbound to Reddit. Title and date only."
   },
   {
@@ -1037,32 +1022,20 @@
    "blurb": "Outbound to Reddit. Title and date only."
   },
   {
-   "id": "aacb08a70b239372c165d45a8eaebb72",
+   "id": "45507eb0cedb38d62d9ad26bddb29d4d",
    "rank": 5,
-   "title": "Weekly Bonuses, FAQ, and Important GTA News - Reddit",
+   "title": "Weekly Bonuses and Discounts - 9/15 to 9/22 - Reddit",
    "author": "r/gtaonline",
    "time": "2026-12-23",
    "replies": null,
    "source": "Reddit",
    "game": "GTA Online",
-   "url": "https://www.reddit.com/r/gtaonline/comments/1djmhg6/weekly_bonuses_faq_and_important_gta_news_please/",
-   "blurb": "Outbound to Reddit. Title and date only."
-  },
-  {
-   "id": "4d6184d2b78369d47b8085a29f686a76",
-   "rank": 6,
-   "title": "Weekly Bonuses and Discounts - 1/6 to 1/12 : r/gtaonline - Reddit",
-   "author": "r/gtaonline",
-   "time": "2026-12-23",
-   "replies": null,
-   "source": "Reddit",
-   "game": "GTA Online",
-   "url": "https://www.reddit.com/r/gtaonline/comments/rxbuto/weekly_bonuses_and_discounts_16_to_112/",
+   "url": "https://www.reddit.com/r/gtaonline/comments/xesdbj/weekly_bonuses_and_discounts_915_to_922/",
    "blurb": "Outbound to Reddit. Title and date only."
   },
   {
    "id": "3b75d30305894cd702a8ecc4c5c97251",
-   "rank": 7,
+   "rank": 6,
    "title": "Weekly Discounts and Bonuses - August 31st to ... - Reddit",
    "author": "r/gtaonline",
    "time": "2026-12-23",
@@ -1070,6 +1043,18 @@
    "source": "Reddit",
    "game": "GTA Online",
    "url": "https://www.reddit.com/r/gtaonline/comments/165o6fs/weekly_discounts_and_bonuses_august_31st_to/",
+   "blurb": "Outbound to Reddit. Title and date only."
+  },
+  {
+   "id": "4d6184d2b78369d47b8085a29f686a76",
+   "rank": 7,
+   "title": "Weekly Bonuses and Discounts - 1/6 to 1/12 : r/gtaonline - Reddit",
+   "author": "r/gtaonline",
+   "time": "2026-12-23",
+   "replies": null,
+   "source": "Reddit",
+   "game": "GTA Online",
+   "url": "https://www.reddit.com/r/gtaonline/comments/rxbuto/weekly_bonuses_and_discounts_16_to_112/",
    "blurb": "Outbound to Reddit. Title and date only."
   }
  ],
@@ -1191,6 +1176,174 @@
    "author": "gtavi_countdown",
    "author_name": "GTA 6 Countdown ⏳",
    "text": "Bobby Moynihan (Cal) revealed that Rockstar contacted him to delete a picture he posted in the motion capture suit the day GTA 6 launched.\n\n- The cast has been working on the game for so long they thought it was never coming out\n- Bobby’s daughter recognized him from one of the screenshots\n- He worked on the game for 6 years and has been friends with Dylan and Manni\n- They saw actors come on set to do a couple of lines who had no idea what they were working and they were shocked to find out it was GTA 6\n\n(Full interview: https://youtu.be/yBZqjfqE2PY)",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "c816e6335225c7ec3dcc09d93d0194b7",
+   "tid": "2135571781721149724",
+   "url": "https://x.com/gta6extended/status/2135571781721149724",
+   "author": "gta6extended",
+   "author_name": "GTA 6 Extended",
+   "text": "Cara Delevingne told Rolling Stone she has put 55 hours into GTA 6 and even flies with her PS5 for work. She hosts Non-Stop Pop in the game and says she is still on chapter three. Per IGN. #NonStopPop #CaraDelevingne #Leonida",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "b7251956c05fbd165d221895a872524d",
+   "tid": "2135691743622242386",
+   "url": "https://x.com/romanfedyshyn_/status/2135691743622242386",
+   "author": "romanfedyshyn_",
+   "author_name": "Roman",
+   "text": "Lucia is already playing GTA 6 Online before the official PC version is even here.\n\nYes, you read that right.\n\nThis is a VODKA port showcasing GTA 6 Online gameplay on PC, with Lucia exploring the city at night.\n\nThe setup:\n\nRTX 5070 Ti\nRyzen 7 9800X3D\n32GB RAM\n\nReshade was used only to enable DLSS 5. No ReShade visual effects were applied.\n\nThe result is a pretty impressive look at what GTA 6 could be like on PC.\n\nRockstar hasn’t even released the official PC version yet, and we’re already seeing experiments like this.\n\nWould you try GTA 6 Online on PC this way?",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "3928d7ddb9c178643fdeb16b02b16497",
+   "tid": "2135594842113581304",
+   "url": "https://x.com/virginiagames/status/2135594842113581304",
+   "author": "virginiagames",
+   "author_name": "Virginia",
+   "text": "BRO FOUND A GLITCH TO COMPLETE RANDY’S ENTIRE MOST WANTED LIST IN GTA 6 IN UNDER 10 MINUTES 😭🔥 Every car you need spawns at Status Auto Imports. Just clone the keys, let Jason deliver the car and skip the ride. ZERO COPS 💀 THE SHOWROOM EVEN RESETS EVERY TIME YOU RETURN 😭",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "86505b5a6b25e891c381ebe6549eb26a",
+   "tid": "2135729768565780889",
+   "url": "https://x.com/gta6pointers/status/2135729768565780889",
+   "author": "gta6pointers",
+   "author_name": "GTA6 Pointers",
+   "text": "Minimap keeps vanishing in GTA 6? It's a setting, not a bug 🗺️\n\nOn a Dynamic navigation preset the map hides itself indoors and in some scenes. Go to Settings > UI > Navigation and set Minimap to On. The Compass has its own row there too.\n\n📸 @RockstarGames",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "d44ba4d35db0d259555b9430859181d3",
+   "tid": "2135675460277481671",
+   "url": "https://x.com/gtaronnie/status/2135675460277481671",
+   "author": "gtaronnie",
+   "author_name": "GTARonnie",
+   "text": "Before you steal a car in GTA 6, scan it with WAiNK. It shows the car's security, whether it has a tracker and what it sells for. #GTA6",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "73666d76ee8859c12f7ede0ed8065d2a",
+   "tid": "2135688346865455208",
+   "url": "https://x.com/sicklytheninja/status/2135688346865455208",
+   "author": "sicklytheninja",
+   "author_name": "𝕯𝖗𝖊𝖆𝖉𝖗𝖔𝖇𝖊𝖗𝖙𝖘",
+   "text": "@randyfromsopa The entire world loves GTA 6, it's GTA 6, it's the highest selling video game of all time, you're going to have good and bad people shill for it. lol",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "e0042d8b7ad4821353db90df87e5850b",
+   "tid": "2135700445968343092",
+   "url": "https://x.com/rockstarintel/status/2135700445968343092",
+   "author": "rockstarintel",
+   "author_name": "Rockstar INTEL",
+   "text": "🔴 A NEW GTA Online Event Week is LIVE!\n\nFull Event Week Details 👇\nhttps://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA Online"
+  },
+  {
+   "id": "43f2e27fafcd125a9a0107ecd88fbd27",
+   "tid": "2135639258920878423",
+   "url": "https://x.com/c0sm1cn3bul4/status/2135639258920878423",
+   "author": "c0sm1cn3bul4",
+   "author_name": "NEBULA",
+   "text": "@EggsNoCntxt Not base GTA V god no, there was only about a dozen cars that actually had customisation and the rest was colours/wheels only \n\nWe didn’t have interior customisation until Lowriders Update for GTA Online in 2016 and most cars still lacked anything until around Arena War in 2019",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA Online"
+  },
+  {
+   "id": "557313f8650d8c9cee582418b45cde01",
+   "tid": "2135713956652359908",
+   "url": "https://x.com/felipec66511053/status/2135713956652359908",
+   "author": "felipec66511053",
+   "author_name": "Feehblaack #GTAVI",
+   "text": "@GeorgettoGiugia Sim, estão viciados em gta online, modo história vai seguir o que a história pede e pronto. Não tem como viajar. No online vai ter essas doideiras todas",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA Online"
+  },
+  {
+   "id": "6b01234b021daf1158a5f0cd32eaa0c4",
+   "tid": "2135708548982251734",
+   "url": "https://x.com/felipec66511053/status/2135708548982251734",
+   "author": "felipec66511053",
+   "author_name": "Feehblaack #GTAVI",
+   "text": "Esse tipo de post aqui me faz querer sair dessa rede social.\n\nComo um casal de fugitivos que nem conta no banco podem ter. Vão comprar carros, casas, Iates, aviões etc? Você pode roubar tudo isso no jogo se quiser.\n\nEspera o GTA online que irá ter tudo isso.",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA Online"
+  },
+  {
+   "id": "91589dc6a6ab5d54bcf49c6804640c6b",
+   "tid": "2135616971517710843",
+   "url": "https://x.com/ghosthv1400/status/2135616971517710843",
+   "author": "ghosthv1400",
+   "author_name": "Ghost",
+   "text": "@FoxxiiTV Can’t wait for rp on gta 6. I like streaming cop. Crim is fun to tho. I’m excited for online to tho. I’m sure they will delay pc release",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "4f26adc630101fc9eee0da804888e6b9",
+   "tid": "2135567096998498549",
+   "url": "https://x.com/welsh_turkey/status/2135567096998498549",
+   "author": "welsh_turkey",
+   "author_name": "Welsh_Turkey",
+   "text": "@DexpacN I noticed in the final dlcs for gta online they toned everything way back, since they realised they went to far to early. \n\n2017-2019 completely changed the games identity in the public eye.\n\nThe stuff they added later like taxi work and pizza just was too little to late for some",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA Online"
+  },
+  {
+   "id": "a5f3ee285ffb39c5bcebf6367b4af1bb",
+   "tid": "2135722611858403824",
+   "url": "https://x.com/yellowgabino/status/2135722611858403824",
+   "author": "yellowgabino",
+   "author_name": "GABINO",
+   "text": "ROCKSTAR GAMES has reportedly locked a massive ‘LIBERTY CITY’ map expansion behind a strict next-gen console exclusivity wall for ‘GRAND THEFT AUTO VI.’\n\nSources state the snowy East Coast metropolis requires dedicated SSD streaming speeds that prevent older hardware configurations from rendering cross-map airline flights without loading screens.",
+   "date": "2026-12-23",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "25e0c184cffe779e01570f18a858d770",
+   "tid": "2135616983131369730",
+   "url": "https://x.com/texfunz2/status/2135616983131369730",
+   "author": "texfunz2",
+   "author_name": "Tex2",
+   "text": "The \"bus2_infodecals\" texture for the Whiffler Bus in GTA VI features a real-life decal from transit agency @trimet, including its Lost & Found number, instead of a parody.\n\nLikely an oversight by Rockstar Games.\n\nhttps://www.instagram.com/trimet/p/DhQ1J1zEvfO/",
    "date": "2026-12-23",
    "likes": null,
    "lang": "en",
@@ -1737,6 +1890,18 @@
    "game": "GTA 5"
   },
   {
+   "id": "3b04c8f3e824ab2d73aa7846acecd94d",
+   "tid": "2135442752544674016",
+   "url": "https://x.com/havoccrave/status/2135442752544674016",
+   "author": "havoccrave",
+   "author_name": "Havoc Crave",
+   "text": "ROCKSTAR GAMES is reportedly issuing permanent hardware bans on PlayStation 5 and Xbox Series X|S consoles caught exploiting money duplication glitches across ‘GRAND THEFT AUTO VI’.\n\nInsiders state anti-cheat telemetry rolled out in the latest title update is actively flagging accounts abusing stash bag and warehouse loot exploits across Leonida, locking affected consoles out of both story mode and the upcoming ‘GRAND THEFT AUTO VI’ Online.",
+   "date": "2026-12-22",
+   "likes": null,
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
    "id": "85bb71c8e38f0ba9cc47d83b83906838",
    "tid": "2134821271728791826",
    "url": "https://x.com/vicecitytapes6/status/2134821271728791826",
@@ -1963,204 +2128,24 @@
    "likes": null,
    "lang": "en",
    "game": "GTA 6"
-  },
-  {
-   "id": "cdf59e98132513a0f9ce5514212a42d1",
-   "tid": "2134980821727719647",
-   "url": "https://x.com/gta6_vibe/status/2134980821727719647",
-   "author": "gta6_vibe",
-   "author_name": "GTA 6 VIBE",
-   "text": "At midnight I opened it and found a rare car key with a note saying 'For being careful.' Rockstar rewards paranoia 🔥 2/2",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "527d429683ef8610b329137ed7a67203",
-   "tid": "2135023852346610085",
-   "url": "https://x.com/charlieintel/status/2135023852346610085",
-   "author": "charlieintel",
-   "author_name": "CharlieIntel",
-   "text": "Almost 90% of Grand Theft Auto 6 players haven't finished the story a month after launch\n\nAchievement data shows that around ~11% of players on  both platforms have completed the game's final mission",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "eec683369b816839109fb4cf9d084ad1",
-   "tid": "2135023737829494884",
-   "url": "https://x.com/h4nkick/status/2135023737829494884",
-   "author": "h4nkick",
-   "author_name": "H4NK",
-   "text": "🚨 Modders found GTA Online in the GTA 6 config \n\nThe exe and app both have the ID \"GTAO\" in the Xbox config\nLooks like Rockstar built GTA 6 around Online from the start\n\nPC port multiplayer mods use their own servers, not Rockstar's\n\nCould modders turn this into real GTA Online?",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "6bf21a7182e5dc8cf614c9476948ab6b",
-   "tid": "2134950404966228126",
-   "url": "https://x.com/incroyabl3sauce/status/2134950404966228126",
-   "author": "incroyabl3sauce",
-   "author_name": "J",
-   "text": "GTA Online has rotted people’s brains of what the experience of a GTA game should be",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA Online"
-  },
-  {
-   "id": "23a0b7d64bb87ad5ba49bce6466df68f",
-   "tid": "2135062021473440155",
-   "url": "https://x.com/stoyvensen/status/2135062021473440155",
-   "author": "stoyvensen",
-   "author_name": "Michael Stevenson II",
-   "text": "@davngta The recurring theme is that the graphics are great but the story is ass.\n\nWe should have expected this since GTA Online is the actual product and the story lines no longer are.",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA Online"
-  },
-  {
-   "id": "bc6e89a99f7f6e9b1bebebc22ca7f0dc",
-   "tid": "2134934915732873514",
-   "url": "https://x.com/livingforgta6/status/2134934915732873514",
-   "author": "livingforgta6",
-   "author_name": "ahmad",
-   "text": "@GTA_OOC For 10 years straight this is the first Christmas i don’t log in GTA online i miss it so much",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA Online"
-  },
-  {
-   "id": "d4d04482b6b6758b85382237ce196846",
-   "tid": "2135069965015298293",
-   "url": "https://x.com/norrybabes/status/2135069965015298293",
-   "author": "norrybabes",
-   "author_name": "Norry",
-   "text": "@tre_datruth @Focus__SR @davngta & then its the fact they making it seem like they used every weapon on the wheel 😂 only thing people used on GTA Online was the Special Carbine , Heavy Sniper , MG , AP Pistol , RPG ,AssaultShotgun , & Sticky Bombs everything else just took up space",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA Online"
-  },
-  {
-   "id": "7a6f6486613fe1ddb789f50bfa796cb2",
-   "tid": "2134963805708812440",
-   "url": "https://x.com/kaitsja/status/2134963805708812440",
-   "author": "kaitsja",
-   "author_name": "Kaitsja",
-   "text": "@Incroyabl3Sauce It really hasn't, and at this point you're just parroting the retard brigade. You all just assume that it HAS to be GTA Online. But we got sold a prettier GTA at a higher price, with the same economic problem as GTA 5. The same economic problem that has plagued GTA as a franchise",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA Online"
-  },
-  {
-   "id": "cfea0983df2ec4b2822801103e08e5e2",
-   "tid": "2134949056980062698",
-   "url": "https://x.com/pnh207/status/2134949056980062698",
-   "author": "pnh207",
-   "author_name": "Retiab Egar ️",
-   "text": "Tweets like this make me realise how much I’m going to bully these noobs on gta online. Skill issue honestly.. I be robbing like 4 ATMs on the way to rob a bank as my starter before the main course. Then rob 3 more after I rob the bank for dessert",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA Online"
-  },
-  {
-   "id": "056a955a1e150747dd2ad6d02c470c16",
-   "tid": "2134956780971278766",
-   "url": "https://x.com/popcultureovg/status/2134956780971278766",
-   "author": "popcultureovg",
-   "author_name": "Pop Culture Daily",
-   "text": "GTA 6' will recieve 5 Brand New Chapters in 1 January 2027!\n\nInsiders claim Rockstar Games will expand the campaign from 5 chapters to 10, with new storyline and a possible Niko Bellic connection.",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "e9f2f07ff6a31a746920f60c938f9ebd",
-   "tid": "2134983780389495265",
-   "url": "https://x.com/magospartan/status/2134983780389495265",
-   "author": "magospartan",
-   "author_name": "MagoSpartan",
-   "text": "150h em GTA VI.\n\nInigualável. \n\nJamais comparem a Rockstar Games à qualquer outra desenvolvedora.",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "c3cd467090eece92e15cce1f3d0ff5ea",
-   "tid": "2135004032162726220",
-   "url": "https://x.com/kingzezim_kalux/status/2135004032162726220",
-   "author": "kingzezim_kalux",
-   "author_name": "kingzezim_",
-   "text": "Um suposto vazamento sobre GTA 6 Online foi questionado pelo insider Tex2!\n\nO material mencionava possíveis novidades para o multiplayer, como crossplay, Gold Bars como moeda premium, um novo sistema anti-cheat e até outra categoria de assinatura do GTA+.\n\nTex2 classificou as informações como falsas e afirmou que não existem arquivos de configuração, Shark Cards ou Gold Bars que sustentem essas alegações.\n\nPor outro lado, ele destacou que a Rockstar Games está conseguindo manter muito bem os arquivos do modo online protegidos, incluindo modelos de personagens, animações e scripts. #GTAVI",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "db884540f23231f4cb141922baceb96a",
-   "tid": "2135047921817075745",
-   "url": "https://x.com/kaiqu3zera/status/2135047921817075745",
-   "author": "kaiqu3zera",
-   "author_name": "kaiqu3zera*",
-   "text": "@BlackStrife__ RE9 levando um ano pra lançar um DLC que deve durar 5h e os caras jurando que GTA VI vai receber 5 Capts com 3 meses depois de lançar kkkkkkkkkk",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "82eebb342233f7a072534dbd9c93d42c",
-   "tid": "2135012571342131452",
-   "url": "https://x.com/dexerto/status/2135012571342131452",
-   "author": "dexerto",
-   "author_name": "Dexerto",
-   "text": "Nearly 90% of GTA 6 players haven’t finished the story a month after launch\n\nAround 11% of players on both PlayStation and Xbox have completed the final mission, and only 28% have finished Chapter 3",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "e3e80b916cf955cd5c3a4c4f9c655450",
-   "tid": "2135076081292255520",
-   "url": "https://x.com/rockstarintel/status/2135076081292255520",
-   "author": "rockstarintel",
-   "author_name": "Rockstar INTEL",
-   "text": "New GTA Online Battle Royale Mode Made In FiveM By Solo Developer \n\nLearn More 👇 \nhttps://rockstarintel.com/new-gta-online-battle-royale-mode-made-in-fivem/",
-   "date": "2026-12-21",
-   "likes": null,
-   "lang": "en",
-   "game": "GTA Online"
   }
  ],
  "meta": {
-  "sessionscan_slot": "2026-12-23 22:02",
-  "jobs_gtabase": "2026-12-23 12:38",
+  "sessionscan_slot": "2026-12-23 22:40",
+  "jobs_gtabase": "2026-12-23 22:37",
   "jobs_ign": "2026-12-08 04:28",
-  "jobs_wiki": "2026-12-23 12:38",
-  "videos_hot_zh": "2026-12-23 22:01",
-  "videos_new_zh": "2026-12-23 22:01",
-  "videos_hot_en": "2026-12-23 22:02",
-  "videos_new_en": "2026-12-23 22:02",
-  "videos_hot_ja": "2026-12-23 22:02",
-  "videos_new_ja": "2026-12-23 22:02",
-  "forum_reddit": "2026-12-23 13:08",
-  "tweets_en": "2026-12-23 22:03",
-  "tweets": "2026-12-23 22:03",
-  "_last_run": "2026-12-23 22:03",
-  "generated_at": "2026-12-23T14:03:13Z",
+  "jobs_wiki": "2026-12-23 22:37",
+  "videos_hot_zh": "2026-12-23 22:38",
+  "videos_new_zh": "2026-12-23 22:38",
+  "videos_hot_en": "2026-12-23 22:40",
+  "videos_new_en": "2026-12-23 22:40",
+  "videos_hot_ja": "2026-12-23 22:40",
+  "videos_new_ja": "2026-12-23 22:40",
+  "forum_reddit": "2026-12-23 22:40",
+  "tweets_en": "2026-12-23 22:42",
+  "tweets": "2026-12-23 22:42",
+  "_last_run": "2026-12-23 22:42",
+  "generated_at": "2026-12-23T14:42:19Z",
   "sample": false,
   "scraper_status": "ok",
   "label_zh": "資料快照",
@@ -2176,13 +2161,13 @@
    "GTA 4",
    "RDO"
   ],
-  "jobs": "2026-12-23 12:38",
-  "hot": "2026-12-23 22:02",
-  "new": "2026-12-23 22:02",
-  "forum": "2026-12-23 13:08",
+  "jobs": "2026-12-23 22:37",
+  "hot": "2026-12-23 22:40",
+  "new": "2026-12-23 22:40",
+  "forum": "2026-12-23 22:40",
   "forum_bahamut": "2026-12-22 22:48",
-  "videos_shorts": "2026-12-23 22:02",
-  "tweets_zh": "2026-12-23 22:03"
+  "videos_shorts": "2026-12-23 22:40",
+  "tweets_zh": "2026-12-23 22:42"
  },
  "sessionscan_slot": {
   "status": "online",
@@ -2850,28 +2835,28 @@
  },
  "rank_prev": {
   "videos_hot_zh": {
-   "U6nsG5wxK-g": 1,
-   "wsmXLlV8baw": 2,
-   "DOSZ45NovH8": 3,
-   "ZBRD35rghxE": 4,
-   "6qRB-iRda_Y": 5,
-   "UeCY1JoJdu8": 6,
-   "MlgGyF-BG-w": 7,
-   "3xtfACKDQ5A": 8,
-   "SdnNDgEKJQk": 9,
-   "wBDMupEV7Ew": 10
+   "wggpQwkolV0": 1,
+   "TcjInnJAhA0": 2,
+   "jaFdzOVA5_U": 3,
+   "U6nsG5wxK-g": 4,
+   "wsmXLlV8baw": 5,
+   "UNJoZB1g2mY": 6,
+   "ZHLIEs2l0ok": 7,
+   "DOSZ45NovH8": 8,
+   "ZBRD35rghxE": 9,
+   "0E0LgLkFEyk": 10
   },
   "videos_hot_en": {
    "YJ6MBae2ODE": 1,
-   "LQ0VNzukA2k": 2,
-   "XojHJRk0Dog": 3,
-   "iaE0EJRQRnw": 4,
-   "Q28R-2Kac8o": 5,
-   "A-otAd_R6RM": 6,
-   "-rd-8HRwuCU": 7,
-   "BtHL33F-AjA": 8,
-   "ZytlLMu6kEg": 9,
-   "BUZC2O6Oyiw": 10
+   "iaE0EJRQRnw": 2,
+   "Q28R-2Kac8o": 3,
+   "OEa2fjKWMPc": 4,
+   "A-otAd_R6RM": 5,
+   "-rd-8HRwuCU": 6,
+   "BUZC2O6Oyiw": 7,
+   "pME9TRzaIeM": 8,
+   "mG2HJJaPIbU": 9,
+   "8l3ZrK0z3hI": 10
   },
   "videos_hot_ja": {
    "YgU0g2Qeev4": 1,
@@ -2888,12 +2873,12 @@
   "videos_shorts": {
    "S-V5qb7xels": 1,
    "FOMA9UMu5gA": 2,
-   "yDLczSwCFc0": 3,
-   "rv23CX3M9Zo": 4,
+   "KcpcEN735S4": 3,
+   "yDLczSwCFc0": 4,
    "sCwpHolVEJY": 5,
-   "KcpcEN735S4": 6,
-   "qLxmqwemo0g": 7,
-   "hJ2JJF_HStE": 8
+   "3wQGFJYjjNs": 6,
+   "hJ2JJF_HStE": 7,
+   "sNy-tmvTXcs": 8
   }
  }
 }
