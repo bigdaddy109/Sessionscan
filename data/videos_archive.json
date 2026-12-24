@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:03:43Z",
+ "updated": "2026-12-24T14:03:53Z",
  "videos": [
   {
    "video_id": "-0UHcGyvzuY",
@@ -503,7 +503,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 967742,
+   "views": 968487,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-24"
@@ -1049,7 +1049,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 1488484,
+   "views": 1488514,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-24"
@@ -2756,7 +2756,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 653039,
+   "views": 658186,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-24"
@@ -6348,7 +6348,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 78861,
+   "views": 78918,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-24"
@@ -7290,6 +7290,17 @@
    "kind": "",
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25"
+  },
+  {
+   "video_id": "4tcQOqZrY7c",
+   "title": "【GTA5實況】2026年平安夜也在GTAOnline平安！",
+   "url": "https://www.youtube.com/watch?v=4tcQOqZrY7c",
+   "lang": "zh",
+   "game": "GTA Online",
+   "date": "2026-12-24",
+   "views": 67,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
   },
   {
    "video_id": "4tunN1u7Zto",
@@ -8365,7 +8376,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 2772,
+   "views": 2914,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
@@ -9251,7 +9262,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 680008,
+   "views": 680679,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-24"
@@ -9929,7 +9940,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 136690,
+   "views": 136969,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-24"
@@ -10737,7 +10748,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 11121,
+   "views": 12617,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
@@ -11922,10 +11933,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 3007744,
+   "views": 3130595,
    "kind": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "video_id": "8HfHUUB8To8",
@@ -12457,7 +12468,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-13",
-   "views": 978504,
+   "views": 978945,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-24"
@@ -13180,11 +13191,13 @@
   {
    "video_id": "9Q8sod9sAek",
    "title": "【GTA6に出てくるGTA5のイースターエッグまとめ！】GTA6小ネタ",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=9Q8sod9sAek",
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-24",
-   "views": 149,
+   "views": 6644,
+   "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
   },
@@ -14032,7 +14045,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 1535175,
+   "views": 1535517,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-24"
@@ -16237,7 +16250,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-18",
-   "views": 1298852,
+   "views": 1302393,
    "kind": "",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-24"
@@ -17383,7 +17396,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-24",
-   "views": 0,
+   "views": 834,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
@@ -19625,7 +19638,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 8590,
+   "views": 15153,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
@@ -21551,7 +21564,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 498435,
+   "views": 499143,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-24"
@@ -24211,11 +24224,13 @@
   {
    "video_id": "I4toJDDP3t0",
    "title": "GTA 6: DLSS 5 Playthrough - Part 3 (4K 60FPS)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=I4toJDDP3t0",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-24",
    "views": 4,
+   "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
   },
@@ -25074,7 +25089,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-21",
-   "views": 73614,
+   "views": 76067,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-24"
@@ -29656,7 +29671,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 40452,
+   "views": 94721,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
@@ -29838,7 +29853,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 84661,
+   "views": 84665,
    "kind": "",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-24"
@@ -30275,11 +30290,13 @@
   {
    "video_id": "N8rMkS2-Ktk",
    "title": "She says it with such venom!  #gtavi  #gta6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=N8rMkS2-Ktk",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 1170,
+   "views": 1805,
+   "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
   },
@@ -31175,7 +31192,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-24",
-   "views": 1159,
+   "views": 1169,
    "kind": "",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-24"
@@ -33881,7 +33898,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 2930,
+   "views": 3601,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
@@ -34970,11 +34987,13 @@
   {
    "video_id": "RGdsVEiZuiY",
    "title": "你知道GTA6裡面有聖誕屋、聖誕船，還有聖誕狗嗎？",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=RGdsVEiZuiY",
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-24",
-   "views": 500,
+   "views": 931,
+   "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
   },
@@ -36546,7 +36565,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 72403,
+   "views": 72491,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-24"
@@ -38194,6 +38213,17 @@
    "last_seen": "2026-12-02"
   },
   {
+   "video_id": "U1rXwichZns",
+   "title": "EPIC圣诞福利！连续三款大作免费游戏！会不会是GTA5呢#gta小糖 #epic #gta5",
+   "url": "https://www.youtube.com/watch?v=U1rXwichZns",
+   "lang": "zh",
+   "game": "GTA 5",
+   "date": "2026-12-24",
+   "views": 263,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  {
    "video_id": "U52OMcYIhYw",
    "title": "【ブラックVer】GTA6で警察車両を個人車両化第２弾・今だけかも‼️",
    "channel": "",
@@ -38935,7 +38965,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 114807,
+   "views": 114893,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-24"
@@ -38987,7 +39017,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-23",
-   "views": 47539,
+   "views": 49706,
    "kind": "",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-24"
@@ -41452,7 +41482,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-24",
-   "views": 171,
+   "views": 169,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
@@ -43007,7 +43037,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 72330941,
+   "views": 72371628,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-24"
@@ -44064,7 +44094,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 176039,
+   "views": 176435,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-24"
@@ -44090,7 +44120,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 1336,
+   "views": 3034,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
@@ -45873,7 +45903,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-23",
-   "views": 3067,
+   "views": 3210,
    "kind": "",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-24"
@@ -51575,7 +51605,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 524898,
+   "views": 525300,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-24"
@@ -51839,6 +51869,17 @@
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-27"
+  },
+  {
+   "video_id": "eG14A3RY0wY",
+   "title": "GTA 6 - All 24 Vice City Manatees Card Locations (Collectibles Guide)",
+   "url": "https://www.youtube.com/watch?v=eG14A3RY0wY",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-24",
+   "views": 378,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
   },
   {
    "video_id": "eGd-oYhivqg",
@@ -53384,7 +53425,7 @@
    "lang": "en",
    "game": "GTA Online",
    "date": "2026-12-09",
-   "views": 939049,
+   "views": 939219,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-24"
@@ -53546,6 +53587,18 @@
    "kind": "",
    "first_seen": "2026-10-18",
    "last_seen": "2026-10-18"
+  },
+  {
+   "video_id": "fo7xKtfY_sI",
+   "title": "What To BUY & What To AVOID This Week In GTA Online!",
+   "channel": "HarmNone and HarmNoneLIVE",
+   "url": "https://www.youtube.com/watch?v=fo7xKtfY_sI",
+   "lang": "en",
+   "game": "GTA Online",
+   "date": "2026-12-24",
+   "views": 814,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
   },
   {
    "video_id": "fo8CKNVpmSM",
@@ -54653,6 +54706,17 @@
    "last_seen": "2026-12-13"
   },
   {
+   "video_id": "gg4jwU901l0",
+   "title": "I modded My Phone That Controls My Friends In GTA 5!",
+   "url": "https://www.youtube.com/watch?v=gg4jwU901l0",
+   "lang": "en",
+   "game": "GTA 5",
+   "date": "2026-12-24",
+   "views": 4671,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  {
    "video_id": "gga-2S0PBnI",
    "title": "Skunk Ape in GTA 6. \"GTA 6 – Finding Mr. Mangrove\" Full Side Mission Walkthrough",
    "channel": "",
@@ -55557,7 +55621,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 446890,
+   "views": 447651,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-24"
@@ -57171,7 +57235,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 1781255,
+   "views": 1784068,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-24"
@@ -57197,7 +57261,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 14019,
+   "views": 15217,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
@@ -57808,7 +57872,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 60533,
+   "views": 60674,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-24"
@@ -58681,7 +58745,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 536800,
+   "views": 537241,
    "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-24"
@@ -62908,7 +62972,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 902094,
+   "views": 903469,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-24"
@@ -64340,7 +64404,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 645,
+   "views": 819,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
@@ -64760,7 +64824,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-23",
-   "views": 40763,
+   "views": 42183,
    "kind": "",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-24"
@@ -64903,7 +64967,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-23",
-   "views": 13957,
+   "views": 14115,
    "kind": "",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-24"
@@ -65163,7 +65227,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 1237053,
+   "views": 1237430,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-24"
@@ -65334,7 +65398,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-14",
-   "views": 580812,
+   "views": 581386,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-24"
@@ -67730,7 +67794,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 700140,
+   "views": 700648,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-24"
@@ -72461,7 +72525,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-22",
-   "views": 9362,
+   "views": 9380,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-24"
@@ -73111,7 +73175,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 76403,
+   "views": 77125,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-24"
@@ -73930,7 +73994,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-02",
-   "views": 229836,
+   "views": 230270,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-24"
@@ -75074,7 +75138,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-24",
-   "views": 9906,
+   "views": 11590,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
@@ -75431,6 +75495,17 @@
    "last_seen": "2026-12-11"
   },
   {
+   "video_id": "y3xDtukKrTk",
+   "title": "《GTA6》《俠盜獵車手6》寇特幫布魯克斯船廠無傷通關攻略！第二章高收益據點、保險箱密碼、潛行路線完整教學！",
+   "url": "https://www.youtube.com/watch?v=y3xDtukKrTk",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-24",
+   "views": 22,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  {
    "video_id": "y42N1z7w8Ns",
    "title": "【GTA5 OL】GTA5線上更新，萬聖節活動第二周，事務所打折出售，打僵屍差事回歸，迷幻仙人掌回歸，多輛絕版載具等你收藏，多個絕版武器槍驚現武器廂型車（10.8-10.15）",
    "channel": "",
@@ -75539,11 +75614,13 @@
   {
    "video_id": "y8sjjLGbxtw",
    "title": "【GTA6】1010チーターの入手条件と入手方法 進捗率は関係ありません。4章でも入手可能。",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=y8sjjLGbxtw",
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 357,
+   "views": 3926,
+   "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
   },
@@ -75776,7 +75853,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-13",
-   "views": 368682,
+   "views": 369133,
    "kind": "",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-24"
@@ -77398,11 +77475,13 @@
   {
    "video_id": "z_FK4eoe9XE",
    "title": "街のカップルを素材にして「爆発するクリスマスハウス」を作ってみた【GTA6】",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=z_FK4eoe9XE",
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 2716,
+   "views": 10922,
+   "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
   },
@@ -77492,7 +77571,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 3565,
+   "views": 3900,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
