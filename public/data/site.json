@@ -65,8 +65,23 @@
    "blurb": "外連公開頁。本站只列標題與日期，不轉載全文。"
   },
   {
-   "id": "88fc10c8ac6e586cb3cb72f87c454670",
+   "id": "f493a280a6fa1eb5a36c59e998073da6",
    "rank": 2,
+   "title": "GTA Online: The Diamond Casino Heist",
+   "title_en": "",
+   "source": "GTA Wiki",
+   "game": "GTA Online",
+   "author": "GTA Wiki",
+   "updated": "2026-12-09",
+   "tags": [
+    "GTA Online"
+   ],
+   "url": "https://gta.wiki/w/GTA_Online:_The_Diamond_Casino_Heist",
+   "blurb": "外連公開頁。本站只列標題與日期，不轉載全文。"
+  },
+  {
+   "id": "88fc10c8ac6e586cb3cb72f87c454670",
+   "rank": 3,
    "title": "GTA Online: The Diamond Casino Heist/Event",
    "title_en": "",
    "source": "GTA Wiki",
@@ -82,12 +97,23 @@
  ],
  "videos_hot_zh": [
   {
+   "id": "U6nsG5wxK-g",
+   "video_id": "U6nsG5wxK-g",
+   "title": "【電玩瘋#835】GOTY GTA6🤘🎉TGA 22 款必看遊戲《巫師 4》女神卡卡出演《快打旋風 6》蒂法參戰！《FFVII 啟示》KADAJ 居然出現了！《惡靈古堡：維若妮卡》 2027 秋季推出",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=U6nsG5wxK-g",
+   "views": 245990,
+   "date": "2026-12-11",
+   "lang": "zh",
+   "game": "GTA 6"
+  },
+  {
    "id": "wsmXLlV8baw",
    "video_id": "wsmXLlV8baw",
    "title": "GTA6搶劫終極攻略！小賣部/金店/銀行怎麽搶？從新手到專家，輕松簡單賺大錢！",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=wsmXLlV8baw",
-   "views": 230270,
+   "views": 230386,
    "date": "2026-12-02",
    "lang": "zh",
    "game": "GTA Online"
@@ -98,7 +124,7 @@
    "title": "《GTA6》TOP10 無追蹤器隱藏神車！自帶絕版塗裝或氮氣，全都能直接登記入庫，賣掉也可以哦！",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=ZBRD35rghxE",
-   "views": 176435,
+   "views": 176575,
    "date": "2026-12-06",
    "lang": "zh",
    "game": "GTA 6"
@@ -109,7 +135,7 @@
    "title": "轉發給朋友別白忙 😱 完美結局真條件！ #gta6 #gtavi",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=6qRB-iRda_Y",
-   "views": 136969,
+   "views": 137075,
    "date": "2026-12-04",
    "lang": "zh",
    "game": "GTA 6"
@@ -120,7 +146,7 @@
    "title": "《俠盜獵車手6》真的有媒體說得這麼好玩？",
    "channel": "遊戲生菜",
    "url": "https://www.youtube.com/watch?v=UeCY1JoJdu8",
-   "views": 114893,
+   "views": 114879,
    "date": "2026-12-10",
    "lang": "zh",
    "game": "GTA 6"
@@ -131,7 +157,7 @@
    "title": "內個男人終於康復了！？這才是GTA6最浪漫的約會！《俠盜獵車手6》#8 [4K 60FPS]",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=MlgGyF-BG-w",
-   "views": 84665,
+   "views": 84664,
    "date": "2026-12-05",
    "lang": "zh",
    "game": "GTA 6"
@@ -153,7 +179,7 @@
    "title": "【阿金】不用武器也能搶銀行？！挑戰全程無警星，直接零元購大銀行！《GTA6》",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=wBDMupEV7Ew",
-   "views": 77125,
+   "views": 77324,
    "date": "2026-12-21",
    "lang": "zh",
    "game": "GTA 6"
@@ -164,7 +190,7 @@
    "title": "GTA6狙擊那個無敵NPC，真的會被他追上來報仇！？",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=IjIiY2q0r8s",
-   "views": 76067,
+   "views": 76841,
    "date": "2026-12-21",
    "lang": "zh",
    "game": "GTA Online"
@@ -175,19 +201,8 @@
    "title": "再次回到Vice City！從新熟悉新環境！《俠盜獵車手6》#10 [4K 60FPS]",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=SdnNDgEKJQk",
-   "views": 72491,
+   "views": 72521,
    "date": "2026-12-12",
-   "lang": "zh",
-   "game": "GTA 6"
-  },
-  {
-   "id": "j7w4WVVvtSc",
-   "video_id": "j7w4WVVvtSc",
-   "title": "紅浩克的結局？超強駭客人物！《俠盜獵車手6》#11 [4K 60FPS]",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=j7w4WVVvtSc",
-   "views": 60674,
-   "date": "2026-12-16",
    "lang": "zh",
    "game": "GTA 6"
   }
@@ -199,19 +214,8 @@
    "title": "GTA 6 Without Breaking Any Laws!",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=YJ6MBae2ODE",
-   "views": 72371628,
+   "views": 72380126,
    "date": "2026-12-05",
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "8HbTVEnDTAU",
-   "video_id": "8HbTVEnDTAU",
-   "title": "Justice & The Weeknd - My Only Vice [From GTAVI: Original Score]",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=8HbTVEnDTAU",
-   "views": 3130595,
-   "date": "2026-12-11",
    "lang": "en",
    "game": "GTA 6"
   },
@@ -221,8 +225,19 @@
    "title": "You're Stopping in the WRONG Chapter in GTA 6 #gta6 #gta",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=iaE0EJRQRnw",
-   "views": 1784068,
+   "views": 1784869,
    "date": "2026-12-11",
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "Q28R-2Kac8o",
+   "video_id": "Q28R-2Kac8o",
+   "title": "Building the Best Car in GTA 6 (Max Level On & Off Road Setup)",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=Q28R-2Kac8o",
+   "views": 1621791,
+   "date": "2026-12-14",
    "lang": "en",
    "game": "GTA 6"
   },
@@ -232,7 +247,7 @@
    "title": "The Hunt for Every Legendary Animal in GTA 6",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=A-otAd_R6RM",
-   "views": 1535517,
+   "views": 1535625,
    "date": "2026-11-28",
    "lang": "en",
    "game": "GTA 6"
@@ -254,7 +269,7 @@
    "title": "21 GTA 6 Map Changes You Probably Never Noticed...",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=BUZC2O6Oyiw",
-   "views": 1302393,
+   "views": 1303117,
    "date": "2026-12-18",
    "lang": "en",
    "game": "GTA 6"
@@ -265,7 +280,7 @@
    "title": "The ONLY Vehicles You Actually NEED in GTA 6 #gta6 #gta",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=pME9TRzaIeM",
-   "views": 1237430,
+   "views": 1237547,
    "date": "2026-12-03",
    "lang": "en",
    "game": "GTA 6"
@@ -276,7 +291,7 @@
    "title": "The ONLY Investments Worth Making in GTA 6! #gta6 #gta",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=8l3ZrK0z3hI",
-   "views": 978945,
+   "views": 979037,
    "date": "2026-12-13",
    "lang": "en",
    "game": "GTA 6"
@@ -287,21 +302,21 @@
    "title": "GTA 6: 25 ADVANCED Mechanics I Wish I Knew Sooner!",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=-QqDGYHHAvo",
-   "views": 968487,
+   "views": 968726,
    "date": "2026-12-10",
    "lang": "en",
    "game": "GTA 6"
   },
   {
-   "id": "fcnZGsTmPik",
-   "video_id": "fcnZGsTmPik",
-   "title": "GTA Online’s Future Just Got Interesting…",
+   "id": "c0IuugkSxX4",
+   "video_id": "c0IuugkSxX4",
+   "title": "Grand Theft Auto 6 is on a completely different level...",
    "channel": "",
-   "url": "https://www.youtube.com/watch?v=fcnZGsTmPik",
-   "views": 939219,
-   "date": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=c0IuugkSxX4",
+   "views": 955329,
+   "date": "2026-11-27",
    "lang": "en",
-   "game": "GTA Online"
+   "game": "GTA 6"
   }
  ],
  "videos_hot_ja": [
@@ -311,7 +326,7 @@
    "title": "武器を一切使わず手配度０で強盗を成功させる方法がヤバい　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=nVd4s0bYDvs",
-   "views": 903469,
+   "views": 903989,
    "date": "2026-12-12",
    "lang": "ja",
    "game": "GTA 6"
@@ -322,7 +337,7 @@
    "title": "絶対に動かない大道芸人を24時間監視してみた結果　 【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=raOf3k4zDG0",
-   "views": 700648,
+   "views": 700830,
    "date": "2026-12-08",
    "lang": "ja",
    "game": "GTA 6"
@@ -333,7 +348,7 @@
    "title": "更生不能が強盗しまくったら、バイスシティ全域で指名手配になった件　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=6NqQbFPvt40",
-   "views": 680679,
+   "views": 680945,
    "date": "2026-12-09",
    "lang": "ja",
    "game": "GTA 6"
@@ -344,7 +359,7 @@
    "title": "絶対警察に見つからない、クソ高い電波塔から狙撃して大量キルしてみた　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=1M0K0hJG1ds",
-   "views": 658186,
+   "views": 660608,
    "date": "2026-12-21",
    "lang": "ja",
    "game": "GTA 6"
@@ -355,7 +370,7 @@
    "title": "全身肥料まみれで強盗した結果、とんでもない事になったw　　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=pUy_FgUwzFY",
-   "views": 581386,
+   "views": 581629,
    "date": "2026-12-14",
    "lang": "ja",
    "game": "GTA 6"
@@ -366,7 +381,7 @@
    "title": "手配度0で軍事基地に自由に出入りし、大暴れする更生不能　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=jsVQyiXDCmQ",
-   "views": 537241,
+   "views": 537410,
    "date": "2026-12-07",
    "lang": "ja",
    "game": "GTA 6"
@@ -377,7 +392,7 @@
    "title": "大量の囚人を刑務所から無理矢理脱獄させたった【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=e67eq5mnqVs",
-   "views": 525300,
+   "views": 525423,
    "date": "2026-12-09",
    "lang": "ja",
    "game": "GTA 6"
@@ -388,7 +403,7 @@
    "title": "消滅間近の更生不能カップルによるギャング狩りデート　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=FpFLu1pQqhY",
-   "views": 499143,
+   "views": 499390,
    "date": "2026-12-11",
    "lang": "ja",
    "game": "GTA 6"
@@ -399,7 +414,7 @@
    "title": "倫理観が終わってる強盗してみた　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=hQuyd-jtpOk",
-   "views": 447651,
+   "views": 447901,
    "date": "2026-12-16",
    "lang": "ja",
    "game": "GTA 6"
@@ -410,7 +425,7 @@
    "title": "【警察を倒し続けたら手配度消えるって本当！？】GTA6検証",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=yHJdZTV-93w",
-   "views": 369133,
+   "views": 369373,
    "date": "2026-12-13",
    "lang": "ja",
    "game": "GTA Online"
@@ -423,7 +438,7 @@
    "title": "你知道GTA6裡面有聖誕屋、聖誕船，還有聖誕狗嗎？",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=RGdsVEiZuiY",
-   "views": 931,
+   "views": 1048,
    "date": "2026-12-24",
    "lang": "zh",
    "game": "GTA Online"
@@ -434,7 +449,7 @@
    "title": "【阿金】耗時4天獵殺所有傳奇動物！除了9隻傳奇動物竟然還有2隻隱藏版？！《GTA6》",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=EEt0ei19Gf8",
-   "views": 15153,
+   "views": 16857,
    "date": "2026-12-24",
    "lang": "zh",
    "game": "GTA 6"
@@ -445,7 +460,7 @@
    "title": "【GTAonline】聖誕節禮物車最低1萬塊！聖誕活動第二周~大部分內容都沒變哦！本周活動與大量載具折扣！！GTA在線模式遊戲 gtaol更新",
    "channel": "飛天香雞腿",
    "url": "https://www.youtube.com/watch?v=xlyjgk1LtcM",
-   "views": 11590,
+   "views": 12074,
    "date": "2026-12-24",
    "lang": "zh",
    "game": "GTA Online"
@@ -456,7 +471,7 @@
    "title": "【GTA5實況】2026年平安夜也在GTAOnline平安！",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=4tcQOqZrY7c",
-   "views": 67,
+   "views": 132,
    "date": "2026-12-24",
    "lang": "zh",
    "game": "GTA Online"
@@ -478,7 +493,7 @@
    "title": "《GTA6》《俠盜獵車手6》寇特幫布魯克斯船廠無傷通關攻略！第二章高收益據點、保險箱密碼、潛行路線完整教學！",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=y3xDtukKrTk",
-   "views": 22,
+   "views": 54,
    "date": "2026-12-24",
    "lang": "zh",
    "game": "GTA 6"
@@ -489,7 +504,7 @@
    "title": "《GTA6》《俠盜獵車手6》隱藏超跑1010獵豹完整取得攻略！5張壁畫拍攝位置、免費車庫、車庫密碼完整教學！",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=okxo1Lv3OFs",
-   "views": 819,
+   "views": 894,
    "date": "2026-12-24",
    "lang": "zh",
    "game": "GTA 6"
@@ -500,7 +515,7 @@
    "title": "《GTA6》《俠盜獵車手6》威斯普奇豪宅與沃克農場4大隱藏據點完整攻略！約賺9萬美元、稀有超跑、2把金色武器、保險箱位置！",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=zd_RGI3NByU",
-   "views": 3900,
+   "views": 4006,
    "date": "2026-12-24",
    "lang": "zh",
    "game": "GTA 6"
@@ -511,7 +526,7 @@
    "title": "EPIC圣诞福利！连续三款大作免费游戏！会不会是GTA5呢#gta小糖 #epic #gta5",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=U1rXwichZns",
-   "views": 263,
+   "views": 294,
    "date": "2026-12-24",
    "lang": "zh",
    "game": "GTA 5"
@@ -530,12 +545,23 @@
  ],
  "videos_new_en": [
   {
+   "id": "I4toJDDP3t0",
+   "video_id": "I4toJDDP3t0",
+   "title": "GTA 6: DLSS 5 Playthrough - Part 3 (4K 60FPS)",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=I4toJDDP3t0",
+   "views": 13,
+   "date": "2026-12-24",
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
    "id": "QPqrb8aHHKk",
    "video_id": "QPqrb8aHHKk",
    "title": "Can You Take Out the Entire Military Base Undetected in GTA 6?",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=QPqrb8aHHKk",
-   "views": 3601,
+   "views": 3782,
    "date": "2026-12-24",
    "lang": "en",
    "game": "GTA 6"
@@ -546,7 +572,7 @@
    "title": "You Need This Rare SUV in GTA 6",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=7TXvEINLHZE",
-   "views": 12617,
+   "views": 13213,
    "date": "2026-12-24",
    "lang": "en",
    "game": "GTA 6"
@@ -557,21 +583,10 @@
    "title": "The Best Mercedes in GTA 6",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=5jbHngCmSGw",
-   "views": 2914,
+   "views": 2953,
    "date": "2026-12-24",
    "lang": "en",
    "game": "GTA 6"
-  },
-  {
-   "id": "fo7xKtfY_sI",
-   "video_id": "fo7xKtfY_sI",
-   "title": "What To BUY & What To AVOID This Week In GTA Online!",
-   "channel": "HarmNone and HarmNoneLIVE",
-   "url": "https://www.youtube.com/watch?v=fo7xKtfY_sI",
-   "views": 814,
-   "date": "2026-12-24",
-   "lang": "en",
-   "game": "GTA Online"
   },
   {
    "id": "gg4jwU901l0",
@@ -579,7 +594,7 @@
    "title": "I modded My Phone That Controls My Friends In GTA 5!",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=gg4jwU901l0",
-   "views": 4671,
+   "views": 4954,
    "date": "2026-12-24",
    "lang": "en",
    "game": "GTA 5"
@@ -590,7 +605,7 @@
    "title": "She says it with such venom!  #gtavi  #gta6",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=N8rMkS2-Ktk",
-   "views": 1805,
+   "views": 1938,
    "date": "2026-12-24",
    "lang": "en",
    "game": "GTA 6"
@@ -601,7 +616,18 @@
    "title": "How to Get 200 Garage Spaces in GTA 6 SAVE FILES",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=ib3ejKoa-og",
-   "views": 15217,
+   "views": 15376,
+   "date": "2026-12-24",
+   "lang": "en",
+   "game": "GTA 6"
+  },
+  {
+   "id": "WTmsg9o5vCA",
+   "video_id": "WTmsg9o5vCA",
+   "title": "15 INSANE Luxury Cars You Can Steal & Save In GTA 6!",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=WTmsg9o5vCA",
+   "views": 16,
    "date": "2026-12-24",
    "lang": "en",
    "game": "GTA 6"
@@ -612,7 +638,7 @@
    "title": "GTA 6 - All 24 Vice City Manatees Card Locations (Collectibles Guide)",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=eG14A3RY0wY",
-   "views": 378,
+   "views": 864,
    "date": "2026-12-24",
    "lang": "en",
    "game": "GTA 6"
@@ -623,18 +649,7 @@
    "title": "GTA 6 - All 24 Los Santos Panic Card Locations (Collectibles Guide)",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=ZF875hxYxDE",
-   "views": 3034,
-   "date": "2026-12-24",
-   "lang": "en",
-   "game": "GTA 6"
-  },
-  {
-   "id": "NZf2oPB5TxQ",
-   "video_id": "NZf2oPB5TxQ",
-   "title": "Check for Trackers Before Stealing Cars in GTA 6!",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=NZf2oPB5TxQ",
-   "views": 0,
+   "views": 3335,
    "date": "2026-12-24",
    "lang": "en",
    "game": "GTA 6"
@@ -642,15 +657,59 @@
  ],
  "videos_new_ja": [
   {
+   "id": "6Hk_PEZ82iI",
+   "video_id": "6Hk_PEZ82iI",
+   "title": "【GTA6】トイレにあるワッフルを...　#shorts #gta6",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=6Hk_PEZ82iI",
+   "views": 31978,
+   "date": "2026-12-24",
+   "lang": "ja",
+   "game": "GTA 6"
+  },
+  {
+   "id": "VZ7YcHratgw",
+   "video_id": "VZ7YcHratgw",
+   "title": "【GTA6】コンテナの下に埋まる人の正体　#shorts",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=VZ7YcHratgw",
+   "views": 12547,
+   "date": "2026-12-24",
+   "lang": "ja",
+   "game": "GTA 6"
+  },
+  {
+   "id": "7nIatLH9aFw",
+   "video_id": "7nIatLH9aFw",
+   "title": "ここに行くと限定コスチュームが手に入ります【GTA6】　#shorts #gta6",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=7nIatLH9aFw",
+   "views": 10739,
+   "date": "2026-12-24",
+   "lang": "ja",
+   "game": "GTA 6"
+  },
+  {
    "id": "CJjWTlbcLEA",
    "video_id": "CJjWTlbcLEA",
    "title": "【GTA6遂に発売‼️】第4章バイスビーチ‼️世界で最も注目の5300万本を突破中のGrandTheftAuto6",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=CJjWTlbcLEA",
-   "views": 834,
+   "views": 1101,
    "date": "2026-12-24",
    "lang": "ja",
    "game": "GTA Online"
+  },
+  {
+   "id": "y8sjjLGbxtw",
+   "video_id": "y8sjjLGbxtw",
+   "title": "【GTA6】1010チーターの入手条件と入手方法 進捗率は関係ありません。4章でも入手可能。",
+   "channel": "",
+   "url": "https://www.youtube.com/watch?v=y8sjjLGbxtw",
+   "views": 6420,
+   "date": "2026-12-24",
+   "lang": "ja",
+   "game": "GTA 6"
   },
   {
    "id": "9Q8sod9sAek",
@@ -658,7 +717,7 @@
    "title": "【GTA6に出てくるGTA5のイースターエッグまとめ！】GTA6小ネタ",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=9Q8sod9sAek",
-   "views": 6644,
+   "views": 11429,
    "date": "2026-12-24",
    "lang": "ja",
    "game": "GTA Online"
@@ -669,18 +728,7 @@
    "title": "大型ショッピングモールを強盗したら、いくら稼げるのか検証　【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=MXsHic0sDwM",
-   "views": 94721,
-   "date": "2026-12-24",
-   "lang": "ja",
-   "game": "GTA 6"
-  },
-  {
-   "id": "y8sjjLGbxtw",
-   "video_id": "y8sjjLGbxtw",
-   "title": "【GTA6】1010チーターの入手条件と入手方法 進捗率は関係ありません。4章でも入手可能。",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=y8sjjLGbxtw",
-   "views": 3926,
+   "views": 106419,
    "date": "2026-12-24",
    "lang": "ja",
    "game": "GTA 6"
@@ -691,110 +739,41 @@
    "title": "街のカップルを素材にして「爆発するクリスマスハウス」を作ってみた【GTA6】",
    "channel": "",
    "url": "https://www.youtube.com/watch?v=z_FK4eoe9XE",
-   "views": 10922,
+   "views": 14403,
    "date": "2026-12-24",
    "lang": "ja",
    "game": "GTA 6"
   },
   {
-   "id": "_h1dF_fkU10",
-   "video_id": "_h1dF_fkU10",
-   "title": "【GTA6実況】こなたが遂にGTA6の世界へ！待望のストーリーが始まる！【第1章1話】",
+   "id": "rIAoRFV-irY",
+   "video_id": "rIAoRFV-irY",
+   "title": "【GTA6】粉を吸いすぎた人の末路　#shorts #gta6",
    "channel": "",
-   "url": "https://www.youtube.com/watch?v=_h1dF_fkU10",
-   "views": 3210,
-   "date": "2026-12-23",
-   "lang": "ja",
-   "game": "GTA Online"
-  },
-  {
-   "id": "pCMvngOvTXM",
-   "video_id": "pCMvngOvTXM",
-   "title": "【GTA6遂に発売‼️】今夜遂にカルテル強盗チャレンジ‼️世界で最も注目の5300万本を突破中のGrandTheftAuto6",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=pCMvngOvTXM",
-   "views": 14115,
-   "date": "2026-12-23",
-   "lang": "ja",
-   "game": "GTA Online"
-  },
-  {
-   "id": "p6HSm3I_NMY",
-   "video_id": "p6HSm3I_NMY",
-   "title": "【防弾仕様】GTA6で隠された3台の防弾タイヤ・防弾ガラス・防爆車両を初心者でも個人車両化する方法",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=p6HSm3I_NMY",
-   "views": 42183,
-   "date": "2026-12-23",
-   "lang": "ja",
-   "game": "GTA Online"
-  },
-  {
-   "id": "UgosT1mhTKE",
-   "video_id": "UgosT1mhTKE",
-   "title": "【GTA6】通常だと見逃す隠しアイテム8選!!『便利すぎてGTA6の常識が変わる!!』【グラセフ:グランドセフトオート6:実況者ジャンヌ】",
-   "channel": "",
-   "url": "https://www.youtube.com/watch?v=UgosT1mhTKE",
-   "views": 49706,
+   "url": "https://www.youtube.com/watch?v=rIAoRFV-irY",
+   "views": 24529,
    "date": "2026-12-23",
    "lang": "ja",
    "game": "GTA 6"
   },
   {
-   "id": "vktps2Pmpa0",
-   "video_id": "vktps2Pmpa0",
-   "title": "【GTA6遂に発売‼️】３章バイスシティー‼️世界で最も注目の5300万本を突破中のGrandTheftAuto6",
+   "id": "cwKryKUlkgo",
+   "video_id": "cwKryKUlkgo",
+   "title": "【GTA6】地図上に存在しない奇妙な島　#shorts #gta6",
    "channel": "",
-   "url": "https://www.youtube.com/watch?v=vktps2Pmpa0",
-   "views": 9380,
-   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=cwKryKUlkgo",
+   "views": 43615,
+   "date": "2026-12-23",
    "lang": "ja",
-   "game": "GTA Online"
+   "game": "GTA 6"
   }
  ],
  "videos_shorts": [
-  {
-   "id": "FOMA9UMu5gA",
-   "video_id": "FOMA9UMu5gA",
-   "title": "GTA San Andreas characters brought back to life. #gta #gtasanandreas #gtaonline",
-   "channel": "Revived8k",
-   "url": "https://www.youtube.com/shorts/FOMA9UMu5gA",
-   "views": null,
-   "date": null,
-   "lang": "en",
-   "game": "GTA Online",
-   "kind": "short"
-  },
   {
    "id": "3wQGFJYjjNs",
    "video_id": "3wQGFJYjjNs",
    "title": "Emotional Scene Of Every Gta 5 Characters❤️‍🩹🥀|#shorts #gta5 #gta #gta6",
    "channel": "RMaxxEdits",
    "url": "https://www.youtube.com/shorts/3wQGFJYjjNs",
-   "views": null,
-   "date": null,
-   "lang": "en",
-   "game": "GTA 6",
-   "kind": "short"
-  },
-  {
-   "id": "S-V5qb7xels",
-   "video_id": "S-V5qb7xels",
-   "title": "Remember these faces? A whole generation grew up with them. #gta #gtasanandreas #gtaonline #gaming",
-   "channel": "Revived8k",
-   "url": "https://www.youtube.com/shorts/S-V5qb7xels",
-   "views": null,
-   "date": null,
-   "lang": "en",
-   "game": "GTA Online",
-   "kind": "short"
-  },
-  {
-   "id": "yDLczSwCFc0",
-   "video_id": "yDLczSwCFc0",
-   "title": "POV:Coolest Ending In GTA 6💝✨🥀 gta #shorts #gta5 #gta6",
-   "channel": "RMaxxEdits",
-   "url": "https://www.youtube.com/shorts/yDLczSwCFc0",
    "views": null,
    "date": null,
    "lang": "en",
@@ -814,11 +793,23 @@
    "kind": "short"
   },
   {
-   "id": "NyoI7X-dWN0",
-   "video_id": "NyoI7X-dWN0",
-   "title": "era pra gente ter percebido antes...🎮. #gta #gta6 #gtaonline",
-   "channel": "Fuzi",
-   "url": "https://www.youtube.com/shorts/NyoI7X-dWN0",
+   "id": "FOMA9UMu5gA",
+   "video_id": "FOMA9UMu5gA",
+   "title": "GTA San Andreas characters brought back to life. #gta #gtasanandreas #gtaonline",
+   "channel": "Revived8k",
+   "url": "https://www.youtube.com/shorts/FOMA9UMu5gA",
+   "views": null,
+   "date": null,
+   "lang": "en",
+   "game": "GTA Online",
+   "kind": "short"
+  },
+  {
+   "id": "yDLczSwCFc0",
+   "video_id": "yDLczSwCFc0",
+   "title": "POV:Coolest Ending In GTA 6💝✨🥀 gta #shorts #gta5 #gta6",
+   "channel": "RMaxxEdits",
+   "url": "https://www.youtube.com/shorts/yDLczSwCFc0",
    "views": null,
    "date": null,
    "lang": "en",
@@ -826,11 +817,23 @@
    "kind": "short"
   },
   {
-   "id": "qLxmqwemo0g",
-   "video_id": "qLxmqwemo0g",
-   "title": "PLAYER HIT BY A TRAIN LOGIC: GTA 6 vs. GTA 5! #gta #gta6 #gta5 #gaming #gtavi #gtav #shorts",
+   "id": "4qiMJ-b4h84",
+   "video_id": "4qiMJ-b4h84",
+   "title": "EVERYONE HATES MICHAEL… THE SADDEST ENDING! #gta5 #shorts #gtaonline",
+   "channel": "Mcafee GAMING",
+   "url": "https://www.youtube.com/shorts/4qiMJ-b4h84",
+   "views": null,
+   "date": null,
+   "lang": "en",
+   "game": "GTA Online",
+   "kind": "short"
+  },
+  {
+   "id": "0mMpqHXZFS0",
+   "video_id": "0mMpqHXZFS0",
+   "title": "FALLING ON A OPEN CAR DOOR IN GTA GAMES! #gta #gta5 #gtasanandreas #gtav #gta6 #gaming #shorts",
    "channel": "Quill x Gaming",
-   "url": "https://www.youtube.com/shorts/qLxmqwemo0g",
+   "url": "https://www.youtube.com/shorts/0mMpqHXZFS0",
    "views": null,
    "date": null,
    "lang": "en",
@@ -838,29 +841,41 @@
    "kind": "short"
   },
   {
-   "id": "hJ2JJF_HStE",
-   "video_id": "hJ2JJF_HStE",
-   "title": "Trevor Phillips in Real Life is Pure Chaos! 😂💀 #shorts #gta5 #gta",
-   "channel": "MrRubex",
-   "url": "https://www.youtube.com/shorts/hJ2JJF_HStE",
+   "id": "S-V5qb7xels",
+   "video_id": "S-V5qb7xels",
+   "title": "Remember these faces? A whole generation grew up with them. #gta #gtasanandreas #gtaonline #gaming",
+   "channel": "Revived8k",
+   "url": "https://www.youtube.com/shorts/S-V5qb7xels",
    "views": null,
    "date": null,
    "lang": "en",
-   "game": "GTA 5",
+   "game": "GTA Online",
+   "kind": "short"
+  },
+  {
+   "id": "sCwpHolVEJY",
+   "video_id": "sCwpHolVEJY",
+   "title": "GTA San Andreas, but celebrities entered the streets of Los Santos. #gta  #gtasanandreas #gtaonline",
+   "channel": "Revived8k",
+   "url": "https://www.youtube.com/shorts/sCwpHolVEJY",
+   "views": null,
+   "date": null,
+   "lang": "en",
+   "game": "GTA Online",
    "kind": "short"
   }
  ],
  "forum_bahamut": [
   {
-   "id": "351c1add89c1b48342882776c05f6d3a",
+   "id": "35f7cd8296c01f9d1ca7e9a641e55a8b",
    "rank": 1,
-   "title": "【閒聊】當你把無敵+無報警系統+子彈無限作弊碼，同時啟動，將會實現真正的自由都市。",
-   "author": "ttmmm",
-   "time": "2026-12-24 12:26",
+   "title": "【問題】有人遇過收集探索「缺1，卻找不到」嗎？",
+   "author": "momo13230480",
+   "time": "2026-12-24 20:39",
    "replies": "0",
    "source": "Bahamut",
    "game": "GTA Online",
-   "url": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118821",
+   "url": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118824",
    "blurb": "外連巴哈討論串。不轉載全文。"
   },
   {
@@ -868,20 +883,68 @@
    "rank": 2,
    "title": "【心得】GTA 6【《準確、操控、射程》】 三大核心及槍枝類別推薦  !!",
    "author": "hksnvb",
-   "time": "2026-12-24 12:22",
-   "replies": "0",
+   "time": "2026-12-24 19:39",
+   "replies": "4",
    "source": "Bahamut",
    "game": "GTA 6",
    "url": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118820",
    "blurb": "外連巴哈討論串。不轉載全文。"
   },
   {
-   "id": "4f595df3da7ed758698405e59234a12f",
+   "id": "749800047625a6b614cfe1f54f98d6a9",
    "rank": 3,
+   "title": "【問題】認真問，最近是有什麼更新嗎？",
+   "author": "momo13230480",
+   "time": "2026-12-24 18:39",
+   "replies": "7",
+   "source": "Bahamut",
+   "game": "GTA Online",
+   "url": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118822",
+   "blurb": "外連巴哈討論串。不轉載全文。"
+  },
+  {
+   "id": "dc6e9a0b475c7db8514e4e9d93224752",
+   "rank": 4,
+   "title": "【問題】深水 FR36這台的位置。",
+   "author": "q2222240",
+   "time": "2026-12-24 18:39",
+   "replies": "2",
+   "source": "Bahamut",
+   "game": "GTA Online",
+   "url": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118823",
+   "blurb": "外連巴哈討論串。不轉載全文。"
+  },
+  {
+   "id": "b2bb82234be839df300f670e5eeb477b",
+   "rank": 5,
+   "title": "【閒聊】分享你們的 傑森跟露西亞。",
+   "author": "lawlietduo",
+   "time": "2026-12-24 13:39",
+   "replies": "65",
+   "source": "Bahamut",
+   "game": "GTA Online",
+   "url": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118295",
+   "blurb": "外連巴哈討論串。不轉載全文。"
+  },
+  {
+   "id": "351c1add89c1b48342882776c05f6d3a",
+   "rank": 6,
+   "title": "【閒聊】當你把無敵+無報警系統+子彈無限作弊碼，同時啟動，將會實現真正的自由都市。",
+   "author": "ttmmm",
+   "time": "2026-12-24 12:39",
+   "replies": "1",
+   "source": "Bahamut",
+   "game": "GTA Online",
+   "url": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118821",
+   "blurb": "外連巴哈討論串。不轉載全文。"
+  },
+  {
+   "id": "4f595df3da7ed758698405e59234a12f",
+   "rank": 7,
    "title": "【心得】【分享】GTA6 搶劫、據點 、逃避警星機制、車輛選擇及改裝心得!!",
    "author": "hksnvb",
-   "time": "2026-12-24 08:48",
-   "replies": "80",
+   "time": "2026-12-24 08:39",
+   "replies": "86",
    "source": "Bahamut",
    "game": "GTA 6",
    "url": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118752",
@@ -889,10 +952,10 @@
   },
   {
    "id": "14814556b8103dcda26f4920b4f898f9",
-   "rank": 4,
+   "rank": 8,
    "title": "【問題】關於第五章住宿的注意事項",
    "author": "momo13230480",
-   "time": "2026-12-24 07:48",
+   "time": "2026-12-24 07:39",
    "replies": "5",
    "source": "Bahamut",
    "game": "GTA Online",
@@ -900,20 +963,8 @@
    "blurb": "外連巴哈討論串。不轉載全文。"
   },
   {
-   "id": "69d0daaa608d982869947313a621116e",
-   "rank": 5,
-   "title": "【閒聊】作弊碼，裡最好玩的祕技，爆炸散彈槍。",
-   "author": "ttmmm",
-   "time": "2026-12-23 23:11",
-   "replies": "0",
-   "source": "Bahamut",
-   "game": "GTA Online",
-   "url": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118818",
-   "blurb": "外連巴哈討論串。不轉載全文。"
-  },
-  {
    "id": "5da1324167432d0d614852ae3ca1b0d5",
-   "rank": 6,
+   "rank": 9,
    "title": "【問題】有沒有哪台車，明明數值不怎樣，但你還是一直開？",
    "author": "krisnightc",
    "time": "2026-12-23 21:32",
@@ -925,7 +976,7 @@
   },
   {
    "id": "44813f1111b9951949b7b7aea3973258",
-   "rank": 7,
+   "rank": 10,
    "title": "【問題】有人用過save garage了嗎？",
    "author": "x911egalCop",
    "time": "2026-12-23 21:05",
@@ -933,42 +984,6 @@
    "source": "Bahamut",
    "game": "GTA Online",
    "url": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118723",
-   "blurb": "外連巴哈討論串。不轉載全文。"
-  },
-  {
-   "id": "b2bb82234be839df300f670e5eeb477b",
-   "rank": 8,
-   "title": "【閒聊】分享你們的 傑森跟露西亞。",
-   "author": "lawlietduo",
-   "time": "2026-12-23 17:39",
-   "replies": "64",
-   "source": "Bahamut",
-   "game": "GTA Online",
-   "url": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118295",
-   "blurb": "外連巴哈討論串。不轉載全文。"
-  },
-  {
-   "id": "fb6c2fb221c827b7d22dab38c346326e",
-   "rank": 9,
-   "title": "【攻略】原來黏彈還可以這樣用……",
-   "author": "flame0115",
-   "time": "2026-12-23 17:17",
-   "replies": "4",
-   "source": "Bahamut",
-   "game": "GTA Online",
-   "url": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118817",
-   "blurb": "外連巴哈討論串。不轉載全文。"
-  },
-  {
-   "id": "c37d0009b0498f802bdb62ae7000429a",
-   "rank": 10,
-   "title": "【閒聊】終於全破了。",
-   "author": "ttmmm",
-   "time": "2026-12-23 14:49",
-   "replies": "5",
-   "source": "Bahamut",
-   "game": "GTA Online",
-   "url": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118816",
    "blurb": "外連巴哈討論串。不轉載全文。"
   }
  ],
@@ -978,7 +993,7 @@
    "rank": 1,
    "title": "Weekly Bonuses and Discounts : r/gtaonline - Reddit",
    "author": "r/gtaonline",
-   "time": "2026-12-23",
+   "time": "2026-12-24",
    "replies": null,
    "source": "Reddit",
    "game": "GTA Online",
@@ -990,7 +1005,7 @@
    "rank": 2,
    "title": "Weekly Bonuses and Discounts : r/gtaonline - Reddit",
    "author": "r/gtaonline",
-   "time": "2026-12-23",
+   "time": "2026-12-24",
    "replies": null,
    "source": "Reddit",
    "game": "GTA Online",
@@ -1002,7 +1017,7 @@
    "rank": 3,
    "title": "Weekly Bonuses, FAQ, and Important GTA News - Reddit",
    "author": "r/gtaonline",
-   "time": "2026-12-23",
+   "time": "2026-12-24",
    "replies": null,
    "source": "Reddit",
    "game": "GTA Online",
@@ -1014,7 +1029,7 @@
    "rank": 4,
    "title": "Weekly Bonuses and Discounts - 6/9 to 6/16 : r/gtaonline - Reddit",
    "author": "r/gtaonline",
-   "time": "2026-12-23",
+   "time": "2026-12-24",
    "replies": null,
    "source": "Reddit",
    "game": "GTA Online",
@@ -1026,7 +1041,7 @@
    "rank": 5,
    "title": "Weekly Bonuses and Discounts - 9/15 to 9/22 - Reddit",
    "author": "r/gtaonline",
-   "time": "2026-12-23",
+   "time": "2026-12-24",
    "replies": null,
    "source": "Reddit",
    "game": "GTA Online",
@@ -1038,7 +1053,7 @@
    "rank": 6,
    "title": "Weekly Discounts and Bonuses - August 31st to ... - Reddit",
    "author": "r/gtaonline",
-   "time": "2026-12-23",
+   "time": "2026-12-24",
    "replies": null,
    "source": "Reddit",
    "game": "GTA Online",
@@ -1050,7 +1065,7 @@
    "rank": 7,
    "title": "Weekly Bonuses and Discounts - 1/6 to 1/12 : r/gtaonline - Reddit",
    "author": "r/gtaonline",
-   "time": "2026-12-23",
+   "time": "2026-12-24",
    "replies": null,
    "source": "Reddit",
    "game": "GTA Online",
@@ -2143,21 +2158,21 @@
   }
  ],
  "meta": {
-  "sessionscan_slot": "2026-12-24 22:03",
-  "jobs_gtabase": "2026-12-24 12:42",
+  "sessionscan_slot": "2026-12-24 22:39",
+  "jobs_gtabase": "2026-12-24 22:36",
   "jobs_ign": "2026-12-08 04:28",
-  "jobs_wiki": "2026-12-24 12:42",
-  "videos_hot_zh": "2026-12-24 22:01",
-  "videos_new_zh": "2026-12-24 22:01",
-  "videos_hot_en": "2026-12-24 22:02",
-  "videos_new_en": "2026-12-24 22:02",
-  "videos_hot_ja": "2026-12-24 22:03",
-  "videos_new_ja": "2026-12-24 22:03",
-  "forum_reddit": "2026-12-23 22:40",
-  "tweets_en": "2026-12-24 22:03",
-  "tweets": "2026-12-24 22:03",
-  "_last_run": "2026-12-24 22:03",
-  "generated_at": "2026-12-24T14:03:52Z",
+  "jobs_wiki": "2026-12-24 22:36",
+  "videos_hot_zh": "2026-12-24 22:38",
+  "videos_new_zh": "2026-12-24 22:38",
+  "videos_hot_en": "2026-12-24 22:39",
+  "videos_new_en": "2026-12-24 22:39",
+  "videos_hot_ja": "2026-12-24 22:39",
+  "videos_new_ja": "2026-12-24 22:39",
+  "forum_reddit": "2026-12-24 22:39",
+  "tweets_en": "2026-12-24 22:40",
+  "tweets": "2026-12-24 22:40",
+  "_last_run": "2026-12-24 22:40",
+  "generated_at": "2026-12-24T14:40:17Z",
   "sample": false,
   "scraper_status": "ok",
   "label_zh": "資料快照",
@@ -2173,13 +2188,13 @@
    "GTA 4",
    "RDO"
   ],
-  "jobs": "2026-12-24 12:42",
-  "hot": "2026-12-24 22:03",
-  "new": "2026-12-24 22:03",
-  "forum": "2026-12-24 12:48",
-  "forum_bahamut": "2026-12-24 12:48",
-  "videos_shorts": "2026-12-24 22:03",
-  "tweets_zh": "2026-12-24 22:03"
+  "jobs": "2026-12-24 22:36",
+  "hot": "2026-12-24 22:39",
+  "new": "2026-12-24 22:39",
+  "forum": "2026-12-24 22:39",
+  "forum_bahamut": "2026-12-24 22:39",
+  "videos_shorts": "2026-12-24 22:39",
+  "tweets_zh": "2026-12-24 22:40"
  },
  "sessionscan_slot": {
   "status": "online",
@@ -2860,8 +2875,8 @@
   },
   "videos_hot_en": {
    "YJ6MBae2ODE": 1,
-   "iaE0EJRQRnw": 2,
-   "Q28R-2Kac8o": 3,
+   "8HbTVEnDTAU": 2,
+   "iaE0EJRQRnw": 3,
    "A-otAd_R6RM": 4,
    "-rd-8HRwuCU": 5,
    "BUZC2O6Oyiw": 6,
@@ -2883,14 +2898,14 @@
    "yHJdZTV-93w": 10
   },
   "videos_shorts": {
-   "3wQGFJYjjNs": 1,
-   "2yJFf_8s7tI": 2,
-   "FOMA9UMu5gA": 3,
+   "FOMA9UMu5gA": 1,
+   "3wQGFJYjjNs": 2,
+   "S-V5qb7xels": 3,
    "yDLczSwCFc0": 4,
-   "qLxmqwemo0g": 5,
-   "il4N4qmSY-g": 6,
-   "4qiMJ-b4h84": 7,
-   "S-V5qb7xels": 8
+   "2yJFf_8s7tI": 5,
+   "NyoI7X-dWN0": 6,
+   "qLxmqwemo0g": 7,
+   "hJ2JJF_HStE": 8
   }
  }
 }
