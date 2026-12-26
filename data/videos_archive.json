@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:04:17Z",
+ "updated": "2026-12-26T13:59:39Z",
  "videos": [
   {
    "video_id": "-0UHcGyvzuY",
@@ -490,7 +490,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 50080,
+   "views": 50776,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-26"
@@ -1018,11 +1018,13 @@
   {
    "video_id": "-q8NRM8YFMg",
    "title": "自分がゲームの世界にいることに気づいた住民【GTA6】",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=-q8NRM8YFMg",
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-19",
-   "views": 465505,
+   "views": 466776,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -1060,7 +1062,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 1489291,
+   "views": 1489319,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-26"
@@ -1127,7 +1129,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-25",
-   "views": 37,
+   "views": 3852,
    "kind": "",
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-26"
@@ -2780,7 +2782,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 748409,
+   "views": 752172,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-26"
@@ -3113,11 +3115,13 @@
   {
    "video_id": "1Z-I9Lr7TfE",
    "title": "【阿杰】《GTA 6》真的有聖誕節隱藏彩蛋！開「聖誕限定塗裝迪布達」朝聖聖誕屋｜俠盜獵車手6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=1Z-I9Lr7TfE",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 1015,
+   "views": 2770,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -5304,7 +5308,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 19822,
+   "views": 24933,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
@@ -6435,7 +6439,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 80056,
+   "views": 80266,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-26"
@@ -6764,6 +6768,17 @@
    "kind": "",
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13"
+  },
+  {
+   "video_id": "4EFUGT87B0I",
+   "title": "GTA6で地球空洞説を信じた男の末路",
+   "url": "https://www.youtube.com/watch?v=4EFUGT87B0I",
+   "lang": "ja",
+   "game": "GTA Online",
+   "date": "2026-12-23",
+   "views": 32530,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
   },
   {
    "video_id": "4ENliLzwgZw",
@@ -8595,7 +8610,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 10581,
+   "views": 17361,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
@@ -9416,7 +9431,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 692912,
+   "views": 693555,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-26"
@@ -12700,7 +12715,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-13",
-   "views": 988118,
+   "views": 988448,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-26"
@@ -12973,7 +12988,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 58420,
+   "views": 95059,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
@@ -14036,11 +14051,13 @@
   {
    "video_id": "9mGlzE5fRp0",
    "title": "How to Get the Free Ubermacht SC1 in GTA Online / Prize Ride Start by December 27",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=9mGlzE5fRp0",
    "lang": "en",
    "game": "GTA Online",
    "date": "2026-12-26",
    "views": 0,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -14340,7 +14357,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 1542356,
+   "views": 1542638,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-26"
@@ -16584,7 +16601,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-18",
-   "views": 1373124,
+   "views": 1375398,
    "kind": "",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-26"
@@ -19998,7 +20015,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 61224,
+   "views": 62965,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-26"
@@ -21711,11 +21728,13 @@
   {
    "video_id": "FcyilIuCCKQ",
    "title": "GTA6如何拿這套軍人服？",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=FcyilIuCCKQ",
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-26",
-   "views": 456,
+   "views": 1183,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -21961,7 +21980,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 510838,
+   "views": 511511,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-26"
@@ -22567,11 +22586,13 @@
   {
    "video_id": "GLeHWOBODBo",
    "title": "Your Garage Won't Save Every Car in GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=GLeHWOBODBo",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-26",
    "views": 0,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -24793,7 +24814,8 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 196,
+   "views": 933,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -29311,10 +29333,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 183544,
+   "views": 200676,
    "kind": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "video_id": "LlYp7viHUkA",
@@ -30182,7 +30204,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-23",
-   "views": 1030271,
+   "views": 1033760,
    "kind": "",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-26"
@@ -30195,7 +30217,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 330637,
+   "views": 333699,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-26"
@@ -33269,6 +33291,17 @@
    "last_seen": "2026-12-01"
   },
   {
+   "video_id": "PM_cVz6yCuQ",
+   "title": "Winning Supercars Full Loop Course at Midnight While Barely Being Able to See | GTA VI",
+   "url": "https://www.youtube.com/watch?v=PM_cVz6yCuQ",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-26",
+   "views": 17,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "video_id": "PMe2G4qnsJU",
    "title": "The GTA 6 Map vs. GTA 5",
    "channel": "",
@@ -33980,7 +34013,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-14",
-   "views": 1661363,
+   "views": 1674508,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-26"
@@ -34805,6 +34838,17 @@
    "last_seen": "2026-11-15"
   },
   {
+   "video_id": "Q_daDGiOHUY",
+   "title": "18 Minutes of Useless Information About GTA 6",
+   "url": "https://www.youtube.com/watch?v=Q_daDGiOHUY",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-26",
+   "views": 17891,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "video_id": "QaDl7zP_TRU",
    "title": "【阿金】GTA6如何拿到保羅沃克的車！《GTA6》",
    "channel": "",
@@ -35033,7 +35077,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-25",
-   "views": 43064,
+   "views": 43300,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-26"
@@ -35490,7 +35534,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 14801,
+   "views": 23178,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
@@ -37297,7 +37341,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 73718,
+   "views": 73985,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-26"
@@ -39751,7 +39795,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 115861,
+   "views": 115907,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-26"
@@ -39803,10 +39847,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-23",
-   "views": 62995,
+   "views": 68267,
    "kind": "",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "video_id": "Uk2meGRAnPY",
@@ -40093,6 +40137,18 @@
    "kind": "",
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-20"
+  },
+  {
+   "video_id": "UzhCovHVXII",
+   "title": "《GTA6》《俠盜獵車手6》黑蛾幫豪宅與帕爾默魚倉庫2大據點完美潛行攻略！約賺6萬美元、黃金AK、金色載具、保險箱密碼！",
+   "channel": "游戏攻略解说",
+   "url": "https://www.youtube.com/watch?v=UzhCovHVXII",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-26",
+   "views": 70,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
   },
   {
    "video_id": "V-__csGCHnI",
@@ -41624,11 +41680,13 @@
   {
    "video_id": "WAc3ZGThRS4",
    "title": "How to Win the Podium Vehicle in GTA Online / Nagasaki Shinobi Free",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=WAc3ZGThRS4",
    "lang": "en",
    "game": "GTA Online",
    "date": "2026-12-26",
    "views": 0,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -43013,7 +43071,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 12069,
+   "views": 14948,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
@@ -43104,7 +43162,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-23",
-   "views": 58268,
+   "views": 59634,
    "kind": "",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-26"
@@ -43899,7 +43957,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 73234837,
+   "views": 73309205,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-26"
@@ -44785,7 +44843,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 554,
+   "views": 643,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
@@ -44982,7 +45040,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 185821,
+   "views": 186165,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-26"
@@ -45086,7 +45144,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-24",
-   "views": 50234,
+   "views": 50284,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-26"
@@ -45302,11 +45360,13 @@
   {
    "video_id": "ZTZWmneTGgE",
    "title": "【射撃場で弾無限チートを解放して爆リマスツリーを作る】GTA6実況",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=ZTZWmneTGgE",
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-26",
    "views": 3609,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -45578,7 +45638,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 91162,
+   "views": 91741,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
@@ -45595,6 +45655,17 @@
    "kind": "",
    "first_seen": "2026-11-02",
    "last_seen": "2026-11-02"
+  },
+  {
+   "video_id": "Zh7E94FOu0w",
+   "title": "GTA 5's Cars Are BROKEN! - Let Me Ruin Them For You (Facts and Glitches)",
+   "url": "https://www.youtube.com/watch?v=Zh7E94FOu0w",
+   "lang": "en",
+   "game": "GTA 5",
+   "date": "2026-12-26",
+   "views": 5901,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
   },
   {
    "video_id": "ZiM_WgaCtpI",
@@ -46828,7 +46899,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-23",
-   "views": 4016,
+   "views": 4053,
    "kind": "",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-26"
@@ -47010,7 +47081,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 52113,
+   "views": 88241,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
@@ -49085,6 +49156,17 @@
    "kind": "",
    "first_seen": "2026-11-07",
    "last_seen": "2026-11-07"
+  },
+  {
+   "video_id": "bQgKHPXZoNs",
+   "title": "How To Skip Cop Chases When Stealing Cars #gta6 #gtavi #gtaonline",
+   "url": "https://www.youtube.com/watch?v=bQgKHPXZoNs",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-25",
+   "views": 1119679,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
   },
   {
    "video_id": "bQsl5-IbIg0",
@@ -52608,7 +52690,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 532006,
+   "views": 532634,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-26"
@@ -56629,7 +56711,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 6047,
+   "views": 18791,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
@@ -58295,7 +58377,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 1834205,
+   "views": 1836929,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-26"
@@ -58899,6 +58981,17 @@
    "last_seen": "2026-11-12"
   },
   {
+   "video_id": "j5AE2hydQ5w",
+   "title": "🔴【阿杰直播】先GTA6，晚點挑戰歐卡，梅山口→埡口",
+   "url": "https://www.youtube.com/watch?v=j5AE2hydQ5w",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-26",
+   "views": 926,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "video_id": "j64h1ID-tHA",
    "title": "《GTA6》遭遇 UFO！神秘幽浮事件 #gta6 #gtavi",
    "channel": "",
@@ -58945,7 +59038,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 62578,
+   "views": 62932,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-26"
@@ -59831,7 +59924,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-07",
-   "views": 546189,
+   "views": 546618,
    "kind": "",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-26"
@@ -61313,7 +61406,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 140,
+   "views": 157,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
@@ -64203,7 +64296,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 937620,
+   "views": 939228,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-26"
@@ -65019,11 +65112,13 @@
   {
    "video_id": "oEqoSxbdG8Y",
    "title": "【GTA6遂に発売‼️】強盗チャレンジ＆街探検‼️世界で最も注目の5300万本を突破中のGrandTheftAuto6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=oEqoSxbdG8Y",
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-26",
    "views": 0,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -65286,6 +65381,17 @@
    "kind": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-11-26"
+  },
+  {
+   "video_id": "oTKi7bbXaVk",
+   "title": "The Hardest Boss Fight In GTA 6 #gta6 #gtavi #gtaonline",
+   "url": "https://www.youtube.com/watch?v=oTKi7bbXaVk",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-26",
+   "views": 9224,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
   },
   {
    "video_id": "oU5gRdLiLVA",
@@ -66100,11 +66206,13 @@
   {
    "video_id": "p5gSMaY94NY",
    "title": "【GTA6】謎の大量死が起きた島に残された男",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=p5gSMaY94NY",
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-15",
-   "views": 821594,
+   "views": 822599,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -66519,7 +66627,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 1244319,
+   "views": 1244588,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-26"
@@ -66690,7 +66798,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-14",
-   "views": 592375,
+   "views": 593041,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-26"
@@ -69125,7 +69233,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 711168,
+   "views": 711597,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-26"
@@ -70753,6 +70861,7 @@
    "game": "GTA 5",
    "date": "2026-12-26",
    "views": 2,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -74264,6 +74373,17 @@
    "last_seen": "2026-11-22"
   },
   {
+   "video_id": "vut_3RUTR38",
+   "title": "尊榮滑機兄弟日常送車 - 無劇透精華【GTA6】",
+   "url": "https://www.youtube.com/watch?v=vut_3RUTR38",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-26",
+   "views": 12,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "video_id": "vuuUAggasyg",
    "title": "【GTA6】一輛車最高賣三萬！蘭迪願望清單的車怎麼無損送？加上買情報、拖拽提款機，三個賺大錢的辦法",
    "channel": "",
@@ -75441,7 +75561,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-02",
-   "views": 238885,
+   "views": 239201,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-26"
@@ -77081,7 +77201,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 39393,
+   "views": 39934,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-26"
@@ -78968,10 +79088,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 199276,
+   "views": 242562,
    "kind": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "video_id": "z_FK4eoe9XE",
@@ -78981,7 +79101,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 69109,
+   "views": 71248,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-26"
