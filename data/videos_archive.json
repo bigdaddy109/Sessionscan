@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:05:16Z",
+ "updated": "2026-12-26T04:07:13Z",
  "videos": [
   {
    "video_id": "-0UHcGyvzuY",
@@ -5264,11 +5264,13 @@
   {
    "video_id": "360s3H3oxSo",
    "title": "How Does Fuel Actually Work in GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=360s3H3oxSo",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-26",
    "views": 854,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -40086,6 +40088,7 @@
    "game": "GTA 6",
    "date": "2026-12-26",
    "views": 3330,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -44569,11 +44572,13 @@
   {
    "video_id": "YzmCyBESdo4",
    "title": "《GTA6》《俠盜獵車手6》稀有動物完整狩獵攻略！白化短吻鱷、黑山獅、海灣香龜，精確出現位置與武器選擇！",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=YzmCyBESdo4",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-26",
    "views": 27,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -61019,11 +61024,13 @@
   {
    "video_id": "l2OeSXt1lmg",
    "title": "GTA 6 第三章這 3 樣漏了就沒有（免費跑車密碼 92665）",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=l2OeSXt1lmg",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-26",
    "views": 3,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -62170,6 +62177,19 @@
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21"
+  },
+  {
+   "video_id": "m3it8ekqSTc",
+   "title": "Christmas House in Key Lento, With a Festive Poodle | GTA 6",
+   "channel": "SessionScan",
+   "url": "https://www.youtube.com/shorts/m3it8ekqSTc",
+   "lang": "en",
+   "game": "GTA 6",
+   "kind": "short",
+   "owned": true,
+   "channel_url": "https://www.youtube.com/@sessionscan",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
   },
   {
    "video_id": "m4EsdTown5I",
@@ -67880,11 +67900,13 @@
   {
    "video_id": "qticNdxBOUQ",
    "title": "The $1,000,000 Undetected Solo Bank Heist in GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=qticNdxBOUQ",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-07",
    "views": 1324754,
+   "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
@@ -73708,10 +73730,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 1595,
+   "views": 3195,
    "kind": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-26"
   },
   {
    "video_id": "vobK5A7iKwI",
