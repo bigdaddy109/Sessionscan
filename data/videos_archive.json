@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:05:17Z",
+ "updated": "2026-12-28T16:03:56Z",
  "videos": [
   {
    "video_id": "-0UHcGyvzuY",
@@ -997,7 +997,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 3504,
+   "views": 4179,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
@@ -1049,7 +1049,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-19",
-   "views": 472970,
+   "views": 473211,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
@@ -2873,7 +2873,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 822861,
+   "views": 825136,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-28"
@@ -6595,7 +6595,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 81417,
+   "views": 81499,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-28"
@@ -7128,7 +7128,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-27",
-   "views": 9010,
+   "views": 9240,
    "kind": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-28"
@@ -9706,7 +9706,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 708106,
+   "views": 709027,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-28"
@@ -11504,7 +11504,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-27",
-   "views": 654,
+   "views": 670,
    "kind": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-28"
@@ -11893,6 +11893,8 @@
    "url": "https://www.youtube.com/shorts/7r2XRmdmmbU",
    "lang": "en",
    "game": "GTA 6",
+   "date": "",
+   "views": null,
    "kind": "short",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
@@ -12139,7 +12141,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-25",
-   "views": 23911,
+   "views": 24297,
    "kind": "",
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-28"
@@ -12662,6 +12664,7 @@
    "game": "GTA 6",
    "date": "2026-12-20",
    "views": 898107,
+   "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
   },
@@ -13091,7 +13094,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 76773,
+   "views": 77463,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
@@ -13234,7 +13237,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 25952,
+   "views": 27616,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
@@ -13377,7 +13380,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 251657,
+   "views": 253394,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
@@ -14772,7 +14775,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-28",
-   "views": 1550675,
+   "views": 1551024,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-28"
@@ -16691,10 +16694,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 4796774,
+   "views": 5430293,
    "kind": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-28"
   },
   {
    "video_id": "BHCxuqZjZJA",
@@ -17094,7 +17097,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-18",
-   "views": 1444523,
+   "views": 1447458,
    "kind": "",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-28"
@@ -17590,7 +17593,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 75796,
+   "views": 75927,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
@@ -19113,7 +19116,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 633,
+   "views": 759,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
@@ -20599,7 +20602,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 79531,
+   "views": 80012,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-28"
@@ -21439,11 +21442,13 @@
   {
    "video_id": "EtT-ov_rHt8",
    "title": "When Can You Actually Keep Cars in GTA 6?",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=EtT-ov_rHt8",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 729,
+   "views": 997,
+   "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
   },
@@ -22588,7 +22593,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 525456,
+   "views": 526360,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-28"
@@ -22978,10 +22983,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 3949385,
+   "views": 4596473,
    "kind": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-28"
   },
   {
    "video_id": "GCEBGQyv78I",
@@ -23348,6 +23353,17 @@
    "last_seen": "2026-12-13"
   },
   {
+   "video_id": "GPmvzNGWgIg",
+   "title": "How To Get Guns From Cop Cars In GTA 6 #gta6 #gtavi #gtaonline",
+   "url": "https://www.youtube.com/watch?v=GPmvzNGWgIg",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-28",
+   "views": 1268,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
    "video_id": "GPvpCytgwWc",
    "title": "GTA6 次回作は8年かからない！Rockstarが明かした「横への拡張」と追加コンテンツ計画",
    "channel": "",
@@ -23675,11 +23691,13 @@
   {
    "video_id": "GhCAQzoBnWo",
    "title": "《GTA6》《俠盜獵車手6》卡普里黑警隱藏任務完整攻略！特殊霰彈槍取得、全員救援、專注值與犯罪側寫提升！",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=GhCAQzoBnWo",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 13,
+   "views": 80,
+   "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
   },
@@ -25485,7 +25503,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 9499,
+   "views": 9654,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
@@ -28154,7 +28172,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 249043,
+   "views": 249347,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
@@ -28716,7 +28734,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "video_id": "KdHR5xNMQkk",
@@ -28791,7 +28809,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-27",
-   "views": 31808,
+   "views": 34195,
    "kind": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-28"
@@ -31083,7 +31101,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-23",
-   "views": 1125631,
+   "views": 1128021,
    "kind": "",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-28"
@@ -31096,7 +31114,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 403037,
+   "views": 407214,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-28"
@@ -34881,7 +34899,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 6742,
+   "views": 8165,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
@@ -36761,6 +36779,17 @@
    "last_seen": "2026-11-22"
   },
   {
+   "video_id": "RDNlpp4Rpz0",
+   "title": "【PS5 Pro 4K】GTA VI主線故事#41 - 失落環節 [直播節錄]",
+   "url": "https://www.youtube.com/watch?v=RDNlpp4Rpz0",
+   "lang": "zh",
+   "game": "GTA Online",
+   "date": "2026-12-28",
+   "views": 5,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
    "video_id": "RDUopLU9lZc",
    "title": "GTA VI | Radio Preview  - \"Cocoteo FM\" | Official Latin Music Station",
    "channel": "",
@@ -38198,7 +38227,7 @@
    "lang": "zh",
    "game": "GTA 5",
    "date": "2026-12-28",
-   "views": 15604,
+   "views": 21552,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
@@ -40347,7 +40376,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 247723,
+   "views": 247785,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-28"
@@ -41055,7 +41084,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 116823,
+   "views": 116878,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-28"
@@ -44782,6 +44811,17 @@
    "last_seen": "2026-11-25"
   },
   {
+   "video_id": "XtJkxImzOGM",
+   "title": "How Easy Is It to Break GTA VI? - Episode 7",
+   "url": "https://www.youtube.com/watch?v=XtJkxImzOGM",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-28",
+   "views": 16879,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
    "video_id": "Xu-vkD44p5A",
    "title": "I Tried Being a REAL Truck Driver in GTA 6!",
    "channel": "",
@@ -46405,7 +46445,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 194155,
+   "views": 194546,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-28"
@@ -46912,7 +46952,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-27",
-   "views": 29927,
+   "views": 30373,
    "kind": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-28"
@@ -49189,10 +49229,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-11-30",
-   "views": 5114783,
+   "views": 5412171,
    "kind": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-28"
   },
   {
    "video_id": "aSIZFkUXRXw",
@@ -49706,11 +49746,13 @@
   {
    "video_id": "avRv5wCUjck",
    "title": "Some Say Jason Has No Personality in ... GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=avRv5wCUjck",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-28",
    "views": 12,
+   "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
   },
@@ -50842,7 +50884,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 14897,
+   "views": 18418,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
@@ -53345,7 +53387,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-28"
   },
   {
    "video_id": "dLK6Jg06vrA",
@@ -53719,7 +53761,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-28",
-   "views": 1177,
+   "views": 1722,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
@@ -54109,7 +54151,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 145270,
+   "views": 145608,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
@@ -54382,7 +54424,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 542553,
+   "views": 543165,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-28"
@@ -58468,7 +58510,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 477123,
+   "views": 477882,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-28"
@@ -60121,7 +60163,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 1935095,
+   "views": 1937615,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-28"
@@ -61018,7 +61060,7 @@
    "lang": "zh",
    "game": "GTA 5",
    "date": "2026-12-28",
-   "views": 13743,
+   "views": 17970,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
@@ -61683,7 +61725,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 106197,
+   "views": 143272,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
@@ -63717,6 +63759,17 @@
    "last_seen": "2026-10-30"
   },
   {
+   "video_id": "lWw7Cbb3JZM",
+   "title": "How To Use Cops To Clear Gang Hideouts #gta6 #gtavi #gtaonline",
+   "url": "https://www.youtube.com/watch?v=lWw7Cbb3JZM",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-28",
+   "views": 14208,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
    "video_id": "lXAfRBxQUDk",
    "title": "「GTA6」第13集 | 完結 雙結局 | THE END of Grand Theft Auto VI",
    "channel": "",
@@ -64538,6 +64591,17 @@
    "last_seen": "2026-12-22"
   },
   {
+   "video_id": "m8hc1ruWvuE",
+   "title": "Can GTA6's Bus System Get You to Work on Time?",
+   "url": "https://www.youtube.com/watch?v=m8hc1ruWvuE",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-27",
+   "views": 1339087,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
    "video_id": "m8p7F3iO2Is",
    "title": "GTA 6's PC Release Is Coming SOONER Than You Think",
    "channel": "",
@@ -64974,10 +65038,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 3873116,
+   "views": 5494044,
    "kind": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-28"
   },
   {
    "video_id": "mVWak4B5Kls",
@@ -66211,7 +66275,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 972274,
+   "views": 973862,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-28"
@@ -67071,7 +67135,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-26",
-   "views": 8314,
+   "views": 8346,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
@@ -68180,7 +68244,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-15",
-   "views": 836031,
+   "views": 836354,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
@@ -68596,7 +68660,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 1252847,
+   "views": 1253061,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-28"
@@ -68767,7 +68831,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-14",
-   "views": 604544,
+   "views": 605197,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-28"
@@ -70784,7 +70848,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-27",
-   "views": 494,
+   "views": 491,
    "kind": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-28"
@@ -71319,7 +71383,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 725628,
+   "views": 726345,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-28"
@@ -74079,7 +74143,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 270615,
+   "views": 496875,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
@@ -74105,7 +74169,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 25089,
+   "views": 147372,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
@@ -77129,7 +77193,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 2726,
+   "views": 4010,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
@@ -77419,6 +77483,17 @@
    "kind": "",
    "first_seen": "2026-10-30",
    "last_seen": "2026-10-30"
+  },
+  {
+   "video_id": "wSaYBUhql6E",
+   "title": "【PS5 Pro 4K】GTA VI主線故事#42 - 粉蝨瘋傳 [直播節錄]",
+   "url": "https://www.youtube.com/watch?v=wSaYBUhql6E",
+   "lang": "zh",
+   "game": "GTA Online",
+   "date": "2026-12-28",
+   "views": 12,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "video_id": "wTdY87mBJZE",
@@ -77831,7 +77906,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-02",
-   "views": 247174,
+   "views": 247566,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-28"
@@ -80797,7 +80872,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-25",
-   "views": 8719,
+   "views": 8735,
    "kind": "",
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-28"
