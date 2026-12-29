@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:14:09Z",
+ "updated": "2026-12-29T10:03:45Z",
  "videos": [
   {
    "video_id": "-0UHcGyvzuY",
@@ -26,6 +26,17 @@
    "kind": "",
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11"
+  },
+  {
+   "video_id": "-2oXeZ6SlJU",
+   "title": "PUTTING A BIKE INSIDE A TRUCK IN GTA GAMES! #gta #gta5 #gtasanandreas #gtav #gta6 #gaming #shorts",
+   "channel": "Quill x Gaming",
+   "url": "https://www.youtube.com/shorts/-2oXeZ6SlJU",
+   "lang": "en",
+   "game": "GTA 6",
+   "kind": "short",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
   },
   {
    "video_id": "-4tb-sWX68k",
@@ -503,10 +514,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 54102,
+   "views": 56387,
    "kind": "",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "video_id": "-QqDGYHHAvo",
@@ -672,7 +683,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-29",
-   "views": 144,
+   "views": 215,
    "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
@@ -1075,7 +1086,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-19",
-   "views": 473956,
+   "views": 474129,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-29"
@@ -1807,7 +1818,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 606434,
+   "views": 607714,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-29"
@@ -2899,7 +2910,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 836612,
+   "views": 838425,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-29"
@@ -3889,7 +3900,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-29",
-   "views": 41197,
+   "views": 50319,
    "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
@@ -6647,7 +6658,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 81714,
+   "views": 81812,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-29"
@@ -7011,7 +7022,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-23",
-   "views": 34752,
+   "views": 34786,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-29"
@@ -7351,7 +7362,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-27",
-   "views": 62675,
+   "views": 64724,
    "kind": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-29"
@@ -9784,7 +9795,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 711447,
+   "views": 714243,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-29"
@@ -10756,11 +10767,13 @@
   {
    "video_id": "6zq7QbL02pU",
    "title": "Busting Myths in GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=6zq7QbL02pU",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-29",
-   "views": 5947,
+   "views": 6906,
+   "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
@@ -13170,7 +13183,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-13",
-   "views": 1016759,
+   "views": 1017588,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-29"
@@ -13469,7 +13482,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 260236,
+   "views": 261243,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-29"
@@ -13672,11 +13685,13 @@
   {
    "video_id": "9DWA8pSqCP0",
    "title": "GTA 6 Vice City Riots — NPC Wars",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=9DWA8pSqCP0",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-29",
    "views": 51,
+   "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
@@ -14996,6 +15011,17 @@
    "kind": "",
    "first_seen": "2026-11-02",
    "last_seen": "2026-11-02"
+  },
+  {
+   "video_id": "A6KwpQiDPn0",
+   "title": "【GTA6】バイスシティの団地で暴れてみた",
+   "url": "https://www.youtube.com/watch?v=A6KwpQiDPn0",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-24",
+   "views": 1648,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
   },
   {
    "video_id": "A6u2y0bTjFI",
@@ -16919,11 +16945,13 @@
   {
    "video_id": "BLs9GgidU4g",
    "title": "The Rarest Cat in GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=BLs9GgidU4g",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-29",
-   "views": 2258,
+   "views": 3412,
+   "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
@@ -19240,7 +19268,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 1041,
+   "views": 1066,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-29"
@@ -22730,7 +22758,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 528631,
+   "views": 531063,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-29"
@@ -23848,7 +23876,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 402,
+   "views": 527,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-29"
@@ -24433,10 +24461,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 229896,
+   "views": 578970,
    "kind": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-29"
   },
   {
    "video_id": "HFgxQhIJr9A",
@@ -25655,7 +25683,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 10570,
+   "views": 10664,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-29"
@@ -31266,7 +31294,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-23",
-   "views": 1149605,
+   "views": 1151318,
    "kind": "",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-29"
@@ -31279,7 +31307,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 425767,
+   "views": 428357,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-29"
@@ -32053,12 +32081,14 @@
   },
   {
    "video_id": "NCUf5OGYRUU",
-   "title": "【阿金】把變異鱷魚載到大都市逛街吃到飽！竟然還能騎腳踏車遛鱷魚？！《GTA6》",
+   "title": "【阿金】帶變異鱷魚去海邊吃人？！《GTA6》",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=NCUf5OGYRUU",
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-29",
-   "views": 0,
+   "views": 2443,
+   "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
@@ -36128,7 +36158,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 690130,
+   "views": 697972,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-29"
@@ -38431,7 +38461,7 @@
    "lang": "zh",
    "game": "GTA 5",
    "date": "2026-12-28",
-   "views": 40113,
+   "views": 60476,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-29"
@@ -38782,7 +38812,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 75668,
+   "views": 75773,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-29"
@@ -41301,7 +41331,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 117057,
+   "views": 117058,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-29"
@@ -42479,11 +42509,13 @@
   {
    "video_id": "V_zRIS6UkNA",
    "title": "GTA 6: All Riata Locations - Find Cars for Wyman (Walkthrough)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=V_zRIS6UkNA",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-29",
-   "views": 228,
+   "views": 549,
+   "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
@@ -45984,7 +46016,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-28",
-   "views": 41624,
+   "views": 41739,
    "kind": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-29"
@@ -46510,6 +46542,17 @@
    "last_seen": "2026-12-07"
   },
   {
+   "video_id": "Z-ZxHDTjvag",
+   "title": "GTA 6 Wants You to Go Bowling Again",
+   "url": "https://www.youtube.com/watch?v=Z-ZxHDTjvag",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-29",
+   "views": 1814,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
+  },
+  {
    "video_id": "Z0a45sZq2Gs",
    "title": "🔴 Getting FILTHY RICH & Finding RARE Loot Spots in GTA 6 (Chapter 3)",
    "channel": "",
@@ -46601,6 +46644,17 @@
    "last_seen": "2026-12-23"
   },
   {
+   "video_id": "Z4ewxzjrxrw",
+   "title": "Trolling A GTA Cops With A Traffic Bollard 👮💥😭 #gta5",
+   "channel": "Gaurav Gaming",
+   "url": "https://www.youtube.com/shorts/Z4ewxzjrxrw",
+   "lang": "en",
+   "game": "GTA 5",
+   "kind": "short",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
+  },
+  {
    "video_id": "Z5vyP-3UOUI",
    "title": "GTA6最後一天倒計時，致我們的青春 #GTA6",
    "channel": "",
@@ -46688,7 +46742,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 196598,
+   "views": 196834,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-29"
@@ -46956,11 +47010,13 @@
   {
    "video_id": "ZPXI1m3KniI",
    "title": "SECRET MR. BLACK PAYPHONE EASTER EGG FOUND in GTA 6!",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=ZPXI1m3KniI",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-29",
    "views": 6896,
+   "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
@@ -47206,7 +47262,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-27",
-   "views": 32823,
+   "views": 33030,
    "kind": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-29"
@@ -48313,7 +48369,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-29",
-   "views": 441,
+   "views": 538,
    "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
@@ -49857,11 +49913,13 @@
   {
    "video_id": "ahAM6z1xapw",
    "title": "【GTA6】大晦日に全クリするヒカキンのグラセフ6実況生配信【Day10】最強武器をとりに行く",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=ahAM6z1xapw",
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-29",
    "views": 5172,
+   "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
@@ -50081,7 +50139,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-22",
-   "views": 605152,
+   "views": 607484,
    "kind": "",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-29"
@@ -53220,10 +53278,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-23",
-   "views": 934898,
+   "views": 1003561,
    "kind": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "video_id": "cy_LlRvSUCo",
@@ -54052,7 +54110,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-28",
-   "views": 2813,
+   "views": 2886,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-29"
@@ -54715,7 +54773,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 545431,
+   "views": 546683,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-29"
@@ -56335,6 +56393,17 @@
    "last_seen": "2026-12-12"
   },
   {
+   "video_id": "fTo1A_23Eck",
+   "title": "【阿航】GTA6 殺手總是在戒備",
+   "url": "https://www.youtube.com/watch?v=fTo1A_23Eck",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2026-12-29",
+   "views": 200,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
+  },
+  {
    "video_id": "fUgepjpxC5s",
    "title": "The Entire GTA 6 Map Explained (All Locations)",
    "channel": "",
@@ -56389,11 +56458,13 @@
   {
    "video_id": "fYjF6CHhcuM",
    "title": "GTA 6 Mystery Solving *Live* - Slow Playthrough Part 23",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=fYjF6CHhcuM",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-29",
-   "views": 525,
+   "views": 540,
+   "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
@@ -58851,7 +58922,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 479819,
+   "views": 483244,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-29"
@@ -59167,6 +59238,17 @@
    "kind": "",
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-24"
+  },
+  {
+   "video_id": "hecS_pmUDOU",
+   "title": "GTA 6 vs. GTA 5 JUMPING off MOTORCYCLE🏍️💥#shorts #gta #gta6",
+   "channel": "ZEHN EM",
+   "url": "https://www.youtube.com/shorts/hecS_pmUDOU",
+   "lang": "en",
+   "game": "GTA 6",
+   "kind": "short",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
   },
   {
    "video_id": "hfxwQ9SQq4o",
@@ -60114,7 +60196,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-27",
-   "views": 546250,
+   "views": 606048,
    "kind": "",
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-29"
@@ -60530,7 +60612,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 1961810,
+   "views": 1964274,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-29"
@@ -61219,10 +61301,10 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 64464,
+   "views": 65376,
    "kind": "",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   {
    "video_id": "j8Bjw-ilWLI",
@@ -61427,7 +61509,7 @@
    "lang": "zh",
    "game": "GTA 5",
    "date": "2026-12-28",
-   "views": 25241,
+   "views": 26019,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-29"
@@ -62092,7 +62174,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 262908,
+   "views": 277056,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-29"
@@ -66646,7 +66728,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 982784,
+   "views": 984065,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-29"
@@ -68628,7 +68710,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-15",
-   "views": 841009,
+   "views": 841839,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-29"
@@ -69044,7 +69126,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-03",
-   "views": 1256198,
+   "views": 1256423,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-29"
@@ -69228,7 +69310,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-14",
-   "views": 606715,
+   "views": 608658,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-29"
@@ -70183,6 +70265,17 @@
    "kind": "",
    "first_seen": "2026-11-24",
    "last_seen": "2026-11-25"
+  },
+  {
+   "video_id": "qIPZCnT91JA",
+   "title": "MOST UNDERRATED SUV In GTA 6?",
+   "url": "https://www.youtube.com/watch?v=qIPZCnT91JA",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-29",
+   "views": 399,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
   },
   {
    "video_id": "qKVHmz7N8tE",
@@ -71806,7 +71899,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 730161,
+   "views": 730812,
    "kind": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-29"
@@ -78383,7 +78476,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-02",
-   "views": 249601,
+   "views": 249917,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-29"
@@ -80036,7 +80129,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 45213,
+   "views": 45378,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-29"
@@ -80135,11 +80228,13 @@
   {
    "video_id": "yAm3L_azUBs",
    "title": "GTA 6: All Kit Car Locations - Find Cars for Wyman Walkthrough",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=yAm3L_azUBs",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-29",
-   "views": 820,
+   "views": 1159,
+   "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
@@ -81986,7 +82081,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 82362,
+   "views": 82580,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-29"
@@ -82499,6 +82594,17 @@
    "kind": "",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-24"
+  },
+  {
+   "video_id": "zuUDZHEVMmI",
+   "title": "GTA 6: Leonida Carrier Warehouse 100% Stealth Raid - Safe Code & All Key Valuables (Walkthrough)",
+   "url": "https://www.youtube.com/watch?v=zuUDZHEVMmI",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-29",
+   "views": 119,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
   },
   {
    "video_id": "zuqcoDV9RcE",
