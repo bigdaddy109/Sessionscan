@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:51:58Z",
+ "updated": "2026-12-30T06:07:44Z",
  "videos": [
   {
    "video_id": "-0UHcGyvzuY",
@@ -17178,7 +17178,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-30"
   },
   {
    "video_id": "BSgxZXK5UFc",
@@ -30396,11 +30396,13 @@
   {
    "video_id": "LZpIGiFouKo",
    "title": "GTA 6 Made Me Steal A Monkey (And It Went Horribly Wrong)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=LZpIGiFouKo",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-28",
    "views": 29387,
+   "kind": "",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
@@ -46819,11 +46821,13 @@
   {
    "video_id": "YvhL9weqVyg",
    "title": "【GTA6】調子に乗ったチャリニキの末路　#shorts #gta6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=YvhL9weqVyg",
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-28",
    "views": 36843,
+   "kind": "",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
@@ -53288,11 +53292,13 @@
   {
    "video_id": "cezftVVAf5o",
    "title": "【GTA6】大量にあるスマホの真相　#shorts #gta6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=cezftVVAf5o",
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-29",
    "views": 23297,
+   "kind": "",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
@@ -59345,7 +59351,7 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "video_id": "hL2vxUmOC2M",
