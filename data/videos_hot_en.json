@@ -3,9 +3,9 @@
   "id": "YJ6MBae2ODE",
   "video_id": "YJ6MBae2ODE",
   "title": "GTA 6 Without Breaking Any Laws!",
-  "channel": "MrBeast Gaming",
+  "channel": "",
   "url": "https://www.youtube.com/watch?v=YJ6MBae2ODE",
-  "views": 75567782,
+  "views": 75592587,
   "date": "2026-12-05",
   "lang": "en",
   "game": "GTA 6"
@@ -16,7 +16,7 @@
   "title": "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=q5_8eTTeXys",
-  "views": 15329823,
+  "views": 15355101,
   "date": "2026-12-19",
   "lang": "en",
   "game": "GTA 6"
@@ -27,7 +27,7 @@
   "title": "I STOLE MY DREAM CAR | GTA 6 GAMEPLAY #8",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=XEwWmbgITco",
-  "views": 15131651,
+  "views": 15138230,
   "date": "2026-12-03",
   "lang": "en",
   "game": "GTA 6"
@@ -38,7 +38,7 @@
   "title": "I STARTED ROBBING THE CITY | GTA 6 GAMEPLAY #9",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=oGzY5wIbEvA",
-  "views": 14171604,
+  "views": 14178377,
   "date": "2026-12-04",
   "lang": "en",
   "game": "GTA 6"
@@ -49,7 +49,7 @@
   "title": "WE BOUGHT OUR FIRST HOUSE | GTA 6 GAMEPLAY #10",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=OpZYAej0GEM",
-  "views": 13534162,
+  "views": 13542723,
   "date": "2026-12-10",
   "lang": "en",
   "game": "GTA 6"
@@ -60,7 +60,7 @@
   "title": "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=wxGSCo4AJhg",
-  "views": 12438965,
+  "views": 12448666,
   "date": "2026-12-13",
   "lang": "en",
   "game": "GTA 6"
@@ -71,7 +71,7 @@
   "title": "I RENTED $500K LAMBORGHINI | GTA 6 GAMEPLAY #12",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=v4u6ag51rnE",
-  "views": 5731422,
+  "views": 5736155,
   "date": "2026-12-15",
   "lang": "en",
   "game": "GTA 6"
@@ -82,19 +82,8 @@
   "title": "I GOT TO SPACE IN GTA 6",
   "channel": "felipe",
   "url": "https://www.youtube.com/watch?v=5JNW3LGBmfI",
-  "views": 2524643,
+  "views": 2546071,
   "date": "2026-12-28",
-  "lang": "en",
-  "game": "GTA 6"
- },
- {
-  "id": "iaE0EJRQRnw",
-  "video_id": "iaE0EJRQRnw",
-  "title": "You're Stopping in the WRONG Chapter in GTA 6 #gta6 #gta",
-  "channel": "",
-  "url": "https://www.youtube.com/watch?v=iaE0EJRQRnw",
-  "views": 2020695,
-  "date": "2026-12-11",
   "lang": "en",
   "game": "GTA 6"
  },
@@ -104,8 +93,19 @@
   "title": "STEALING A SUPERCAR FROM A TRUCK | GTA 6 GAMEPLAY #14",
   "channel": "",
   "url": "https://www.youtube.com/watch?v=nHJiakctXQs",
-  "views": 1249780,
+  "views": 2110717,
   "date": "2027-01-01",
+  "lang": "en",
+  "game": "GTA 6"
+ },
+ {
+  "id": "iaE0EJRQRnw",
+  "video_id": "iaE0EJRQRnw",
+  "title": "You're Stopping in the WRONG Chapter in GTA 6 #gta6 #gta",
+  "channel": "",
+  "url": "https://www.youtube.com/watch?v=iaE0EJRQRnw",
+  "views": 2021622,
+  "date": "2026-12-11",
   "lang": "en",
   "game": "GTA 6"
  }
