@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:04:29Z",
+ "updated": "2027-01-01T20:16:17Z",
  "videos": [
   {
    "video_id": "-0UHcGyvzuY",
@@ -529,7 +529,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 60331,
+   "views": 60439,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01"
@@ -1101,7 +1101,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-19",
-   "views": 479446,
+   "views": 479584,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2027-01-01"
@@ -1833,7 +1833,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 653543,
+   "views": 654643,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2027-01-01"
@@ -2938,7 +2938,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 896866,
+   "views": 898147,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01"
@@ -7559,7 +7559,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 216,
+   "views": 245,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
@@ -9262,7 +9262,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-29",
-   "views": 32970,
+   "views": 33813,
    "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2027-01-01"
@@ -10577,7 +10577,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 67857,
+   "views": 68100,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2027-01-01"
@@ -10735,7 +10735,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-04",
-   "views": 149971,
+   "views": 150103,
    "kind": "",
    "first_seen": "2026-12-04",
    "last_seen": "2027-01-01"
@@ -13471,7 +13471,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-13",
-   "views": 1047529,
+   "views": 1048253,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-01"
@@ -13744,7 +13744,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 4365,
+   "views": 4908,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
@@ -18173,11 +18173,13 @@
   {
    "video_id": "Bsl7zgrAphE",
    "title": "Stealing MILLIONAIRE BIKES in GTA 6!🤑 (EXPENSIVE)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=Bsl7zgrAphE",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-29",
    "views": 641038,
+   "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
   },
@@ -18215,7 +18217,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2027-01-01",
-   "views": 1488,
+   "views": 1494,
    "kind": "",
    "first_seen": "2026-12-30",
    "last_seen": "2027-01-01"
@@ -23397,7 +23399,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 557164,
+   "views": 557772,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2027-01-01"
@@ -23462,7 +23464,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2027-01-01",
-   "views": 33453,
+   "views": 41484,
    "kind": "",
    "first_seen": "2026-12-31",
    "last_seen": "2027-01-01"
@@ -26200,11 +26202,13 @@
   {
    "video_id": "HyZt21DgUfI",
    "title": "I Followed PLANE Outside The GTA 6 Map!😱",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=HyZt21DgUfI",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-30",
    "views": 798497,
+   "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
   },
@@ -28319,11 +28323,13 @@
   {
    "video_id": "J_8pElgT2cE",
    "title": "5 choses qu’on veut tous sur GTA 6 Online #gaming #jeuxvideo #gta6 #gta",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=J_8pElgT2cE",
    "lang": "en",
    "game": "GTA 6",
    "date": "2027-01-01",
    "views": 485,
+   "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
   },
@@ -31571,6 +31577,17 @@
    "last_seen": "2026-11-06"
   },
   {
+   "video_id": "Ly4D26C-2iI",
+   "title": "GTA 6 - All 202 Under the Bridge Challenges (Stunt Activities Guide)",
+   "url": "https://www.youtube.com/watch?v=Ly4D26C-2iI",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2027-01-01",
+   "views": 1022,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  {
    "video_id": "LzGmxHdAmsA",
    "title": "GTA 6: These Wheel Upgrades Can Ruin Your Handling",
    "channel": "",
@@ -31695,7 +31712,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 106,
+   "views": 161,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
@@ -31742,11 +31759,13 @@
   {
    "video_id": "M6ozcUVni2E",
    "title": "How to Do the Lucia NO TOP Glitch in GTA 6! (After Patch)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=M6ozcUVni2E",
    "lang": "en",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 2,
+   "views": 4,
+   "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
   },
@@ -32252,7 +32271,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 490879,
+   "views": 492158,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2027-01-01"
@@ -33045,7 +33064,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-29",
-   "views": 75423,
+   "views": 76105,
    "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2027-01-01"
@@ -33053,11 +33072,13 @@
   {
    "video_id": "NCxhHwerfSg",
    "title": "Visiting OLD HOUSE After Long Time in GTA 6!😱",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=NCxhHwerfSg",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-26",
    "views": 604787,
+   "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
   },
@@ -33225,7 +33246,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 4670,
+   "views": 5086,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
@@ -34941,7 +34962,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-27",
-   "views": 737853,
+   "views": 744589,
    "kind": "",
    "first_seen": "2026-12-30",
    "last_seen": "2027-01-01"
@@ -35376,6 +35397,17 @@
    "last_seen": "2026-12-26"
   },
   {
+   "video_id": "P3xIvxRD544",
+   "title": "GTA6 この車を売ると大損する理由 第2弾🚗【二度目がない3台＋残すべき7台】",
+   "url": "https://www.youtube.com/watch?v=P3xIvxRD544",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-29",
+   "views": 15951,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  {
    "video_id": "P41WLWiiH70",
    "title": "【致幻剂实验室】最适合新手的GTA5线上出货资产！",
    "channel": "GTA_ Jayson 大叔",
@@ -35751,6 +35783,17 @@
    "kind": "",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-21"
+  },
+  {
+   "video_id": "PTRJTTTpj08",
+   "title": "GTA6 絶対にやってはいけないこと15選⚠️【一度やると元に戻せない】",
+   "url": "https://www.youtube.com/watch?v=PTRJTTTpj08",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-28",
+   "views": 47055,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
   },
   {
    "video_id": "PT_g5FrYQ8o",
@@ -39469,7 +39512,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 5252,
+   "views": 7117,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
@@ -39516,11 +39559,13 @@
   {
    "video_id": "S5kW8W5Bpro",
    "title": "I Busted 44 Myths in GTA 6!",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=S5kW8W5Bpro",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-19",
    "views": 666091,
+   "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
   },
@@ -40052,7 +40097,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 77171,
+   "views": 77233,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2027-01-01"
@@ -45722,6 +45767,17 @@
    "last_seen": "2026-11-13"
   },
   {
+   "video_id": "X7JHPSZ4X5c",
+   "title": "GTA6 このバイクを見逃すと大損する理由🏍️【1万ドルが3,150ドルになる1台】",
+   "url": "https://www.youtube.com/watch?v=X7JHPSZ4X5c",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2027-01-01",
+   "views": 10705,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  {
    "video_id": "X8gQy5la5Lg",
    "title": "GTA6は高い買い物⁉「モノ」より「体験」の研究 #GTA6 #Shorts",
    "channel": "",
@@ -46186,7 +46242,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 11560,
+   "views": 13942,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
@@ -48272,7 +48328,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 205344,
+   "views": 205612,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2027-01-01"
@@ -49864,6 +49920,17 @@
    "kind": "",
    "first_seen": "2026-10-18",
    "last_seen": "2026-10-23"
+  },
+  {
+   "video_id": "_UEnYYYPCBg",
+   "title": "GTA6 取り返しのつかない要素 1章⚠️【クリア前に必ずやる15個】",
+   "url": "https://www.youtube.com/watch?v=_UEnYYYPCBg",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-30",
+   "views": 1268,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
   },
   {
    "video_id": "_UTBBEJ6p4Q",
@@ -51591,7 +51658,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-23",
-   "views": 540983,
+   "views": 543032,
    "kind": "",
    "first_seen": "2026-12-23",
    "last_seen": "2027-01-01"
@@ -55965,7 +56032,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 625,
+   "views": 671,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
@@ -56550,7 +56617,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 559803,
+   "views": 560064,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2027-01-01"
@@ -58562,11 +58629,13 @@
   {
    "video_id": "fgwM7zbBZPw",
    "title": "Exploring New $987,000,000 BILLIONAIRE Penthouse in GTA 6!🤑",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=fgwM7zbBZPw",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-25",
    "views": 638081,
+   "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
   },
@@ -59568,7 +59637,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 22967,
+   "views": 24598,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
@@ -60855,7 +60924,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 502736,
+   "views": 503176,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2027-01-01"
@@ -61612,6 +61681,17 @@
    "views": null,
    "kind": "short",
    "first_seen": "2026-12-30",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "video_id": "hwCzRa_3Wk0",
+   "title": "GTA6 取り返しのつかないサブミッション⏳【電話を断ると二度と来ない】",
+   "url": "https://www.youtube.com/watch?v=hwCzRa_3Wk0",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-31",
+   "views": 40075,
+   "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
   },
   {
@@ -62599,7 +62679,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 2025614,
+   "views": 2026645,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2027-01-01"
@@ -63210,7 +63290,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 19955,
+   "views": 25890,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
@@ -63314,7 +63394,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 67174,
+   "views": 67254,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2027-01-01"
@@ -63730,10 +63810,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-19",
-   "views": 1419263,
+   "views": 1435009,
    "kind": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "video_id": "jRA55ER692U",
@@ -64226,7 +64306,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 448834,
+   "views": 450275,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2027-01-01"
@@ -65760,7 +65840,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 474,
+   "views": 668,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
@@ -66561,11 +66641,13 @@
   {
    "video_id": "ldFSKo-QeIY",
    "title": "GTA 6 - Don't Finish the Game Until You Watch THIS! (Good Ending Guide)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=ldFSKo-QeIY",
    "lang": "en",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 48,
+   "views": 258,
+   "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
   },
@@ -67920,7 +68002,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-30",
-   "views": 1111032,
+   "views": 1114258,
    "kind": "",
    "first_seen": "2026-12-30",
    "last_seen": "2027-01-01"
@@ -68986,7 +69068,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 1031828,
+   "views": 1032778,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2027-01-01"
@@ -70034,6 +70116,17 @@
    "last_seen": "2026-11-26"
   },
   {
+   "video_id": "oOioeO68474",
+   "title": "GTA6 取り返しのつかない要素 5章〜エンディング🚪【最後の扉を開ける前に】",
+   "url": "https://www.youtube.com/watch?v=oOioeO68474",
+   "lang": "ja",
+   "game": "GTA 6",
+   "date": "2026-12-28",
+   "views": 3907,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  {
    "video_id": "oOzXeZItxBw",
    "title": "Kai Cenat Got Humbled On GTA VI 😭",
    "channel": "",
@@ -70210,10 +70303,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 624000,
+   "views": 688958,
    "kind": "",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   {
    "video_id": "oZSxXhQocTo",
@@ -70288,7 +70381,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 19914,
+   "views": 25333,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
@@ -71033,7 +71126,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-15",
-   "views": 883492,
+   "views": 884400,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2027-01-01"
@@ -71685,7 +71778,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-14",
-   "views": 623963,
+   "views": 624272,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2027-01-01"
@@ -72722,11 +72815,13 @@
   {
    "video_id": "qHx__8jMBnM",
    "title": "10 SECRET Items You’re NOT Supposed to Have in GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=qHx__8jMBnM",
    "lang": "en",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 1548,
+   "views": 7510,
+   "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
   },
@@ -74872,7 +74967,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-29",
-   "views": 93457,
+   "views": 94549,
    "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2027-01-01"
@@ -75675,11 +75770,13 @@
   {
    "video_id": "sbQCW3g7VLg",
    "title": "Unlock The TRACKER FREE THRAX in GTA 6! (UPDATED METHOD)",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=sbQCW3g7VLg",
    "lang": "en",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 108,
+   "views": 381,
+   "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
   },
@@ -75990,7 +76087,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-27",
-   "views": 566972,
+   "views": 571004,
    "kind": "",
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-01"
@@ -76289,7 +76386,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 570981,
+   "views": 572534,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2027-01-01"
@@ -77734,7 +77831,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-31",
-   "views": 4894,
+   "views": 4940,
    "kind": "",
    "first_seen": "2026-12-31",
    "last_seen": "2027-01-01"
@@ -79601,7 +79698,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-31",
-   "views": 252015,
+   "views": 257170,
    "kind": "",
    "first_seen": "2026-12-31",
    "last_seen": "2027-01-01"
@@ -81304,7 +81401,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-02",
-   "views": 260258,
+   "views": 260663,
    "kind": "",
    "first_seen": "2026-12-02",
    "last_seen": "2027-01-01"
@@ -84454,7 +84551,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 0,
+   "views": 2,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
@@ -85398,11 +85495,13 @@
   {
    "video_id": "zpD--YCTd5w",
    "title": "One Diver Ruined the Entire Trip 😂 | GTA 6",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=zpD--YCTd5w",
    "lang": "en",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 180,
+   "views": 202,
+   "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
   },
