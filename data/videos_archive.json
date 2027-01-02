@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:05:06Z",
+ "updated": "2027-01-02T12:04:39Z",
  "videos": [
   {
    "video_id": "-0UHcGyvzuY",
@@ -1101,7 +1101,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-19",
-   "views": 480150,
+   "views": 480246,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2027-01-02"
@@ -1833,7 +1833,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 663490,
+   "views": 664420,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2027-01-02"
@@ -2938,7 +2938,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-21",
-   "views": 905833,
+   "views": 907042,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-02"
@@ -7349,7 +7349,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-27",
-   "views": 11151,
+   "views": 11154,
    "kind": "",
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-02"
@@ -7585,7 +7585,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 382,
+   "views": 394,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-02"
@@ -9301,7 +9301,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-29",
-   "views": 36400,
+   "views": 36796,
    "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2027-01-02"
@@ -9894,11 +9894,13 @@
   {
    "video_id": "6GaECeg1hmM",
    "title": "I Robbed GTA 6’s BIGGEST Weed Compound Without a Trace",
+   "channel": "",
    "url": "https://www.youtube.com/watch?v=6GaECeg1hmM",
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
    "views": 1052095,
+   "kind": "",
    "first_seen": "2027-01-02",
    "last_seen": "2027-01-02"
   },
@@ -11411,7 +11413,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 40795,
+   "views": 41526,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2027-01-02"
@@ -12960,10 +12962,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 3872624,
+   "views": 4269950,
    "kind": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "8HfHUUB8To8",
@@ -13547,7 +13549,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-13",
-   "views": 1052669,
+   "views": 1053231,
    "kind": "",
    "first_seen": "2026-12-21",
    "last_seen": "2027-01-02"
@@ -18332,7 +18334,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2027-01-01",
-   "views": 1519,
+   "views": 1523,
    "kind": "",
    "first_seen": "2026-12-30",
    "last_seen": "2027-01-02"
@@ -23306,7 +23308,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-08",
-   "views": 34753,
+   "views": 34824,
    "kind": "",
    "first_seen": "2027-01-02",
    "last_seen": "2027-01-02"
@@ -23427,6 +23429,17 @@
    "kind": "",
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-16"
+  },
+  {
+   "video_id": "FhA6o0BqClY",
+   "title": "Most Useless Safe Ever #gta6 #gtavi #gtaonline",
+   "url": "https://www.youtube.com/watch?v=FhA6o0BqClY",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2027-01-02",
+   "views": 2359,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "FhnlzoAWE_U",
@@ -23592,7 +23605,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 561414,
+   "views": 562293,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2027-01-02"
@@ -24398,7 +24411,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2027-01-02",
-   "views": 7355,
+   "views": 9600,
    "kind": "",
    "first_seen": "2027-01-02",
    "last_seen": "2027-01-02"
@@ -25399,10 +25412,10 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-26",
-   "views": 728338,
+   "views": 779193,
    "kind": "",
    "first_seen": "2026-12-27",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "HFgxQhIJr9A",
@@ -26534,6 +26547,17 @@
    "kind": "short",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
+  },
+  {
+   "video_id": "I2RxJs65eE8",
+   "title": "Milking Cal For Money #gta6 #gtavi #gtaonline",
+   "url": "https://www.youtube.com/watch?v=I2RxJs65eE8",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2027-01-02",
+   "views": 71111,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "I2oo6wmWCMk",
@@ -31959,7 +31983,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 281,
+   "views": 272,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-02"
@@ -32531,7 +32555,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-24",
-   "views": 500050,
+   "views": 501608,
    "kind": "",
    "first_seen": "2026-12-24",
    "last_seen": "2027-01-02"
@@ -35274,7 +35298,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-27",
-   "views": 784767,
+   "views": 789693,
    "kind": "",
    "first_seen": "2026-12-30",
    "last_seen": "2027-01-02"
@@ -37048,6 +37072,17 @@
    "kind": "",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
+  },
+  {
+   "video_id": "QEXHJ6w6V9Y",
+   "title": "[COLLECTIBLES] GTA 6 - LES LIEUX WAINK : LES 31 POINTS D'INTÉRÊTS (MONUMENTS)",
+   "url": "https://www.youtube.com/watch?v=QEXHJ6w6V9Y",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2027-01-02",
+   "views": 403,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "QEc4olTTQtk",
@@ -39841,7 +39876,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 7958,
+   "views": 8220,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-02"
@@ -42380,7 +42415,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 248971,
+   "views": 249009,
    "kind": "",
    "first_seen": "2026-12-11",
    "last_seen": "2027-01-02"
@@ -42793,6 +42828,17 @@
    "last_seen": "2026-10-16"
   },
   {
+   "video_id": "UOh8dpa3qIA",
+   "title": "100% Speedruns Are NOT Happening #gta6 #gtavi #gtaonline",
+   "url": "https://www.youtube.com/watch?v=UOh8dpa3qIA",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2026-12-31",
+   "views": 1094589,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
+  },
+  {
    "video_id": "UPKtQ41JwNo",
    "title": "BEST GTA 6 POV | PS5 Pro | Playthrough Stream #2",
    "channel": "",
@@ -43114,7 +43160,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-10",
-   "views": 118353,
+   "views": 118377,
    "kind": "",
    "first_seen": "2026-12-10",
    "last_seen": "2027-01-02"
@@ -44431,6 +44477,17 @@
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14"
+  },
+  {
+   "video_id": "VfEeIF8DcbI",
+   "title": "【阿杰】GTA6搶銀行選用炸的！結果真的出大事了｜俠盜獵車手6",
+   "url": "https://www.youtube.com/watch?v=VfEeIF8DcbI",
+   "lang": "zh",
+   "game": "GTA 6",
+   "date": "2027-01-02",
+   "views": 1113,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "VgOyOqW9qoE",
@@ -46742,7 +46799,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2027-01-02",
-   "views": 2833,
+   "views": 4336,
    "kind": "",
    "first_seen": "2027-01-02",
    "last_seen": "2027-01-02"
@@ -47524,7 +47581,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-05",
-   "views": 75838344,
+   "views": 76023555,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2027-01-02"
@@ -47680,10 +47737,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-10",
-   "views": 33162,
+   "views": 33221,
    "kind": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "YMjSANZ_g4w",
@@ -48711,7 +48768,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2026-12-06",
-   "views": 206974,
+   "views": 207232,
    "kind": "",
    "first_seen": "2026-12-06",
    "last_seen": "2027-01-02"
@@ -49257,7 +49314,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-27",
-   "views": 40562,
+   "views": 40682,
    "kind": "",
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-02"
@@ -54257,7 +54314,7 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2027-01-02",
-   "views": 1394,
+   "views": 1401,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-02"
@@ -56456,7 +56513,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2027-01-01",
-   "views": 813,
+   "views": 817,
    "kind": "",
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-02"
@@ -57041,7 +57098,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-09",
-   "views": 561613,
+   "views": 561943,
    "kind": "",
    "first_seen": "2026-12-09",
    "last_seen": "2027-01-02"
@@ -59996,10 +60053,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-27",
-   "views": 1416,
+   "views": 1454,
    "kind": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "gRNopANM2F8",
@@ -60494,6 +60551,17 @@
    "kind": "",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04"
+  },
+  {
+   "video_id": "gl45Msbb9Hk",
+   "title": "Why Every Game Feels Empty After GTA 6",
+   "url": "https://www.youtube.com/watch?v=gl45Msbb9Hk",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2027-01-02",
+   "views": 2,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "glWb1fY6LJs",
@@ -61374,7 +61442,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-16",
-   "views": 505517,
+   "views": 505860,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2027-01-02"
@@ -62028,6 +62096,17 @@
    "kind": "",
    "first_seen": "2026-11-03",
    "last_seen": "2026-11-16"
+  },
+  {
+   "video_id": "hrO32FEthCA",
+   "title": "Ou trouver les 35 curiosités à Leonida ? #GTA6 #GTAVI",
+   "url": "https://www.youtube.com/watch?v=hrO32FEthCA",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2027-01-02",
+   "views": 194,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "hraQPuU21sk",
@@ -62715,7 +62794,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-27",
-   "views": 1925183,
+   "views": 1925881,
    "kind": "",
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-02"
@@ -62962,10 +63041,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-27",
-   "views": 1850,
+   "views": 1999,
    "kind": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "iSPsyy7K5fA",
@@ -63131,7 +63210,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-11",
-   "views": 2041144,
+   "views": 2043475,
    "kind": "",
    "first_seen": "2026-12-16",
    "last_seen": "2027-01-02"
@@ -64758,7 +64837,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 457614,
+   "views": 458933,
    "kind": "",
    "first_seen": "2026-12-28",
    "last_seen": "2027-01-02"
@@ -67384,10 +67463,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-03",
-   "views": 39845,
+   "views": 39887,
    "kind": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "lnrg_8nuhH0",
@@ -68493,7 +68572,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2026-12-30",
-   "views": 1132418,
+   "views": 1133931,
    "kind": "",
    "first_seen": "2026-12-30",
    "last_seen": "2027-01-02"
@@ -69312,7 +69391,7 @@
    "lang": "zh",
    "game": "GTA 6",
    "date": "2027-01-02",
-   "views": 211,
+   "views": 256,
    "kind": "",
    "first_seen": "2027-01-02",
    "last_seen": "2027-01-02"
@@ -69572,7 +69651,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-12",
-   "views": 1039206,
+   "views": 1039981,
    "kind": "",
    "first_seen": "2026-12-12",
    "last_seen": "2027-01-02"
@@ -71474,10 +71553,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-09",
-   "views": 35100,
+   "views": 35367,
    "kind": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "oypkrRskTLI",
@@ -71517,6 +71596,17 @@
    "kind": "",
    "first_seen": "2026-10-26",
    "last_seen": "2026-10-27"
+  },
+  {
+   "video_id": "ozgpPQelcZA",
+   "title": "Jason Goes To Mars #gta6 #gtavi #gtaonline",
+   "url": "https://www.youtube.com/watch?v=ozgpPQelcZA",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2027-01-02",
+   "views": 20836,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "p-K984OhIak",
@@ -71645,7 +71735,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-15",
-   "views": 889986,
+   "views": 890878,
    "kind": "",
    "first_seen": "2026-12-26",
    "last_seen": "2027-01-02"
@@ -72297,7 +72387,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-14",
-   "views": 626272,
+   "views": 626650,
    "kind": "",
    "first_seen": "2026-12-14",
    "last_seen": "2027-01-02"
@@ -73408,6 +73498,17 @@
    "kind": "",
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-08"
+  },
+  {
+   "video_id": "qO7a4jmEfag",
+   "title": "Breaking GTA 6! - Chapter 5 - Speedrun Strat Finding",
+   "url": "https://www.youtube.com/watch?v=qO7a4jmEfag",
+   "lang": "en",
+   "game": "GTA 6",
+   "date": "2027-01-02",
+   "views": 124109,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "qS-AI7daF3w",
@@ -75499,7 +75600,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-29",
-   "views": 102972,
+   "views": 104352,
    "kind": "",
    "first_seen": "2026-12-29",
    "last_seen": "2027-01-02"
@@ -78376,7 +78477,7 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-31",
-   "views": 5355,
+   "views": 5425,
    "kind": "",
    "first_seen": "2026-12-31",
    "last_seen": "2027-01-02"
@@ -80061,10 +80162,10 @@
    "lang": "zh",
    "game": "GTA Online",
    "date": "2026-12-17",
-   "views": 39002,
+   "views": 39209,
    "kind": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "vZNFzMbZUZ0",
@@ -80256,7 +80357,7 @@
    "lang": "ja",
    "game": "GTA Online",
    "date": "2026-12-31",
-   "views": 283362,
+   "views": 288198,
    "kind": "",
    "first_seen": "2026-12-31",
    "last_seen": "2027-01-02"
@@ -80438,7 +80539,7 @@
    "lang": "en",
    "game": "GTA 6",
    "date": "2027-01-02",
-   "views": 5106,
+   "views": 7146,
    "kind": "",
    "first_seen": "2027-01-02",
    "last_seen": "2027-01-02"
@@ -81608,10 +81709,10 @@
    "lang": "ja",
    "game": "GTA 6",
    "date": "2026-12-28",
-   "views": 2728,
+   "views": 2932,
    "kind": "",
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "waHWz6pn5_0",
@@ -84526,6 +84627,18 @@
    "kind": "",
    "first_seen": "2026-10-24",
    "last_seen": "2026-10-26"
+  },
+  {
+   "video_id": "ygkk3Q96Bas",
+   "title": "2027/1/2 槍械廂型車、毒販、塗鴉、佩里克島寶箱、遇難船、吞雲吐霧大麻位置 (GTA 5 線上模式)",
+   "channel": "無聲玩家 Soundless Gamer",
+   "url": "https://www.youtube.com/watch?v=ygkk3Q96Bas",
+   "lang": "zh",
+   "game": "GTA 5",
+   "date": "2027-01-02",
+   "views": 4,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
   },
   {
    "video_id": "yhZZa9jpGmY",
